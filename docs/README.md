@@ -18,6 +18,7 @@
 | [分钟最终版字段字典](local/final-factor-data-fields.md) | 六类数据表的键、字段类型、值域、缺失语义和版本清单 |
 | [Alpha158 分钟版因子说明](local/minute-alpha158.md) | 158 项公式、固定窗口、字段依赖和验收产物字段 |
 | [Alpha158 分钟版输入验收](local/minute-alpha158-fit.md) | 覆盖率、全期输入资格和六日有限性抽检 |
+| [世坤 Alpha101 分钟版](local/minute-alpha101/README.md) | 62 项可用公式、39 项排除原因及单日抽检 |
 | [分钟字段与清洗上游](local/minute-fields.md) | 整日分钟分片、修订和审计读取入口 |
 | [配套日线字段字典](local/daily-fields.md) | 日线上游、复权、收益口径和字段定义 |
 | [交易所公开日行情试查](local/exchange-pilot.md) | 公开接口的试查范围、证据和复现入口 |

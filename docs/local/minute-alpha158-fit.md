@@ -1,6 +1,6 @@
 # Alpha158 分钟版输入资格验收
 
-ITA 正式因子库采用严格版分钟 Alpha158 的 158 个表达式，公式版本为本地工作区归档 `artifacts/factor-library/alpha158-minute-validation/20261115T195417+0800/audit.py` 中的 `NAMES` 与 `EXPRS`（相对 QuantResearch 根目录）。信号固定在 d 日源 14:56，窗口为同一下午时段的固定 5、10、20、30、60 个分钟位置；`ROC60` 等最长需要第 61 个位置（13:56）。本次验收覆盖数据与公式，正式因子值及模型验证待开展。 日频研究方案（本地 `data/snapshots/artifacts/factor-library/alpha158-minute-daily-design/20261115T201010+0800/plan.md`）
+本次验收覆盖严格版分钟 Alpha158 的 158 个表达式，公式版本为本地工作区归档 `artifacts/factor-library/alpha158-minute-validation/20261115T195417+0800/audit.py` 中的 `NAMES` 与 `EXPRS`（相对 QuantResearch 根目录）。信号固定在 d 日源 14:56，窗口为同一下午时段的固定 5、10、20、30、60 个分钟位置；`ROC60` 等最长需要第 61 个位置（13:56）。本次验收覆盖数据与公式，正式因子值及模型验证待开展。 日频研究方案（本地 `data/snapshots/artifacts/factor-library/alpha158-minute-daily-design/20261115T201010+0800/plan.md`）
 
 公式、逐因子资格与验收文件的字段说明见 [Alpha158 分钟版因子说明](minute-alpha158.md)。
 

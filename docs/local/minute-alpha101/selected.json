@@ -1,0 +1,675 @@
+[
+  {
+    "id": "ITA.minute.Alpha001",
+    "expression": "(rank(Ts_ArgMax(SignedPower(((returns < 0) ? stddev(returns, 20) : close), 2.), 5)) - 0.5)",
+    "inputs": [
+      "close",
+      "returns"
+    ],
+    "bars": 25,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha002",
+    "expression": "(-1 * correlation(rank(delta(log(volume), 2)), rank(((close - open) / open)), 6))",
+    "inputs": [
+      "close",
+      "open",
+      "volume"
+    ],
+    "bars": 8,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha003",
+    "expression": "(-1 * correlation(rank(open), rank(volume), 10))",
+    "inputs": [
+      "open",
+      "volume"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha004",
+    "expression": "(-1 * Ts_Rank(rank(low), 9))",
+    "inputs": [
+      "low"
+    ],
+    "bars": 9,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha005",
+    "expression": "(rank((open - (sum(vwap, 10) / 10))) * (-1 * abs(rank((close - vwap)))))",
+    "inputs": [
+      "close",
+      "open",
+      "vwap"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha006",
+    "expression": "(-1 * correlation(open, volume, 10))",
+    "inputs": [
+      "open",
+      "volume"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha008",
+    "expression": "(-1 * rank(((sum(open, 5) * sum(returns, 5)) - delay((sum(open, 5) * sum(returns, 5)), 10))))",
+    "inputs": [
+      "open",
+      "returns"
+    ],
+    "bars": 16,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha009",
+    "expression": "((0 < ts_min(delta(close, 1), 5)) ? delta(close, 1) : ((ts_max(delta(close, 1), 5) < 0) ? delta(close, 1) : (-1 * delta(close, 1))))",
+    "inputs": [
+      "close"
+    ],
+    "bars": 6,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha010",
+    "expression": "rank(((0 < ts_min(delta(close, 1), 4)) ? delta(close, 1) : ((ts_max(delta(close, 1), 4) < 0) ? delta(close, 1) : (-1 * delta(close, 1)))))",
+    "inputs": [
+      "close"
+    ],
+    "bars": 5,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha011",
+    "expression": "((rank(ts_max((vwap - close), 3)) + rank(ts_min((vwap - close), 3))) * rank(delta(volume, 3)))",
+    "inputs": [
+      "close",
+      "volume",
+      "vwap"
+    ],
+    "bars": 4,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha012",
+    "expression": "(sign(delta(volume, 1)) * (-1 * delta(close, 1)))",
+    "inputs": [
+      "close",
+      "volume"
+    ],
+    "bars": 2,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha013",
+    "expression": "(-1 * rank(covariance(rank(close), rank(volume), 5)))",
+    "inputs": [
+      "close",
+      "volume"
+    ],
+    "bars": 5,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha014",
+    "expression": "((-1 * rank(delta(returns, 3))) * correlation(open, volume, 10))",
+    "inputs": [
+      "open",
+      "returns",
+      "volume"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha015",
+    "expression": "(-1 * sum(rank(correlation(rank(high), rank(volume), 3)), 3))",
+    "inputs": [
+      "high",
+      "volume"
+    ],
+    "bars": 5,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha016",
+    "expression": "(-1 * rank(covariance(rank(high), rank(volume), 5)))",
+    "inputs": [
+      "high",
+      "volume"
+    ],
+    "bars": 5,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha017",
+    "expression": "(((-1 * rank(ts_rank(close, 10))) * rank(delta(delta(close, 1), 1))) * rank(ts_rank((volume / adv20), 5)))",
+    "inputs": [
+      "adv20",
+      "close",
+      "volume"
+    ],
+    "bars": 24,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha018",
+    "expression": "(-1 * rank(((stddev(abs((close - open)), 5) + (close - open)) + correlation(close, open, 10))))",
+    "inputs": [
+      "close",
+      "open"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha020",
+    "expression": "(((-1 * rank((open - delay(high, 1)))) * rank((open - delay(close, 1)))) * rank((open - delay(low, 1))))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "open"
+    ],
+    "bars": 2,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha021",
+    "expression": "((((sum(close, 8) / 8) + stddev(close, 8)) < (sum(close, 2) / 2)) ? (-1 * 1) : (((sum(close, 2) / 2) < ((sum(close, 8) / 8) - stddev(close, 8))) ? 1 : (((1 < (volume / adv20)) || ((volume / adv20) == 1)) ? 1 : (-1 * 1))))",
+    "inputs": [
+      "adv20",
+      "close",
+      "volume"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha022",
+    "expression": "(-1 * (delta(correlation(high, volume, 5), 5) * rank(stddev(close, 20))))",
+    "inputs": [
+      "close",
+      "high",
+      "volume"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha023",
+    "expression": "(((sum(high, 20) / 20) < high) ? (-1 * delta(high, 2)) : 0)",
+    "inputs": [
+      "high"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha025",
+    "expression": "rank(((((-1 * returns) * adv20) * vwap) * (high - close)))",
+    "inputs": [
+      "adv20",
+      "close",
+      "high",
+      "returns",
+      "vwap"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha026",
+    "expression": "(-1 * ts_max(correlation(ts_rank(volume, 5), ts_rank(high, 5), 5), 3))",
+    "inputs": [
+      "high",
+      "volume"
+    ],
+    "bars": 11,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha027",
+    "expression": "((0.5 < rank((sum(correlation(rank(volume), rank(vwap), 6), 2) / 2.0))) ? (-1 * 1) : 1)",
+    "inputs": [
+      "volume",
+      "vwap"
+    ],
+    "bars": 7,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha028",
+    "expression": "scale(((correlation(adv20, low, 5) + ((high + low) / 2)) - close))",
+    "inputs": [
+      "adv20",
+      "close",
+      "high",
+      "low"
+    ],
+    "bars": 24,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha029",
+    "expression": "(min(product(rank(rank(scale(log(sum(ts_min(rank(rank((-1 * rank(delta((close - 1), 5))))), 2), 1))))), 1), 5) + ts_rank(delay((-1 * returns), 6), 5))",
+    "inputs": [
+      "close",
+      "returns"
+    ],
+    "bars": 12,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha030",
+    "expression": "(((1.0 - rank(((sign((close - delay(close, 1))) + sign((delay(close, 1) - delay(close, 2)))) + sign((delay(close, 2) - delay(close, 3)))))) * sum(volume, 5)) / sum(volume, 20))",
+    "inputs": [
+      "close",
+      "volume"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha031",
+    "expression": "((rank(rank(rank(decay_linear((-1 * rank(rank(delta(close, 10)))), 10)))) + rank((-1 * delta(close, 3)))) + sign(scale(correlation(adv20, low, 12))))",
+    "inputs": [
+      "adv20",
+      "close",
+      "low"
+    ],
+    "bars": 31,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha033",
+    "expression": "rank((-1 * ((1 - (open / close))^1)))",
+    "inputs": [
+      "close",
+      "open"
+    ],
+    "bars": 1,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha034",
+    "expression": "rank(((1 - rank((stddev(returns, 2) / stddev(returns, 5)))) + (1 - rank(delta(close, 1)))))",
+    "inputs": [
+      "close",
+      "returns"
+    ],
+    "bars": 6,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha035",
+    "expression": "((Ts_Rank(volume, 32) * (1 - Ts_Rank(((close + high) - low), 16))) * (1 - Ts_Rank(returns, 32)))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "returns",
+      "volume"
+    ],
+    "bars": 33,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha038",
+    "expression": "((-1 * rank(Ts_Rank(close, 10))) * rank((close / open)))",
+    "inputs": [
+      "close",
+      "open"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha040",
+    "expression": "((-1 * rank(stddev(high, 10))) * correlation(high, volume, 10))",
+    "inputs": [
+      "high",
+      "volume"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha041",
+    "expression": "(((high * low)^0.5) - vwap)",
+    "inputs": [
+      "high",
+      "low",
+      "vwap"
+    ],
+    "bars": 1,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha042",
+    "expression": "(rank((vwap - close)) / rank((vwap + close)))",
+    "inputs": [
+      "close",
+      "vwap"
+    ],
+    "bars": 1,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha043",
+    "expression": "(ts_rank((volume / adv20), 20) * ts_rank((-1 * delta(close, 7)), 8))",
+    "inputs": [
+      "adv20",
+      "close",
+      "volume"
+    ],
+    "bars": 39,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha044",
+    "expression": "(-1 * correlation(high, rank(volume), 5))",
+    "inputs": [
+      "high",
+      "volume"
+    ],
+    "bars": 5,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha045",
+    "expression": "(-1 * ((rank((sum(delay(close, 5), 20) / 20)) * correlation(close, volume, 2)) * rank(correlation(sum(close, 5), sum(close, 20), 2))))",
+    "inputs": [
+      "close",
+      "volume"
+    ],
+    "bars": 25,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha046",
+    "expression": "((0.25 < (((delay(close, 20) - delay(close, 10)) / 10) - ((delay(close, 10) - close) / 10))) ? (-1 * 1) : (((((delay(close, 20) - delay(close, 10)) / 10) - ((delay(close, 10) - close) / 10)) < 0) ? 1 : ((-1 * 1) * (close - delay(close, 1)))))",
+    "inputs": [
+      "close"
+    ],
+    "bars": 21,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha047",
+    "expression": "((((rank((1 / close)) * volume) / adv20) * ((high * rank((high - close))) / (sum(high, 5) / 5))) - rank((vwap - delay(vwap, 5))))",
+    "inputs": [
+      "adv20",
+      "close",
+      "high",
+      "volume",
+      "vwap"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha049",
+    "expression": "(((((delay(close, 20) - delay(close, 10)) / 10) - ((delay(close, 10) - close) / 10)) < (-1 * 0.1)) ? 1 : ((-1 * 1) * (close - delay(close, 1))))",
+    "inputs": [
+      "close"
+    ],
+    "bars": 21,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha050",
+    "expression": "(-1 * ts_max(rank(correlation(rank(volume), rank(vwap), 5)), 5))",
+    "inputs": [
+      "volume",
+      "vwap"
+    ],
+    "bars": 9,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha051",
+    "expression": "(((((delay(close, 20) - delay(close, 10)) / 10) - ((delay(close, 10) - close) / 10)) < (-1 * 0.05)) ? 1 : ((-1 * 1) * (close - delay(close, 1))))",
+    "inputs": [
+      "close"
+    ],
+    "bars": 21,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha053",
+    "expression": "(-1 * delta((((close - low) - (high - close)) / (close - low)), 9))",
+    "inputs": [
+      "close",
+      "high",
+      "low"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha054",
+    "expression": "((-1 * ((low - close) * (open^5))) / ((low - high) * (close^5)))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "open"
+    ],
+    "bars": 1,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha055",
+    "expression": "(-1 * correlation(rank(((close - ts_min(low, 12)) / (ts_max(high, 12) - ts_min(low, 12)))), rank(volume), 6))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "volume"
+    ],
+    "bars": 17,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha057",
+    "expression": "(0 - (1 * ((close - vwap) / decay_linear(rank(ts_argmax(close, 30)), 2))))",
+    "inputs": [
+      "close",
+      "vwap"
+    ],
+    "bars": 31,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha060",
+    "expression": "(0 - (1 * ((2 * scale(rank(((((close - low) - (high - close)) / (high - low)) * volume)))) - scale(rank(ts_argmax(close, 10))))))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "volume"
+    ],
+    "bars": 10,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha062",
+    "expression": "((rank(correlation(vwap, sum(adv20, 22.4101), 9.91009)) < rank(((rank(open) + rank(open)) < (rank(((high + low) / 2)) + rank(high))))) * -1)",
+    "inputs": [
+      "adv20",
+      "high",
+      "low",
+      "open",
+      "vwap"
+    ],
+    "bars": 49,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha066",
+    "expression": "((rank(decay_linear(delta(vwap, 3.51013), 7.23052)) + Ts_Rank(decay_linear(((((low * 0.96633) + (low * (1 - 0.96633))) - vwap) / (open - ((high + low) / 2))), 11.4157), 6.72611)) * -1)",
+    "inputs": [
+      "high",
+      "low",
+      "open",
+      "vwap"
+    ],
+    "bars": 16,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha068",
+    "expression": "((Ts_Rank(correlation(rank(high), rank(adv15), 8.91644), 13.9333) < rank(delta(((close * 0.518371) + (low * (1 - 0.518371))), 1.06157))) * -1)",
+    "inputs": [
+      "adv15",
+      "close",
+      "high",
+      "low"
+    ],
+    "bars": 34,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha072",
+    "expression": "(rank(decay_linear(correlation(((high + low) / 2), adv40, 8.93345), 10.1519)) / rank(decay_linear(correlation(Ts_Rank(vwap, 3.72469), Ts_Rank(volume, 18.5188), 6.86671), 2.95011)))",
+    "inputs": [
+      "adv40",
+      "high",
+      "low",
+      "volume",
+      "vwap"
+    ],
+    "bars": 56,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha073",
+    "expression": "(max(rank(decay_linear(delta(vwap, 4.72775), 2.91864)), Ts_Rank(decay_linear(((delta(((open * 0.147155) + (low * (1 - 0.147155))), 2.03608) / ((open * 0.147155) + (low * (1 - 0.147155)))) * -1), 3.33829), 16.7411)) * -1)",
+    "inputs": [
+      "low",
+      "open",
+      "vwap"
+    ],
+    "bars": 20,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha075",
+    "expression": "(rank(correlation(vwap, volume, 4.24304)) < rank(correlation(rank(low), rank(adv50), 12.4413)))",
+    "inputs": [
+      "adv50",
+      "low",
+      "volume",
+      "vwap"
+    ],
+    "bars": 61,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha077",
+    "expression": "min(rank(decay_linear(((((high + low) / 2) + high) - (vwap + high)), 20.0451)), rank(decay_linear(correlation(((high + low) / 2), adv40, 3.1614), 5.64125)))",
+    "inputs": [
+      "adv40",
+      "high",
+      "low",
+      "vwap"
+    ],
+    "bars": 46,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha083",
+    "expression": "((rank(delay(((high - low) / (sum(close, 5) / 5)), 2)) * rank(rank(volume))) / (((high - low) / (sum(close, 5) / 5)) / (vwap - close)))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "volume",
+      "vwap"
+    ],
+    "bars": 7,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha084",
+    "expression": "SignedPower(Ts_Rank((vwap - ts_max(vwap, 15.3217)), 20.7127), delta(close, 4.96796))",
+    "inputs": [
+      "close",
+      "vwap"
+    ],
+    "bars": 34,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha085",
+    "expression": "(rank(correlation(((high * 0.876703) + (close * (1 - 0.876703))), adv30, 9.61331))^rank(correlation(Ts_Rank(((high + low) / 2), 3.70596), Ts_Rank(volume, 10.1595), 7.11408)))",
+    "inputs": [
+      "adv30",
+      "close",
+      "high",
+      "low",
+      "volume"
+    ],
+    "bars": 38,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha086",
+    "expression": "((Ts_Rank(correlation(close, sum(adv20, 14.7444), 6.00049), 20.4195) < rank(((open + close) - (vwap + open)))) * -1)",
+    "inputs": [
+      "adv20",
+      "close",
+      "open",
+      "vwap"
+    ],
+    "bars": 57,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha092",
+    "expression": "min(Ts_Rank(decay_linear(((((high + low) / 2) + close) < (low + open)), 14.7221), 18.8683), Ts_Rank(decay_linear(correlation(rank(low), rank(adv30), 7.58555), 6.94024), 6.80584))",
+    "inputs": [
+      "adv30",
+      "close",
+      "high",
+      "low",
+      "open"
+    ],
+    "bars": 46,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha098",
+    "expression": "(rank(decay_linear(correlation(vwap, sum(adv5, 26.4719), 4.58418), 7.18088)) - rank(decay_linear(Ts_Rank(Ts_ArgMin(correlation(rank(open), rank(adv15), 20.8187), 8.62571), 6.95668), 8.07206)))",
+    "inputs": [
+      "adv15",
+      "adv5",
+      "open",
+      "vwap"
+    ],
+    "bars": 53,
+    "blocked": []
+  },
+  {
+    "id": "ITA.minute.Alpha101",
+    "expression": "((close - open) / ((high - low) + .001))",
+    "inputs": [
+      "close",
+      "high",
+      "low",
+      "open"
+    ],
+    "bars": 1,
+    "blocked": []
+  }
+]
