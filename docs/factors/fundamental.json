@@ -1,0 +1,184 @@
+[
+  {
+    "id": "l7.EP_TTM",
+    "source": "l7",
+    "family": "L7",
+    "name": "EP_TTM",
+    "expression": "1/PETTM (finite, nonzero)",
+    "formula_sha256": "514bc3c82d2e3a4e101e9b4f5e57bca05c5bfd7c33691c440ba7eaa7f2ad90f6",
+    "alias_of": null,
+    "category": "基本面价值",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "PETTM"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  },
+  {
+    "id": "l7.BP_LF",
+    "source": "l7",
+    "family": "L7",
+    "name": "BP_LF",
+    "expression": "1/PBLF (finite, nonzero)",
+    "formula_sha256": "393fcb85d89038d4369a8c1d85632d565bcd1cab744cb5b551e837aec29dfb56",
+    "alias_of": null,
+    "category": "基本面价值",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "PBLF"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  },
+  {
+    "id": "l7.股息率_TTM",
+    "source": "l7",
+    "family": "L7",
+    "name": "股息率_TTM",
+    "expression": "股息率TTM",
+    "formula_sha256": "e1641b85daed9023607727a989981f4ff7bc8d5f7973d88f79b50497dbbf9004",
+    "alias_of": null,
+    "category": "基本面价值",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "股息率TTM"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  },
+  {
+    "id": "l7.ROA_TTM_YoY",
+    "source": "l7",
+    "family": "L7",
+    "name": "ROA_TTM_YoY",
+    "expression": "ROA_TTM_YoY",
+    "formula_sha256": "00721306a441de3a0b10c0d50b6fdc9424d72f6ae6d8efe6a5cb63e037ac9f0c",
+    "alias_of": null,
+    "category": "基本面成长",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "ROA_TTM_YoY"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  },
+  {
+    "id": "l7.ROE_TTM",
+    "source": "l7",
+    "family": "L7",
+    "name": "ROE_TTM",
+    "expression": "ROE_TTM",
+    "formula_sha256": "066fd33c862f0dca1114d4e56c85af6b181617768571cf5a30c680c7f3a0ae8b",
+    "alias_of": null,
+    "category": "基本面质量",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "ROE_TTM"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  },
+  {
+    "id": "l7.Rev_YoY",
+    "source": "l7",
+    "family": "L7",
+    "name": "Rev_YoY",
+    "expression": "Rev_YoY",
+    "formula_sha256": "c0423b65aacb5e4ba7201c775bcddeaebfa23b62460c949dcc2ece8c67bdbb9f",
+    "alias_of": null,
+    "category": "基本面成长",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "Rev_YoY"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  },
+  {
+    "id": "l7.Revenue_TTM_YoY",
+    "source": "l7",
+    "family": "L7",
+    "name": "Revenue_TTM_YoY",
+    "expression": "Revenue_TTM_YoY",
+    "formula_sha256": "185c2fbaf9a0cbd5366e703ba86a674da940d2b04393d71b503494bce217f0fc",
+    "alias_of": null,
+    "category": "基本面成长",
+    "direction": 0,
+    "frequency": "day",
+    "timing": "原文件观测日；公告可得时间待核验",
+    "pit": "unverified",
+    "status": "candidate",
+    "required_fields": [
+      "Revenue_TTM_YoY"
+    ],
+    "rationale": "保留课程数据口径；外部文件因子不凭名称反推公式",
+    "failure_conditions": [
+      "样本外方向/稳定性失效",
+      "公告时点或复权口径不成立",
+      "成本容量不足",
+      "与存量因子重复且无残差信号"
+    ],
+    "review_policy": "research/subtitle_review/policy.json"
+  }
+]

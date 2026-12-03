@@ -1,0 +1,29 @@
+{
+  "purpose": "exploratory full-market execution and coverage check",
+  "duckdb": "2.0.0",
+  "script_sha256": "7a72dae4adb77637738cf66618e100495fcf8b3013f3e3f7d5041c92ff47b39b",
+  "input_sha256": {
+    "outputs/full-market-20261129/full_market.duckdb": "6845e2c5900e77cc76d23eb3638aef958ca52e894b04d26603be5ead84f9aa2f",
+    "outputs/disclosure-coarse-20261203/aligned/report_alignment.parquet": "0700cb241a5f7a792cd7c3c432c913ee5a6e90f04b71c85333546f764f529c10",
+    "outputs/final-factor-data-20261116/calendar.parquet": "1848bc4020fad44929f705b59b2e7d8253e0b57e319848e1c89eb68ee6cc5d86",
+    "outputs/csmar-financials-clean-20261127/FS_Combas.parquet": "d0491ea084e8f7574cd698226b29beb727032fc8a4eedc2aed2e18ab7aa29a4b",
+    "outputs/csmar-financials-clean-20261127/FS_Comins.parquet": "6e8654deb8c2e2f24ed583dd1ca1ee8f1c38fc77a792217ecb5edce668908a5f",
+    "../factor-library/warehouse/factor_catalog.json": "b366389484e5a3469402d9e02c05bb7cab429db8bcc85a327227ec00367e378c",
+    "../factor-library/warehouse/raw/l7/2016.parquet": "9a6baaec69d5668e9163f4e2121cb7bdc04c96792414a228cd16374894a014aa",
+    "../factor-library/warehouse/raw/l7/2017.parquet": "529caa99329b7330f19b8aba9c3a4d6052978e4722fb5ad06d4b33e2f88bc84a",
+    "../factor-library/warehouse/raw/l7/2018.parquet": "94c49abbcd38a3707284580124aa40f49c9739a58e4109b6c6154d82f1bd12a6",
+    "../factor-library/warehouse/raw/l7/2019.parquet": "ae539031b8555081567acaf82a77f9d3ad375736401da2472c87fd0bbb82314d",
+    "../factor-library/warehouse/raw/l7/2020.parquet": "109d67e896e74e500558d0f8e291138959252fcb4d99b83b162131de7a3a7232",
+    "../factor-library/warehouse/raw/l7/2021.parquet": "bbbbf6634c68ce01415b1cdbb7e51f365c4a520d029a6749a5fb0e87d3c2a5ad",
+    "../factor-library/warehouse/raw/l7/2022.parquet": "12fc1d0426cafc83c709ca35b26dad6fb04174afea20262c567f7c70d2b13b97",
+    "../factor-library/warehouse/raw/l7/2023.parquet": "21d0286b0b9b3a1341e89e5e1c43f852204b2dffa39edd5864de23af4c1e6b4b",
+    "../factor-library/warehouse/raw/l7/2024.parquet": "34dfdb10603bdc6408426d9b0edcb6e6b1994f140c25c520d5f5b732539fb7df",
+    "../factor-library/warehouse/raw/l7/2025.parquet": "b598ef01911a0cbf71566b79bc89b02b421e37bbf86805022b45d254866e59e7"
+  },
+  "output_sha256": {
+    "csmar_proxy_coverage.csv": "b168e81bd5a1b549ffcf548bfe28c930636e833663c19c8284efc452840ce578",
+    "l7_coverage.csv": "fc9ef80644a7052b9929127f032d197f13f1b7fea7da4eb2ced0161b164b303a",
+    "proxy_last_day.parquet": "7c716f8bbf95dbf7cf338c5b9c2a5fd226e75fac2857faaf0ab217f36080666d"
+  },
+  "stock_days": 10113478
+}

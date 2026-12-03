@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "2e0aac7b8ac29edc68ed5ec6023c318d4804cb88da495ea701c55aa50ac39791",
+  "output_sha256": {
+    "catalog.json": "81c231d4d941579e6000d9b56036aa79c38d620b37ef9c4ff0bf37bc48b28d87",
+    "选股因子说明.xlsx": "7a3409f8f6ea21e83ea1323a0bef06f0d54a336054d532eda2f0c41e5d296d09"
+  },
+  "factor_count": 245,
+  "status": "remote_catalog",
+  "matched": 241,
+  "remote_bytes": 19371619859
+}

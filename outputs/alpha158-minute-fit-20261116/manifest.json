@@ -1,0 +1,51 @@
+{
+  "results": {
+    "traded": 996232,
+    "matched": 978561,
+    "matched_all": 799713,
+    "matched_any": 976162,
+    "matched_cells": 144149605,
+    "native_sample_rows": 2297,
+    "sample_dates": [
+      "20160104",
+      "20160620",
+      "20180903",
+      "20200203",
+      "20240927",
+      "20251230"
+    ],
+    "native_eligible_but_nonfinite": 2203,
+    "native_finite_with_bad_inputs": 43409
+  },
+  "daily_sha256": "8f1ed95c5e6f62c2c8f433b8eade3d7858b57d6f7ffcc7ba164264682cd24aff",
+  "qlib": "0.9.8",
+  "numpy": "2.3.5",
+  "polars": "2.1.0",
+  "input_sha256": {
+    "daily_inputs.parquet": "f889af66d8b9f9ff9e4374c38e0e14c86d016b1513b124a1f9268164836a0187",
+    "outcomes.parquet": "259a379e2a062a650acad1193f3da4dc76f661f424e4ae71fef8df504bca6810",
+    "minutes/2016.parquet": "cb0988b11f78433b00becbd0d6df618824aaa2d6820b0138f1fcfc5245096356",
+    "minutes/2017.parquet": "556ea153dabd49cc37760475156126ec2b4fbde8eac982a4b5f43f4e8bf2e246",
+    "minutes/2018.parquet": "6a134a1f77923811fffccad78f0c57d623bf5aa0970b3424e3c0c1d6f60e512c",
+    "minutes/2019.parquet": "2b91ffd44653a51a0f34a798c24a8abbe0c015db19078dbb2dab967cb0831aaf",
+    "minutes/2020.parquet": "d59003cb77fded93cab59915c473992fe559df46f72761f4002c5ca090b92e04",
+    "minutes/2021.parquet": "c580aa752362454fe3602a0b703b93bb0ee5db3db68a8a498299e86a2e42e09d",
+    "minutes/2022.parquet": "a6feabd547fd4a816c9c78bd1cd00b8452c0344090178bc35343b473af1a1336",
+    "minutes/2023.parquet": "b19149adba84e5ea5705b85a2f3b352182102c8d88bd349b45e85216a387e2f4",
+    "minutes/2024.parquet": "de3a2df274a4d0fb88f7bbb7d3a12d4f87b3a155983d1b072e5218436a6614dc",
+    "minutes/2025.parquet": "6d6e9a58ec203bbe590a13a043bc316e885c334a0023228bea5e59c4dfddf7fd"
+  },
+  "script_sha256": {
+    "D:\\QuantResearch\\projects\\ITA\\scripts\\audit_minute_alpha158.py": "7ba1320ba5f5009294d4d29608ed5dc9d2988d49815cdffb506cac2e8e83e867",
+    "D:\\QuantResearch\\artifacts\\factor-library\\alpha158-minute-validation\\20261115T195417+0800\\audit.py": "67661384220bce8798d022705ecb486e6cd1a839631283e263695e9f4ce903be",
+    "D:\\QuantResearch\\artifacts\\factor-library\\alpha158-minute-validation\\20261115T195417+0800\\replay.py": "a5f790de17590cc92171de38beb1cdb6fd9081a07f101888c405fc82e67075d1"
+  },
+  "output_sha256": {
+    "by_date.csv": "844c8b11bc29802ac41502f7fc99e6bb16a12386b5e19cc779cd0649e631b0db",
+    "by_turnover_market.csv": "4d26d98f5b7b24ab93f5b05d8cfbd171ca960cd509d7cfd457518230228c2d80",
+    "by_year_market.csv": "0ecb6b899b0e0e1cb7a783312b2ba660abe020766c5cf5040508583bcbcb1221",
+    "factor_coverage.csv": "f63c9d534e74fb94800004ce26b34dbc891f9d173710dbeeebd5c655c937e7d1",
+    "input_eligibility.parquet": "34c2f1332fffd2db37ed823ef58a8c8da3b273dbde5d1002dd44b6724ce79679",
+    "native_sample_validity.parquet": "778c73d1ef2c138ff5b0b2e65e080f8955b166164978b7855c77d0a423e95aef"
+  }
+}

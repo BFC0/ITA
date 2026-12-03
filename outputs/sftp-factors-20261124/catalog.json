@@ -1,0 +1,2132 @@
+[
+  {
+    "频率分组": "低频因子",
+    "因子名称": "DP_LTM",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "过去一年现金分红 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/DP_LTM.parquet",
+    "remote_bytes": 95245774
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_LYR",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "净利润(不含少数股东损益)_最新年报 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/EP_LYR.parquet",
+    "remote_bytes": 133996565
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_TTM",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "净利润(不含少数股东损益)_TTM / 总市值",
+    "remote_path": "/StockManagement/signal/存量/EP_TTM.parquet",
+    "remote_bytes": 132269912
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_FY0",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "一致预期净利润_FY0 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/EP_FY0.parquet",
+    "remote_bytes": 74329180
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_FY1",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "一致预期净利润_FY1 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/EP_FY1.parquet",
+    "remote_bytes": 74612110
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_Fwd12M",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "每股收益_未来12个月预测值 / 收盘价",
+    "remote_path": "/StockManagement/signal/存量/EP_Fwd12M.parquet",
+    "remote_bytes": 75359053
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_TTM_Deducted",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "扣除非经常性损益后净利润_TTM / 总市值",
+    "remote_path": "/StockManagement/signal/存量/EP_TTM_Deducted.parquet",
+    "remote_bytes": 130846553
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EP_LYR_Deducted",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "扣除非经常性损益后净利润_最新年报 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/EP_LYR_Deducted.parquet",
+    "remote_bytes": 134452055
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCFP_TTM",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "经营活动产生的现金流量净额_TTM / 总市值",
+    "remote_path": "/StockManagement/signal/存量/OCFP_TTM.parquet",
+    "remote_bytes": 134056153
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCFP_LYR",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "经营活动产生的现金流量净额_最新年报 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/OCFP_LYR.parquet",
+    "remote_bytes": 134442030
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "FCFP_TTM",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "企业自由现金流量(FCFF)_TTM / 总市值",
+    "remote_path": "/StockManagement/signal/存量/FCFP_TTM.parquet",
+    "remote_bytes": 132661117
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "FCFP_LYR",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "企业自由现金流量(FCFF_最新年报 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/FCFP_LYR.parquet",
+    "remote_bytes": 134082437
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SP_TTM",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "营业收入_TTM / 总市值",
+    "remote_path": "/StockManagement/signal/存量/SP_TTM.parquet",
+    "remote_bytes": 132455612
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SP_LYR",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "营业收入_最新年报 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/SP_LYR.parquet",
+    "remote_bytes": 133994957
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "BP_LR",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "股东权益合计(不含少数股东权益)_最新财报 / 总市值",
+    "remote_path": "/StockManagement/signal/存量/BP_LR.parquet",
+    "remote_bytes": 134428278
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "BP_LR_Tangible",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "(股东权益合计(不含少数股东权益)_最新财报 - 无形资产_最新财报 - 商誉_最新财报) / 总市值",
+    "remote_path": "/StockManagement/signal/存量/BP_LR_Tangible.parquet",
+    "remote_bytes": 134434817
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue2EV",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "营业收入_TTM / (总市值 + 带息债务_最新财报 - 货币资金_最新财报)",
+    "remote_path": "/StockManagement/signal/存量/Revenue2EV.parquet",
+    "remote_bytes": 132620267
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EBITDA2EV",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "息税折旧摊销前利润_TTM / (总市值 + 带息债务_最新财报 - 货币资金_最新财报)",
+    "remote_path": "/StockManagement/signal/存量/EBITDA2EV.parquet",
+    "remote_bytes": 132177740
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EBIT2EV",
+    "大类风格": "价值",
+    "排序方向": "降序",
+    "因子描述": "息税前利润_TTM / (总市值 + 带息债务_最新财报 - 货币资金_最新财报)",
+    "remote_path": "/StockManagement/signal/存量/EBIT2EV.parquet",
+    "remote_bytes": 132177712
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_3Y_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去3年年报净利润的历史增长率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_3Y_Gr.parquet",
+    "remote_bytes": 44071907
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_5Y_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去5年年报净利润的历史增长率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_5Y_Gr.parquet",
+    "remote_bytes": 44064287
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_FY0_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "(净利润_FY0 - 净利润_最新年报) / ABS(净利润_最新年报)",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_FY0_YoY.parquet",
+    "remote_bytes": 22802852
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_FY1_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "SQRT((净利润_FY1 - 净利润_最新年报) / ABS(净利润_最新年报) + 1) - 1",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_FY1_Gr.parquet",
+    "remote_bytes": 22829709
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_LYR_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "净利润_最新年报的同比增长率",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_LYR_YoY.parquet",
+    "remote_bytes": 43701782
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_SQ_Acc",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度净利润同比增长率 - 上一季度单季度净利润同比增长率",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_SQ_Acc.parquet",
+    "remote_bytes": 41513017
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_SQ_QoQ",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度净利润环比增长率",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_SQ_QoQ.parquet",
+    "remote_bytes": 42125852
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_SQ_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度净利润同比增长率",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_SQ_YoY.parquet",
+    "remote_bytes": 44056079
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfit_TTM_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "净利润_TTM/去年净利润_TTM-1",
+    "remote_path": "/StockManagement/signal/存量/NetProfit_TTM_YoY.parquet",
+    "remote_bytes": 44351918
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfitDeducted_SQ_QoQ",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度扣非利润环比增长率",
+    "remote_path": "/StockManagement/signal/存量/NetProfitDeducted_SQ_QoQ.parquet",
+    "remote_bytes": 40382457
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfitDeducted_SQ_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度扣非利润同比增长率",
+    "remote_path": "/StockManagement/signal/存量/NetProfitDeducted_SQ_YoY.parquet",
+    "remote_bytes": 40130768
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfitDeducted_TTM_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "扣非利润_TTM/去年扣非利润_TTM-1",
+    "remote_path": "/StockManagement/signal/存量/NetProfitDeducted_TTM_YoY.parquet",
+    "remote_bytes": 42257819
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProft_8Q_Acc",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去8个季度季度净利润相对于时间序列（T,T^2)回归的T^2系数",
+    "remote_path": "/StockManagement/signal/存量/NetProft_8Q_Acc.parquet",
+    "remote_bytes": 43421303
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_3Y_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去3年年报经营活动产生的现金流量净额的历史增长率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/OCF_3Y_Gr.parquet",
+    "remote_bytes": 44079045
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_5Y_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去5年年报经营活动产生的现金流量净额的历史增长率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/OCF_5Y_Gr.parquet",
+    "remote_bytes": 44164048
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_LYR_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "经营活动产生的现金流量净额_最新年报的同比增长率",
+    "remote_path": "/StockManagement/signal/存量/OCF_LYR_YoY.parquet",
+    "remote_bytes": 44088236
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_SQ_Acc",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度经营活动产生的现金流量净额同比增长率 - 上一季度单季度经营活动产生的现金流量净额同比增长率",
+    "remote_path": "/StockManagement/signal/存量/OCF_SQ_Acc.parquet",
+    "remote_bytes": 41153874
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_SQ_QoQ",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度经营活动现金流环比增长率",
+    "remote_path": "/StockManagement/signal/存量/OCF_SQ_QoQ.parquet",
+    "remote_bytes": 43376316
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_SQ_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度经营活动产生的现金流量净额同比增长率",
+    "remote_path": "/StockManagement/signal/存量/OCF_SQ_YoY.parquet",
+    "remote_bytes": 44469019
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF_TTM_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "经营活动现金流_TTM/去年经营活动现金流_TTM-1",
+    "remote_path": "/StockManagement/signal/存量/OCF_TTM_YoY.parquet",
+    "remote_bytes": 43802217
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OperProfit_SQ_Acc",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度营业利润同比增长率 - 上一季度单季度营业利润同比增长率",
+    "remote_path": "/StockManagement/signal/存量/OperProfit_SQ_Acc.parquet",
+    "remote_bytes": 42096458
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OperProfit_SQ_QoQ",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度营业利润环比增长率",
+    "remote_path": "/StockManagement/signal/存量/OperProfit_SQ_QoQ.parquet",
+    "remote_bytes": 42805481
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OperProfit_SQ_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度营业利润同比增长率",
+    "remote_path": "/StockManagement/signal/存量/OperProfit_SQ_YoY.parquet",
+    "remote_bytes": 44681784
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OperProfit_TTM_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "营业利润_TTM/去年营业利润_TTM-1",
+    "remote_path": "/StockManagement/signal/存量/OperProfit_TTM_YoY.parquet",
+    "remote_bytes": 44543040
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_3Y_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去3年年报营业收入的历史增长率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/Revenue_3Y_Gr.parquet",
+    "remote_bytes": 43851558
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_LYR_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "营业收入_最新年报的同比增长率",
+    "remote_path": "/StockManagement/signal/存量/Revenue_LYR_YoY.parquet",
+    "remote_bytes": 43688398
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_SQ_Acc",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度营业收入同比增长率 - 上一季度单季度营业收入同比增长率",
+    "remote_path": "/StockManagement/signal/存量/Revenue_SQ_Acc.parquet",
+    "remote_bytes": 42218616
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_SQ_QoQ",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度营业收入环比增长率",
+    "remote_path": "/StockManagement/signal/存量/Revenue_SQ_QoQ.parquet",
+    "remote_bytes": 42852312
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_SQ_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "单季度营业收入同比增长率",
+    "remote_path": "/StockManagement/signal/存量/Revenue_SQ_YoY.parquet",
+    "remote_bytes": 43269650
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_TTM_YoY",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "营业收入_TTM/去年营业收入_TTM-1",
+    "remote_path": "/StockManagement/signal/存量/Revenue_TTM_YoY.parquet",
+    "remote_bytes": 44157421
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_5Y_Gr",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": "过去5年年报营业收入的历史增长率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/Revenue_5Y_Gr.parquet",
+    "remote_bytes": 44119014
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_1D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_1天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_1D.parquet",
+    "remote_bytes": 120286481
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_5D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_5天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_5D.parquet",
+    "remote_bytes": 128264216
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_20D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_20天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_20D.parquet",
+    "remote_bytes": 128763472
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_60D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_60天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_60D.parquet",
+    "remote_bytes": 127635994
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_120D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_120天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_120D.parquet",
+    "remote_bytes": 124295452
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_180D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_180天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_180D.parquet",
+    "remote_bytes": 121694118
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_240D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_240天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_240D.parquet",
+    "remote_bytes": 118853726
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_720D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_720天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_720D.parquet",
+    "remote_bytes": 101098248
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RTN_1200D",
+    "大类风格": "动量反转",
+    "排序方向": "升序",
+    "因子描述": "复权收盘价 / 复权收盘价_1200天前 - 1",
+    "remote_path": "/StockManagement/signal/存量/RTN_1200D.parquet",
+    "remote_bytes": 84758128
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 净利润_TTM / (股东权益合计_最新财报 + 股东权益合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/ROE_TTM.parquet",
+    "remote_bytes": 44550461
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_Fwd12M",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "一致预期净利润_未来12个月预测值 / 股东权益合计_最新财报",
+    "remote_path": "/StockManagement/signal/存量/ROE_Fwd12M.parquet",
+    "remote_bytes": 74854302
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_FY0",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "一致预期净利润_FY0 / 股东权益合计_最新财报",
+    "remote_path": "/StockManagement/signal/存量/ROE_FY0.parquet",
+    "remote_bytes": 23540124
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROA_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 净利润_TTM / (资产总计_最新财报 + 资产总计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/ROA_TTM.parquet",
+    "remote_bytes": 45187113
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROIC_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "净利润_TTM / (股东权益合计_最新财报 + 负债合计_最新财报 - 无息流动负债_最新财报 - 无息非流动负债_最新财报)",
+    "remote_path": "/StockManagement/signal/存量/ROIC_TTM.parquet",
+    "remote_bytes": 44624806
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CFROE_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 经营活动产生的现金流量净额_TTM / (股东权益合计_最新财报 + 股东权益合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/CFROE_TTM.parquet",
+    "remote_bytes": 44507823
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CFROA_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 经营活动产生的现金流量净额_TTM / (资产总计_最新财报 + 资产总计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/CFROA_TTM.parquet",
+    "remote_bytes": 44528245
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue2Asset",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 营业收入_TTM / (资产总计_最新财报 + 资产总计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/Revenue2Asset.parquet",
+    "remote_bytes": 44684737
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "GrossMargin_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(营业收入_TTM - 营业成本_TTM) / 营业收入_TTM",
+    "remote_path": "/StockManagement/signal/存量/GrossMargin_TTM.parquet",
+    "remote_bytes": 45395925
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "GrossProfit2SalesExpenses_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(营业收入_TTM - 营业成本_TTM) / 销售费用_TTM",
+    "remote_path": "/StockManagement/signal/存量/GrossProfit2SalesExpenses_TTM.parquet",
+    "remote_bytes": 43913815
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OperProfitMargin_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "营业利润_TTM / 营业收入_TTM",
+    "remote_path": "/StockManagement/signal/存量/OperProfitMargin_TTM.parquet",
+    "remote_bytes": 46151007
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "NetProfitMargin_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "净利润_TTM / 营业收入_TTM",
+    "remote_path": "/StockManagement/signal/存量/NetProfitMargin_TTM.parquet",
+    "remote_bytes": 46453453
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF2OperProfit_TTM",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "经营活动产生的现金流量净额_TTM / 营业利润_TTM",
+    "remote_path": "/StockManagement/signal/存量/OCF2OperProfit_TTM.parquet",
+    "remote_bytes": 46136309
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ThreeCosts2Revenue_TTM",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "(销售费用_TTM + 管理费用_TTM + 财务费用_TTM) / 营业收入_TTM",
+    "remote_path": "/StockManagement/signal/存量/ThreeCosts2Revenue_TTM.parquet",
+    "remote_bytes": 44045971
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_TTM_CV",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "过去5年的 ROE_TTM 的标准差 / 过去5年的 ROE_TTM 的均值",
+    "remote_path": "/StockManagement/signal/存量/ROE_TTM_CV.parquet",
+    "remote_bytes": 39409764
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_TTM_YoY",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "ROE_TTM / 去年同期的 ROE_TTM - 1",
+    "remote_path": "/StockManagement/signal/存量/ROE_TTM_YoY.parquet",
+    "remote_bytes": 41142181
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROA_TTM_CV",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "过去5年的 ROA_TTM 的标准差 / 过去5年的 ROA_TTM 的均值",
+    "remote_path": "/StockManagement/signal/存量/ROA_TTM_CV.parquet",
+    "remote_bytes": 39549575
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROA_TTM_YoY",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "ROA_TTM / 去年同期的 ROA_TTM - 1",
+    "remote_path": "/StockManagement/signal/存量/ROA_TTM_YoY.parquet",
+    "remote_bytes": 41415477
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "GrossMargin_TTM_CV",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "过去5年的 GrossMargin 的标准差 / 过去5年的 GrossMargin 的均值",
+    "remote_path": "/StockManagement/signal/存量/GrossMargin_TTM_CV.parquet",
+    "remote_bytes": 40228884
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "GrossMargin_TTM_YoY",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "GrossMargin / 去年同期的 GrossMargin - 1",
+    "remote_path": "/StockManagement/signal/存量/GrossMargin_TTM_YoY.parquet",
+    "remote_bytes": 40765909
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CurrentRatio_LR",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "流动资产合计_最新财报 / 流动负债合计_最新财报",
+    "remote_path": "/StockManagement/signal/存量/CurrentRatio_LR.parquet",
+    "remote_bytes": 47213972
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "QuickRatio_LR",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(流动资产合计_最新财报 - 存货_最新财报) / 流动负债合计_最新财报",
+    "remote_path": "/StockManagement/signal/存量/QuickRatio_LR.parquet",
+    "remote_bytes": 45346188
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "InventoryTurnover",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 销售收入_TTM / (存货_最新财报 + 存货_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/InventoryTurnover.parquet",
+    "remote_bytes": 41897564
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ReceivablesTurnover",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 销售收入_TTM / (应收账款_最新财报 + 应收账款_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/ReceivablesTurnover.parquet",
+    "remote_bytes": 43727453
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "LTDebt2Equity_LR",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "非流动负债合计_最新财报 / 股东权益合计_最新财报",
+    "remote_path": "/StockManagement/signal/存量/LTDebt2Equity_LR.parquet",
+    "remote_bytes": 45562504
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "LTDebt2Equity_LR_YoY",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "(LTDebt2Equity - LTDebt2Equity_去年同期) / ABS(LTDebt2Equity_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/LTDebt2Equity_LR_YoY.parquet",
+    "remote_bytes": 42196727
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCF2CurDebt",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "2 * 经营活动产生的现金流量净额_TTM / (流动负债合计_最新财报 + 流动负债合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/OCF2CurDebt.parquet",
+    "remote_bytes": 43741750
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CurAsset_LR_Gr",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(流动资产合计_最新财报 - 流动资产合计_去年同期) / ABS(流动资产合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/CurAsset_LR_Gr.parquet",
+    "remote_bytes": 42946858
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "FixAsset_LR_Gr",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(固定资产_最新财报 - 固定资产_去年同期) / ABS(固定资产_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/FixAsset_LR_Gr.parquet",
+    "remote_bytes": 43647821
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CurDebt_LR_Gr",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "(流动负债合计_最新财报 - 流动负债合计_去年同期) / ABS(流动负债合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/CurDebt_LR_Gr.parquet",
+    "remote_bytes": 43266074
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Debt_LR_Gr",
+    "大类风格": "质量",
+    "排序方向": "升序",
+    "因子描述": "(负债合计_最新财报 - 负债合计_去年同期) / ABS(负债合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/Debt_LR_Gr.parquet",
+    "remote_bytes": 44303140
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Equity_LR_Gr",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(股东权益合计_最新财报 - 股东权益合计_去年同期) / ABS(股东权益合计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/Equity_LR_Gr.parquet",
+    "remote_bytes": 44107984
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Asset_LR_Gr",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(资产总计_最新财报 - 资产总计_去年同期) / ABS(资产总计_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/Asset_LR_Gr.parquet",
+    "remote_bytes": 44249609
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Piotroski_F_Score",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "(扣除非经常性损益后净利润_TTM > 0) + (经营活动产生的现金流量净额_TTM > 0) + (扣除非经常性损益后净利润_TTM > 扣除非经常性损益后净利润_TTM_去年同期) + (经营活动产生的现金流量净额_TTM > 扣除非经常性损益后净利润_TTM) + (LTDebt2Equity <= LTDebt2Equity_去年同期) + (CurrentRatio > CurrentRatio_去年同期) + (期末总股本 <= 期末总股本_去年同期) + (GrossMargin > GrossMargin_去年同期) + (Sale2Asset > Sale2Asset_去年同期)",
+    "remote_path": "/StockManagement/signal/存量/Piotroski_F_Score.parquet",
+    "remote_bytes": 24733443
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Capex2Revenue",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "构建固定资产、无形资产和其他长期资产支付的现金 / 营业收入_TTM",
+    "remote_path": "/StockManagement/signal/存量/Capex2Revenue.parquet",
+    "remote_bytes": 45931656
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "PROC",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "过去8个季度营业收入相对营业成本的线性回归的残差（取最新一期）",
+    "remote_path": "/StockManagement/signal/存量/PROC.parquet",
+    "remote_bytes": 41463413
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "LPNP",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "净利润相对于营业外收入 & 支付给职工以及为职工支付的现金的回归（过去8个季度）残差",
+    "remote_path": "/StockManagement/signal/存量/LPNP.parquet",
+    "remote_bytes": 38403465
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCFA_Para",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "营业成本相对于固定资产的回归系数(过去8个季度）",
+    "remote_path": "/StockManagement/signal/存量/OCFA_Para.parquet",
+    "remote_bytes": 22914042
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "OCFA_Resd",
+    "大类风格": "质量",
+    "排序方向": "降序",
+    "因子描述": "营业成本相对于固定资产的回归残差(过去8个季度）",
+    "remote_path": "/StockManagement/signal/存量/OCFA_Resd.parquet",
+    "remote_bytes": 22908473
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EPS_FY0_R1M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 EPS_FY0 过去20天的变化率",
+    "remote_path": "/StockManagement/signal/存量/EPS_FY0_R1M.parquet",
+    "remote_bytes": 25451041
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EPS_FY0_R3M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 EPS_FY0 过去60天的变化率",
+    "remote_path": "/StockManagement/signal/存量/EPS_FY0_R3M.parquet",
+    "remote_bytes": 29012928
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EPS_Fwd12M_R1M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 EPS_未来12个月预测值过去20天的变化率",
+    "remote_path": "/StockManagement/signal/存量/EPS_Fwd12M_R1M.parquet",
+    "remote_bytes": 72865413
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EPS_Fwd12M_R3M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 EPS_未来12个月预测值过去60天的变化率",
+    "remote_path": "/StockManagement/signal/存量/EPS_Fwd12M_R3M.parquet",
+    "remote_bytes": 69194009
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_FY0_R1M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 ROE_FY0 过去20天的变化率",
+    "remote_path": "/StockManagement/signal/存量/ROE_FY0_R1M.parquet",
+    "remote_bytes": 28104039
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_FY0_R3M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 ROE_FY0 过去60天的变化率",
+    "remote_path": "/StockManagement/signal/存量/ROE_FY0_R3M.parquet",
+    "remote_bytes": 33320695
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_Fwd12M_R1M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 ROE_未来12个月预测值过去20天的变化率",
+    "remote_path": "/StockManagement/signal/存量/ROE_Fwd12M_R1M.parquet",
+    "remote_bytes": 71651746
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ROE_Fwd12M_R3M",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预期 ROE_未来12个月预测值过去60天的变化率",
+    "remote_path": "/StockManagement/signal/存量/ROE_Fwd12M_R3M.parquet",
+    "remote_bytes": 67397881
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Num_EPS_FY0",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "EPS 预测值的数量 ",
+    "remote_path": "/StockManagement/signal/存量/Num_EPS_FY0.parquet",
+    "remote_bytes": 11902762
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Rating_R1M",
+    "大类风格": "情绪",
+    "排序方向": "升序",
+    "因子描述": "分析师综合评级1个月的变化率",
+    "remote_path": "/StockManagement/signal/存量/Rating_R1M.parquet",
+    "remote_bytes": 14429753
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Rating_R3M",
+    "大类风格": "情绪",
+    "排序方向": "升序",
+    "因子描述": "分析师综合评级3个月的变化率",
+    "remote_path": "/StockManagement/signal/存量/Rating_R3M.parquet",
+    "remote_bytes": 15942274
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Rating",
+    "大类风格": "情绪",
+    "排序方向": "升序",
+    "因子描述": "分析师综合评级",
+    "remote_path": "/StockManagement/signal/存量/Rating.parquet",
+    "remote_bytes": 13948863
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "TargetReturn",
+    "大类风格": "情绪",
+    "排序方向": "降序",
+    "因子描述": "一致预测目标价 / 收盘价 - 1",
+    "remote_path": "/StockManagement/signal/存量/TargetReturn.parquet",
+    "remote_bytes": 58819476
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "EPS_FY0_CV",
+    "大类风格": "情绪",
+    "排序方向": "升序",
+    "因子描述": "一致预期 EPS_FY0 的标准差 / ABS(一致预期 EPS_FY0)",
+    "remote_path": "/StockManagement/signal/存量/EPS_FY0_CV.parquet",
+    "remote_bytes": 18938685
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedVolatility_240D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去240天日收益率数据计算的标准差",
+    "remote_path": "/StockManagement/signal/存量/RealizedVolatility_240D.parquet",
+    "remote_bytes": 120901217
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedVolatility_60D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去60天日收益率数据计算的标准差",
+    "remote_path": "/StockManagement/signal/存量/RealizedVolatility_60D.parquet",
+    "remote_bytes": 129609862
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedVolatility_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天日收益率数据计算的标准差",
+    "remote_path": null,
+    "remote_bytes": null
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedSkewness_60D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去60天日收益率数据计算的偏度",
+    "remote_path": "/StockManagement/signal/存量/RealizedSkewness_60D.parquet",
+    "remote_bytes": 129576751
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedSkewness_240D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去240天日收益率数据计算的偏度",
+    "remote_path": "/StockManagement/signal/存量/RealizedSkewness_240D.parquet",
+    "remote_bytes": 120869245
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedKurtosis_60D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去60天日收益率数据计算的丰度",
+    "remote_path": "/StockManagement/signal/存量/RealizedKurtosis_60D.parquet",
+    "remote_bytes": 129565215
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RealizedKurtosis_240D",
+    "大类风格": "另类",
+    "排序方向": "降序",
+    "因子描述": "过去240天日收益率数据计算的丰度",
+    "remote_path": "/StockManagement/signal/存量/RealizedKurtosis_240D.parquet",
+    "remote_bytes": 120874811
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "IVR_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "1 - Fama-French回归的调整r方",
+    "remote_path": "/StockManagement/signal/存量/IVR_20D.parquet",
+    "remote_bytes": 133097178
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "IVFF_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "Fama-French回归残差项的年化波动率",
+    "remote_path": "/StockManagement/signal/存量/IVFF_20D.parquet",
+    "remote_bytes": 134770260
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Close_Ln",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "收盘价的自然对数",
+    "remote_path": "/StockManagement/signal/存量/Close_Ln.parquet",
+    "remote_bytes": 44422640
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "MaxReturn_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天日收益率的最大值",
+    "remote_path": "/StockManagement/signal/存量/MaxReturn_20D.parquet",
+    "remote_bytes": 44797048
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "MarketCap",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "总市值",
+    "remote_path": "/StockManagement/signal/存量/MarketCap.parquet",
+    "remote_bytes": 124281759
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "MktCap_Ln",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "总市值的自然对数",
+    "remote_path": "/StockManagement/signal/存量/MktCap_Ln.parquet",
+    "remote_bytes": 133750854
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "FloatCap",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "流通市值",
+    "remote_path": "/StockManagement/signal/存量/FloatCap.parquet",
+    "remote_bytes": 128160843
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "FloatCap_Ln",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "流通市值的自然对数",
+    "remote_path": "/StockManagement/signal/存量/FloatCap_Ln.parquet",
+    "remote_bytes": 134079007
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Asset_LR",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "总资产",
+    "remote_path": "/StockManagement/signal/存量/Asset_LR.parquet",
+    "remote_bytes": 50326326
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Asset_LR_Ln",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "资产总计_最新财报的自然对数",
+    "remote_path": "/StockManagement/signal/存量/Asset_LR_Ln.parquet",
+    "remote_bytes": 50599393
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_TTM",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "营业收入",
+    "remote_path": "/StockManagement/signal/存量/Revenue_TTM.parquet",
+    "remote_bytes": 49231516
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Revenue_TTM_Ln",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "营业收入_TTM的自然对数",
+    "remote_path": "/StockManagement/signal/存量/Revenue_TTM_Ln.parquet",
+    "remote_bytes": 48609845
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "High2Low_5D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去5天的复权最高收盘价/过去5天的复权最低收盘价",
+    "remote_path": "/StockManagement/signal/存量/High2Low_5D.parquet",
+    "remote_bytes": 118156144
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "High2Low_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天的复权最高收盘价/过去20天的复权最低收盘价",
+    "remote_path": "/StockManagement/signal/存量/High2Low_20D.parquet",
+    "remote_bytes": 106903254
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "High2Low_60D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去60天的复权最高收盘价/过去60天的复权最低收盘价",
+    "remote_path": "/StockManagement/signal/存量/High2Low_60D.parquet",
+    "remote_bytes": 86528458
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Close2MaxClose_240D",
+    "大类风格": "另类",
+    "排序方向": "降序",
+    "因子描述": "复权收盘价 / 过去240天的复权收盘价最大值 - 1",
+    "remote_path": "/StockManagement/signal/存量/Close2MaxClose_240D.parquet",
+    "remote_bytes": 117570105
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CloseTrend_240D_Reg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去240天的复权收盘价的变化率, 以回归方式计算",
+    "remote_path": "/StockManagement/signal/存量/CloseTrend_240D_Reg.parquet",
+    "remote_bytes": 127470709
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "CL",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "以 (收盘价 - 最低价) / 最低价 计算收益率, 返回过去5天收益率的和",
+    "remote_path": "/StockManagement/signal/存量/CL.parquet",
+    "remote_bytes": 135708801
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "DayReturn_5D_Reg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去5天5日收益率相对于[0,1,2,3,4]的回归系数",
+    "remote_path": "/StockManagement/signal/存量/DayReturn_5D_Reg.parquet",
+    "remote_bytes": 135098989
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Bias_5D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "（当前复权收盘价-过去5天的复权收盘价均值）/过去5天的复权收盘价",
+    "remote_path": "/StockManagement/signal/存量/Bias_5D.parquet",
+    "remote_bytes": 131709864
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Bias_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "（当前复权收盘价-过去20天的复权收盘价均值）/过去20天的复权收盘价",
+    "remote_path": "/StockManagement/signal/存量/Bias_20D.parquet",
+    "remote_bytes": 131427407
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Bias_60D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "（当前复权收盘价-过去60天的复权收盘价均值）/过去60天的复权收盘价",
+    "remote_path": "/StockManagement/signal/存量/Bias_60D.parquet",
+    "remote_bytes": 129567608
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Turnover_Close_5D_Corr",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去5天的复权收盘价与过去5天的换手率的秩相关系数",
+    "remote_path": "/StockManagement/signal/存量/Turnover_Close_5D_Corr.parquet",
+    "remote_bytes": 30870464
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Turnover_Close_20D_Corr",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天的复权收盘价与过去20天的换手率的秩相关系数",
+    "remote_path": "/StockManagement/signal/存量/Turnover_Close_20D_Corr.parquet",
+    "remote_bytes": 51286875
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Turnover_Close_60D_Corr",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去60天的复权收盘价与过去60天的换手率的秩相关系数",
+    "remote_path": "/StockManagement/signal/存量/Turnover_Close_60D_Corr.parquet",
+    "remote_bytes": 128714723
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "High2Low_Vol_5D_Corr",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去5天每天（复权最高价/复权最低价）与成交量秩相关系数",
+    "remote_path": "/StockManagement/signal/存量/High2Low_Vol_5D_Corr.parquet",
+    "remote_bytes": 28535485
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "High2Low_Vol_20D_Corr",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天每天（复权最高价/复权最低价）与成交量秩相关系数",
+    "remote_path": "/StockManagement/signal/存量/High2Low_Vol_20D_Corr.parquet",
+    "remote_bytes": 42757639
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "High2Low_Vol_60D_Corr",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去60天每天（复权最高价/复权最低价）与成交量秩相关系数",
+    "remote_path": "/StockManagement/signal/存量/High2Low_Vol_60D_Corr.parquet",
+    "remote_bytes": 94251414
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RSI_5D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "5日内收盘涨幅的移动平均值/(5日内收盘涨幅移动均值+5日内收盘跌幅移动均值) ×100",
+    "remote_path": "/StockManagement/signal/存量/RSI_5D.parquet",
+    "remote_bytes": 111965010
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RSI_20D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "20日内收盘涨幅的移动平均值/(20日内收盘涨幅移动均值+20日内收盘跌幅移动均值) ×100",
+    "remote_path": "/StockManagement/signal/存量/RSI_20D.parquet",
+    "remote_bytes": 112958257
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RSI_60D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "60日内收盘涨幅的移动平均值/(60日内收盘涨幅移动均值+60日内收盘跌幅移动均值) ×100",
+    "remote_path": "/StockManagement/signal/存量/RSI_60D.parquet",
+    "remote_bytes": 114261997
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Amount_20D_Avg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天日均成交额",
+    "remote_path": "/StockManagement/signal/存量/Amount_20D_Avg.parquet",
+    "remote_bytes": 131553257
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Amount_240D_Avg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去240天日均成交额",
+    "remote_path": "/StockManagement/signal/存量/Amount_240D_Avg.parquet",
+    "remote_bytes": 120886965
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Turnover_20D_Avg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天日均换手率",
+    "remote_path": "/StockManagement/signal/存量/Turnover_20D_Avg.parquet",
+    "remote_bytes": 131606107
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Turnover_240D_Avg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去240天日均换手率",
+    "remote_path": "/StockManagement/signal/存量/Turnover_240D_Avg.parquet",
+    "remote_bytes": 121313566
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ILLIQ_20D",
+    "大类风格": "另类",
+    "排序方向": "降序",
+    "因子描述": "过去20天 AVERAGE(日涨跌幅绝对值 / 日成交金额)",
+    "remote_path": "/StockManagement/signal/存量/ILLIQ_20D.parquet",
+    "remote_bytes": 131525005
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "ILLIQ_240D",
+    "大类风格": "另类",
+    "排序方向": "降序",
+    "因子描述": "过去240天 AVERAGE(日涨跌幅绝对值 / 日成交金额)",
+    "remote_path": "/StockManagement/signal/存量/ILLIQ_240D.parquet",
+    "remote_bytes": 120910510
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Vol_20D_240D_Avg",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天日均成交量 / 过去240天日均成交量",
+    "remote_path": "/StockManagement/signal/存量/Vol_20D_240D_Avg.parquet",
+    "remote_bytes": 118857843
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Vol_20D_CV",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "过去20天日成交量的标准差 / 过去20天日均成交量",
+    "remote_path": "/StockManagement/signal/存量/Vol_20D_CV.parquet",
+    "remote_bytes": 131463384
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Free_FloatCap",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "自由流通市值",
+    "remote_path": null,
+    "remote_bytes": null
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "FreeFloatCap_Ln",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "自由流通市值对数",
+    "remote_path": null,
+    "remote_bytes": null
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Num_Emp",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "员工人数",
+    "remote_path": "/StockManagement/signal/存量/Num_Emp.parquet",
+    "remote_bytes": 39369689
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SmallTradeFlow_1D",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": "散户量差(仅主动) / 成交量",
+    "remote_path": null,
+    "remote_bytes": null
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "BuyMinusSell_5D_Amount",
+    "大类风格": "另类",
+    "排序方向": "降序",
+    "因子描述": "主买总额 - 主卖总额 过去5天的和",
+    "remote_path": "/StockManagement/signal/存量/BuyMinusSell_5D_Amount.parquet",
+    "remote_bytes": 107140867
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "BuyMinusSell_5D_Vol",
+    "大类风格": "另类",
+    "排序方向": "降序",
+    "因子描述": "主买总量 - 主卖总量 过去5天的和",
+    "remote_path": "/StockManagement/signal/存量/BuyMinusSell_5D_Vol.parquet",
+    "remote_bytes": 103186138
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "RV",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": null,
+    "remote_path": "/StockManagement/signal/存量/RV.parquet",
+    "remote_bytes": 69806169
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "Rating_adj",
+    "大类风格": "另类",
+    "排序方向": "升序",
+    "因子描述": null,
+    "remote_path": "/StockManagement/signal/存量/Rating_adj.parquet",
+    "remote_bytes": 75379888
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SUR1",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": null,
+    "remote_path": "/StockManagement/signal/存量/SUR1.parquet",
+    "remote_bytes": 38732459
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SUR0",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": null,
+    "remote_path": "/StockManagement/signal/存量/SUR0.parquet",
+    "remote_bytes": 38778598
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SUE1",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": null,
+    "remote_path": "/StockManagement/signal/存量/SUE1.parquet",
+    "remote_bytes": 39431269
+  },
+  {
+    "频率分组": "低频因子",
+    "因子名称": "SUE0",
+    "大类风格": "成长",
+    "排序方向": "降序",
+    "因子描述": null,
+    "remote_path": "/StockManagement/signal/存量/SUE0.parquet",
+    "remote_bytes": 39239076
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rtn5_mean",
+    "排序方向": "降序",
+    "因子描述": "5分钟收益率的均值",
+    "remote_path": "/StockManagement/signal/存量/rtn5_mean.parquet",
+    "remote_bytes": 103370740
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "real_var",
+    "排序方向": "降序",
+    "因子描述": "已实现方差",
+    "remote_path": "/StockManagement/signal/存量/real_var.parquet",
+    "remote_bytes": 103370765
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "real_skew",
+    "排序方向": "降序",
+    "因子描述": "收益率偏度",
+    "remote_path": "/StockManagement/signal/存量/real_skew.parquet",
+    "remote_bytes": 103370777
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "real_kurt",
+    "排序方向": "降序",
+    "因子描述": "收益率峰度",
+    "remote_path": "/StockManagement/signal/存量/real_kurt.parquet",
+    "remote_bytes": 103370782
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rv_up",
+    "排序方向": "降序",
+    "因子描述": "上行收益率已实现方差",
+    "remote_path": "/StockManagement/signal/存量/rv_up.parquet",
+    "remote_bytes": 103420890
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rv_down",
+    "排序方向": "降序",
+    "因子描述": "下行收益率已实现方差",
+    "remote_path": "/StockManagement/signal/存量/rv_down.parquet",
+    "remote_bytes": 103420830
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rv_umd",
+    "排序方向": "降序",
+    "因子描述": "分钟收益率上下行已实现方差之差除以已实现方差",
+    "remote_path": "/StockManagement/signal/存量/rv_umd.parquet",
+    "remote_bytes": 103029535
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "nos_gs",
+    "排序方向": "降序",
+    "因子描述": "收益率噪音偏离因子：基于高斯核密度估计分钟收益率偏离正态分布的程度",
+    "remote_path": "/StockManagement/signal/存量/nos_gs.parquet",
+    "remote_bytes": 17982011
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "exRtn_maxVal",
+    "排序方向": "降序",
+    "因子描述": "收益率极大值幅度：基于VaR计算分钟收益率的极大值均值",
+    "remote_path": "/StockManagement/signal/存量/exRtn_maxVal.parquet",
+    "remote_bytes": 103276916
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "exRtn_minFre",
+    "排序方向": "降序",
+    "因子描述": "收益率极小值出现概率：基于VaR计算极小值出现的频率",
+    "remote_path": "/StockManagement/signal/存量/exRtn_minFre.parquet",
+    "remote_bytes": 103420877
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "gmm_mean",
+    "排序方向": "降序",
+    "因子描述": "大额投资者的操作能力：基于混合高斯模型，计算跳价期收益率均值",
+    "remote_path": "/StockManagement/signal/存量/gmm_mean.parquet",
+    "remote_bytes": 103478379
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "gmm_meandif",
+    "排序方向": "降序",
+    "因子描述": "个股的日内弹性：基于混合高斯模型，计算跳价期收益率均值-震荡期收益率均值",
+    "remote_path": "/StockManagement/signal/存量/gmm_meandif.parquet",
+    "remote_bytes": 103478386
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "gmm_wgtdif",
+    "排序方向": "降序",
+    "因子描述": "个股的日内弹性：基于混合高斯模型，计算跳价期权重-震荡期权重",
+    "remote_path": "/StockManagement/signal/存量/gmm_wgtdif.parquet",
+    "remote_bytes": 103478361
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "gmm_mean2wgt",
+    "排序方向": "降序",
+    "因子描述": "大额投资者的操作能力：基于混合高斯模型，计算跳价期收益率均值",
+    "remote_path": "/StockManagement/signal/存量/gmm_mean2wgt.parquet",
+    "remote_bytes": 36271131
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "gmm_meandif2wgtdif",
+    "排序方向": "降序",
+    "因子描述": "个股的日内弹性：基于混合高斯模型，计算跳价期收益率均值-震荡期收益率均值",
+    "remote_path": "/StockManagement/signal/存量/gmm_meandif2wgtdif.parquet",
+    "remote_bytes": 103476518
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "logvol_90tail",
+    "排序方向": "降序",
+    "因子描述": "对数成交量厚尾：90%分位数以上占比",
+    "remote_path": "/StockManagement/signal/存量/logvol_90tail.parquet",
+    "remote_bytes": 103507764
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "logvol_10tail",
+    "排序方向": "降序",
+    "因子描述": "对数成交量厚尾：10%分位数以下占比",
+    "remote_path": "/StockManagement/signal/存量/logvol_10tail.parquet",
+    "remote_bytes": 5912840
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "volroc_skew",
+    "排序方向": "降序",
+    "因子描述": "15分钟成交量变化率偏度",
+    "remote_path": "/StockManagement/signal/存量/volroc_skew.parquet",
+    "remote_bytes": 84132528
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "volroc_kurt",
+    "排序方向": "降序",
+    "因子描述": "15分钟成交量变化率峰度",
+    "remote_path": "/StockManagement/signal/存量/volroc_kurt.parquet",
+    "remote_bytes": 103283384
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cumsumvol_mean",
+    "排序方向": "降序",
+    "因子描述": "累计成交量均值",
+    "remote_path": "/StockManagement/signal/存量/cumsumvol_mean.parquet",
+    "remote_bytes": 70577312
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cumsumvol_std",
+    "排序方向": "降序",
+    "因子描述": "累计成交量标准差",
+    "remote_path": "/StockManagement/signal/存量/cumsumvol_std.parquet",
+    "remote_bytes": 103345217
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "logvol_skew",
+    "排序方向": "降序",
+    "因子描述": "对数分钟成交量的偏度",
+    "remote_path": "/StockManagement/signal/存量/logvol_skew.parquet",
+    "remote_bytes": 12192466
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "vol_entropy",
+    "排序方向": "降序",
+    "因子描述": "成交的不稳定性：基于分桶熵刻画个股分钟成交量的不稳定性",
+    "remote_path": "/StockManagement/signal/存量/vol_entropy.parquet",
+    "remote_bytes": 93076690
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "vol_maxmean",
+    "排序方向": "降序",
+    "因子描述": "成交量激增：基于重采样和极值分布计算分钟成交量极大值均值",
+    "remote_path": "/StockManagement/signal/存量/vol_maxmean.parquet",
+    "remote_bytes": 103268379
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "vol_maxstd",
+    "排序方向": "降序",
+    "因子描述": "成交量激增：基于重采样和极值分布计算分钟成交量极大值标准差",
+    "remote_path": "/StockManagement/signal/存量/vol_maxstd.parquet",
+    "remote_bytes": 103268374
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "vsa_ratio",
+    "排序方向": "降序",
+    "因子描述": "个股超跌情况：基于同价成交量刻画个股跌出支撑位的幅度",
+    "remote_path": "/StockManagement/signal/存量/vsa_ratio.parquet",
+    "remote_bytes": 61319046
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "vsa_low2max",
+    "排序方向": "降序",
+    "因子描述": "同价成交量趋势因子：通过数值化同价成交量分析图构建因子",
+    "remote_path": "/StockManagement/signal/存量/vsa_low2max.parquet",
+    "remote_bytes": 103345144
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "vsa_high2min",
+    "排序方向": "降序",
+    "因子描述": "同价成交量趋势因子：通过数值化同价成交量分析图构建因子",
+    "remote_path": "/StockManagement/signal/存量/vsa_high2min.parquet",
+    "remote_bytes": 103344734
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "foc_Comb",
+    "排序方向": "降序",
+    "因子描述": "收益率与成交量占比的一阶自相关系数",
+    "remote_path": "/StockManagement/signal/存量/foc_Comb.parquet",
+    "remote_bytes": 75713986
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "DW_Comb",
+    "排序方向": "降序",
+    "因子描述": "收益率与成交量占比的D-W统计量",
+    "remote_path": "/StockManagement/signal/存量/DW_Comb.parquet",
+    "remote_bytes": 103335134
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rho_Comb",
+    "排序方向": "降序",
+    "因子描述": "收益率与成交量占比的残差自相关系数",
+    "remote_path": "/StockManagement/signal/存量/rho_Comb.parquet",
+    "remote_bytes": 102825341
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "LBQ_Comb",
+    "排序方向": "降序",
+    "因子描述": "基于收益率与成交量占比刻画非同步交易程度",
+    "remote_path": "/StockManagement/signal/存量/LBQ_Comb.parquet",
+    "remote_bytes": 102996792
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "highStdRtn_mean",
+    "排序方向": "降序",
+    "因子描述": "高波动率下的收益率均值",
+    "remote_path": "/StockManagement/signal/存量/highStdRtn_mean.parquet",
+    "remote_bytes": 103113898
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rtn_condVaR",
+    "排序方向": "降序",
+    "因子描述": "存在股价相关性下的VaR",
+    "remote_path": "/StockManagement/signal/存量/rtn_condVaR.parquet",
+    "remote_bytes": 103179660
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "flashCrashProb",
+    "排序方向": "降序",
+    "因子描述": "“闪电崩盘”概率因子",
+    "remote_path": "/StockManagement/signal/存量/flashCrashProb.parquet",
+    "remote_bytes": 102581189
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rvc_cor",
+    "排序方向": "降序",
+    "因子描述": "分钟收益率与成交量占比相关系数",
+    "remote_path": "/StockManagement/signal/存量/rvc_cor.parquet",
+    "remote_bytes": 101632878
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "rhl_cor",
+    "排序方向": "降序",
+    "因子描述": "分钟收益率与分钟最高价最低价变化率相关系数",
+    "remote_path": "/StockManagement/signal/存量/rhl_cor.parquet",
+    "remote_bytes": 101846302
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "voh_cor",
+    "排序方向": "降序",
+    "因子描述": "正分钟收益率样本下分钟收益率与成交量占比相关系数",
+    "remote_path": "/StockManagement/signal/存量/voh_cor.parquet",
+    "remote_bytes": 101795843
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "te_r2v",
+    "排序方向": "降序",
+    "因子描述": "量价非线性因果关系",
+    "remote_path": "/StockManagement/signal/存量/te_r2v.parquet",
+    "remote_bytes": 98829590
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "te_v2r",
+    "排序方向": "降序",
+    "因子描述": "量价非线性因果关系",
+    "remote_path": "/StockManagement/signal/存量/te_v2r.parquet",
+    "remote_bytes": 102257364
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cutVol_timeVar",
+    "排序方向": "降序",
+    "因子描述": "交易时间基础因子",
+    "remote_path": "/StockManagement/signal/存量/cutVol_timeVar.parquet",
+    "remote_bytes": 101874168
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cutVol_rtnMean",
+    "排序方向": "降序",
+    "因子描述": "交易时间基础因子",
+    "remote_path": "/StockManagement/signal/存量/cutVol_rtnMean.parquet",
+    "remote_bytes": 101861094
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cutVol_rtnVar",
+    "排序方向": "降序",
+    "因子描述": "交易时间基础因子",
+    "remote_path": "/StockManagement/signal/存量/cutVol_rtnVar.parquet",
+    "remote_bytes": 101869309
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cutVol_timeCor",
+    "排序方向": "降序",
+    "因子描述": "交易持续期刻画",
+    "remote_path": "/StockManagement/signal/存量/cutVol_timeCor.parquet",
+    "remote_bytes": 91700265
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "cutVol_entropy",
+    "排序方向": "降序",
+    "因子描述": "交易持续期刻画",
+    "remote_path": "/StockManagement/signal/存量/cutVol_entropy.parquet",
+    "remote_bytes": 102017104
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "negV_mean",
+    "排序方向": "降序",
+    "因子描述": "V型特征因子",
+    "remote_path": "/StockManagement/signal/存量/negV_mean.parquet",
+    "remote_bytes": 103644414
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "negV_max",
+    "排序方向": "降序",
+    "因子描述": "V型特征因子",
+    "remote_path": "/StockManagement/signal/存量/negV_max.parquet",
+    "remote_bytes": 103644395
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "flashCrashV",
+    "排序方向": "降序",
+    "因子描述": "V型特征下的“闪电崩盘”概率因子",
+    "remote_path": "/StockManagement/signal/存量/flashCrashV.parquet",
+    "remote_bytes": 103020526
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDSRtn_byV",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDSRtn_byV.parquet",
+    "remote_bytes": 95901416
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDSStd_byV",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDSStd_byV.parquet",
+    "remote_bytes": 96260913
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDS2Rtn_byV",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDS2Rtn_byV.parquet",
+    "remote_bytes": 100649986
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDS2Std_byV",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDS2Std_byV.parquet",
+    "remote_bytes": 101987356
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrStdMean_byV",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrStdMean_byV.parquet",
+    "remote_bytes": 102074422
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrStdStd_byV",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrStdStd_byV.parquet",
+    "remote_bytes": 102074332
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrRtnMean_byV",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrRtnMean_byV.parquet",
+    "remote_bytes": 102074375
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrRtnStd_byV",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrRtnStd_byV.parquet",
+    "remote_bytes": 101899031
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "peerDS_byV",
+    "排序方向": "降序",
+    "因子描述": "同伴显著性",
+    "remote_path": "/StockManagement/signal/存量/peerDS_byV.parquet",
+    "remote_bytes": 102002597
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDSRtn_byT",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDSRtn_byT.parquet",
+    "remote_bytes": 101468974
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDSVol_byT",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDSVol_byT.parquet",
+    "remote_bytes": 101499374
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDS2Rtn_byT",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDS2Rtn_byT.parquet",
+    "remote_bytes": 101317677
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDS2Vol_byT",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDS2Vol_byT.parquet",
+    "remote_bytes": 101314735
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrRtnMean_byT",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrRtnMean_byT.parquet",
+    "remote_bytes": 102542535
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrRtnStd_byT",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrRtnStd_byT.parquet",
+    "remote_bytes": 102542556
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrVolMean_byT",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrVolMean_byT.parquet",
+    "remote_bytes": 102542564
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrVolStd_byT",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrVolStd_byT.parquet",
+    "remote_bytes": 102542594
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "peerDS_byT",
+    "排序方向": "降序",
+    "因子描述": "同伴显著性",
+    "remote_path": "/StockManagement/signal/存量/peerDS_byT.parquet",
+    "remote_bytes": 102094513
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDSVol_byP",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDSVol_byP.parquet",
+    "remote_bytes": 101247060
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDSStd_byP",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDSStd_byP.parquet",
+    "remote_bytes": 101247095
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDS2Vol_byP",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDS2Vol_byP.parquet",
+    "remote_bytes": 101062808
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "intraDS2Std_byP",
+    "排序方向": "降序",
+    "因子描述": "日内显著性",
+    "remote_path": "/StockManagement/signal/存量/intraDS2Std_byP.parquet",
+    "remote_bytes": 101062845
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrStdMean_byP",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrStdMean_byP.parquet",
+    "remote_bytes": 101900651
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrStdStd_byP",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrStdStd_byP.parquet",
+    "remote_bytes": 101900654
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrVolMean_byP",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrVolMean_byP.parquet",
+    "remote_bytes": 101900685
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "corrVolStd_byP",
+    "排序方向": "降序",
+    "因子描述": "日内量价相似度矩阵",
+    "remote_path": "/StockManagement/signal/存量/corrVolStd_byP.parquet",
+    "remote_bytes": 101900675
+  },
+  {
+    "频率分组": "高频因子",
+    "因子名称": "peerDS_byP",
+    "排序方向": "降序",
+    "因子描述": "同伴显著性",
+    "remote_path": "/StockManagement/signal/存量/peerDS_byP.parquet",
+    "remote_bytes": 101583669
+  }
+]
