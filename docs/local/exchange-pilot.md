@@ -10,7 +10,7 @@
 | 2024-11-22 | 300001.SZ | 22.57 | 22.57 | 15:00 实报与日收同价，归桶待核 |
 | 2025-12-31 | 600004.SH | 9.46 | 9.46 | 15:00 实报与日收同价，归桶待核 |
 
-三笔 HTTP 查询、原始响应及冻结表均已记录 SHA-256。沪市使用官方日 K，深市使用官方股票行情报表 `1815_stock`。报表的成交量和成交金额覆盖当日所有交易方式。上述响应缺少竞价阶段的逐笔股数，继续保留为空。 逐键对账（本地 `artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/daily_controls.csv`） · 原始响应（本地 `artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/source`） · 脚本（本地 `artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/pilot.py`） · 哈希验收（本地 `artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/verification.json`）
+三笔 HTTP 查询、原始响应及冻结表均已记录 SHA-256。沪市使用官方日 K，深市使用官方股票行情报表 `1815_stock`。报表的成交量和成交金额覆盖当日所有交易方式。上述响应缺少竞价阶段的逐笔股数，继续保留为空。 [逐键对账](../../artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/daily_controls.csv) · [原始响应](../../artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/source) · [脚本](../../artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/pilot.py) · [哈希验收](../../artifacts/minute-cleaning/20261116T190114+0800-exchange-pilot/verification.json)
 
 ## 交易所逐笔入口
 

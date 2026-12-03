@@ -1,16 +1,16 @@
 # ITA 分钟数据最终版
 
-交付：本地 `outputs/final-factor-data-20261116`。覆盖 2016-01-04 至 2025-12-31、2,430 个市场交易日和固定 499 股。本交付是 ITA 新研究和重跑的[唯一数据集](../../README.md#唯一数据源)。TRD_Dalyr 快照 `20261111T171040402190+0800` 是配套日线的上游来源。
+交付：[`outputs/final-factor-data-20261116/`](../../outputs/final-factor-data-20261116/)。覆盖 2016-01-04 至 2025-12-31、2,430 个市场交易日和固定 499 股。本交付是 ITA 新研究和重跑的[唯一数据集](../../README.md#唯一数据源)。TRD_Dalyr 快照 `20261111T171040402190+0800` 是配套日线的上游来源。
 
-2026-11-17 已核对当前发布的表结构。接入时参照[最终版字段字典](final-factor-data-fields.md)核验主键、类型及空值，并按所用因子库，从[分钟 Alpha158 因子说明](minute-alpha158.md) 或[世坤分钟版可用公式清单](minute-alpha101/selected.json)选取公式所需的字段和位置。
+2026-11-17 已核对当前发布的表结构。接入时参照[最终版字段字典](final-factor-data-fields.md)核验主键、类型及空值，并按所用因子库，从[分钟 Alpha158 因子说明](minute-alpha158.md) 或[世坤分钟版可用公式清单](../../outputs/minute-alpha101-20261123/selected.json)选取公式所需的字段和位置。
 
 | 文件 | 内容 |
 | --- | --- |
-| 本地 `outputs/final-factor-data-20261116/daily_inputs.parquet` | 1,009,083 个证券日，冻结主表逐值保留，只新增连接键 `code,date`。信号日遵循 `research_eligible`；因子输入从 [日线字段字典](daily-fields.md)按公式选列，审计字段不作信号。 |
-| 本地 `outputs/final-factor-data-20261116/minutes` | 年度 Parquet，60,770,152 个网格键。仅对当日有交易的证券保留固定 61 个源时间标签，主键 `code,date,clock`。有效价格是未复权实报价；`vol` 为股数、`amount` 为元、`vwap` 为两者之比。清洗复现及整日分钟审计可用 `scan_minutes()` 查上游。 |
-| 本地 `outputs/final-factor-data-20261116/minute_eligibility.parquet` | 与日线同键，含窗口适用数、逐字段有效数、资格标记。无交易行保留，分钟计数为空，因子族资格为 false。 |
-| 本地 `outputs/final-factor-data-20261116/outcomes.parquet` | 单独保存 d+1、d+2 收盘证据、d+1 竞价状态与 `forward_return_d1_d2`。两个端点均有效且冻结主表的 d+2 连续日含红利收益有效时才有标签。期末超界、停牌和不合格报价留空。按信号日 `code,date` 连接，仅用于标签与执行检查。 |
-| 本地 `outputs/final-factor-data-20261116/calendar.parquet`、本地 `outputs/final-factor-data-20261116/coverage_by_date.csv`、本地 `outputs/final-factor-data-20261116/manifest.json` | 市场交易日历、日截面覆盖和输入输出 SHA-256。`_matched` 按该资格、`research_eligible` 和有效标签取交集；`_strict` 为七字段整窗齐全数。 |
+| [`daily_inputs.parquet`](../../outputs/final-factor-data-20261116/daily_inputs.parquet) | 1,009,083 个证券日，冻结主表逐值保留，只新增连接键 `code,date`。信号日遵循 `research_eligible`；因子输入从 [日线字段字典](daily-fields.md)按公式选列，审计字段不作信号。 |
+| [`minutes/`](../../outputs/final-factor-data-20261116/minutes/) | 年度 Parquet，60,770,152 个网格键。仅对当日有交易的证券保留固定 61 个源时间标签，主键 `code,date,clock`。有效价格是未复权实报价；`vol` 为股数、`amount` 为元、`vwap` 为两者之比。清洗复现及整日分钟审计可用 `scan_minutes()` 查上游。 |
+| [`minute_eligibility.parquet`](../../outputs/final-factor-data-20261116/minute_eligibility.parquet) | 与日线同键，含窗口适用数、逐字段有效数、资格标记。无交易行保留，分钟计数为空，因子族资格为 false。 |
+| [`outcomes.parquet`](../../outputs/final-factor-data-20261116/outcomes.parquet) | 单独保存 d+1、d+2 收盘证据、d+1 竞价状态与 `forward_return_d1_d2`。两个端点均有效且冻结主表的 d+2 连续日含红利收益有效时才有标签。期末超界、停牌和不合格报价留空。按信号日 `code,date` 连接，仅用于标签与执行检查。 |
+| [`calendar.parquet`](../../outputs/final-factor-data-20261116/calendar.parquet)、[`coverage_by_date.csv`](../../outputs/final-factor-data-20261116/coverage_by_date.csv)、[`manifest.json`](../../outputs/final-factor-data-20261116/manifest.json) | 市场交易日历、日截面覆盖和输入输出 SHA-256。`_matched` 按该资格、`research_eligible` 和有效标签取交集；`_strict` 为七字段整窗齐全数。 |
 
 1. **按公式取资格。** `lag=0` 为源 14:56，`lag=60` 为 13:56，`w60` 为 `lag < 60`。固定两端点的 60 分钟收益用 `ret60_endpoints_ok`，取同日 14:56 收盘价除以 13:56 收盘价减一。路径波动等要求全部依赖的价格有效：例如 60 个相邻一分钟收益需要 `w60_close_path_ok` 且 `lag60_close_ok`，不可删掉空分钟后把不相邻标签当成一分钟。OHLC、量额、逐分钟 VWAP 分别使用 `wN_ohlc_ok`、`wN_turnover_ok`、`wN_vwap_path_ok`；仅依赖单字段的公式可直接用相应 `wN_<字段>_ok == N`。窗口总 VWAP 要求完整量额和正的总量，计算 `sum(amount) / sum(vol)`。
 2. **保留缺失语义。** `applicable=false` 为临停或熔断时段，最终因子输入为空。适用的正常无成交分钟保留真实零量额，不填价格；未知或冲突字段留空，原因见 `reason` 及原验收的 `gaps_YYYY.parquet`。不插值、不前向填充、不缩短固定窗，也不以日线量额替代分钟量额。聚合前检查资格，避免 `sum` 跳过空值后把部分窗口误当全窗。
