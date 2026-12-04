@@ -1,0 +1,26 @@
+{
+  "snapshot": "2026-12-03",
+  "group": 2,
+  "minute_snapshot": "halt batch 014",
+  "financial_snapshot": "accepted batch 029; relay_030 excluded",
+  "financial_excluded": 40,
+  "source_manifest_sha256": "048a517c89041962c5930f92b46f43a8ac0b5e15eb0a9be7454aa8a8fd50af19",
+  "audit_code_sha256": "3a5c2604823d109f8825a152ca79ac857158456f810cac1792e261f03bdef227",
+  "duckdb_version": "2.0.1",
+  "research_eligible": false,
+  "outputs": {
+    "分钟原始异常-2016.csv": "acbd67d78483cd660d8cee7ef47ec9512c695c6e9b397b924ea74f20c0346cea",
+    "分钟原始异常-2017.csv": "3027fad38f77d88aa595ec09ae38e9837a7118d6c41ec44f903f58c44d8c87c8",
+    "分钟原始异常-2018.csv": "975634f810a75e056cae0af24cdc88403401559898b172a090ac2d781d53ec11",
+    "分钟原始异常-2019.csv": "447372b97221d17b6153acce1a9f10bb877da0b10a26f7cfbe75569d52cdd0f1",
+    "分钟原始异常-2020.csv": "c1061370d180072787c646d1749196146ed8d1ee139508da6281b1622e3851a3",
+    "分钟原始异常-2021.csv": "23cdf8697278e3358ddc9acc88a4a9785bb7ae9e971624950079c7d4a9119f5f",
+    "分钟原始异常-2022.csv": "8951d9f9edc05a02548feef2d216f037cf36ff3ec7513f434d7f5b4db1515ed7",
+    "分钟原始异常-2023.csv": "d1e5357e7256b391c3af74c15f8b4995550d89b8de560df2ec06266734ace3a2",
+    "分钟原始异常-2024.csv": "0d59daa0d12ea4f8cf469ac0d731f7cd2f3f685879b4a3ef902f64ae16eb8b95",
+    "分钟原始异常-2025.csv": "bd3cc008990bd5137ada6b90d38a81fafa7b96260472246c0177d8bdf8a7ff0a",
+    "分钟待核对账.csv": "dec277b88880f8a539c55d58cb955307c49a5fe29f4d53461091cb998afc2606",
+    "在途排除.csv": "3366297242cc896380b1c71d87907d045d2f9ce4d10661f0f5bb85fc9e9af98c",
+    "财报逐期对账.csv": "7af818f4c1640f497e0e8a86acf311d0e11894ea645f1a550f17f3a24ad181d6"
+  }
+}
