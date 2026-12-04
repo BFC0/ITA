@@ -1,0 +1,127 @@
+{
+  "status": "passed_programmatic_readback",
+  "created_at": "2026-12-04T12:07:23.638334+08:00",
+  "checks": [
+    {
+      "check": "queue_count",
+      "passed": true,
+      "detail": 50
+    },
+    {
+      "check": "queue_unique",
+      "passed": true,
+      "detail": "code + report_period"
+    },
+    {
+      "check": "queue_exact",
+      "passed": true,
+      "detail": "50 input keys"
+    },
+    {
+      "check": "relay_030_excluded",
+      "passed": true,
+      "detail": "000878.SZ remains in relay 030"
+    },
+    {
+      "check": "mapping_count",
+      "passed": true,
+      "detail": 273
+    },
+    {
+      "check": "mapping_unique",
+      "passed": true,
+      "detail": "statement row keys"
+    },
+    {
+      "check": "FS_Combas_complete_link",
+      "passed": true,
+      "detail": "91 rows"
+    },
+    {
+      "check": "FS_Comins_complete_link",
+      "passed": true,
+      "detail": "91 rows"
+    },
+    {
+      "check": "FS_Comscfd_complete_link",
+      "passed": true,
+      "detail": "91 rows"
+    },
+    {
+      "check": "target_values_match_source",
+      "passed": true,
+      "detail": "273 rows"
+    },
+    {
+      "check": "independent_signal_days",
+      "passed": true,
+      "detail": "40 standard periods"
+    },
+    {
+      "check": "first_date_counts",
+      "passed": true,
+      "detail": 40
+    },
+    {
+      "check": "nonstandard_pending",
+      "passed": true,
+      "detail": "10 nonstandard keys"
+    },
+    {
+      "check": "target_verified_counts",
+      "passed": true,
+      "detail": "211 of 213"
+    },
+    {
+      "check": "full_rows_not_overclaimed",
+      "passed": true,
+      "detail": "no full-row verification claimed"
+    },
+    {
+      "check": "pending_target_keys",
+      "passed": true,
+      "detail": [
+        {
+          "Accper": "2017-12-31",
+          "Typrep": "A",
+          "table": "FS_Comins"
+        },
+        {
+          "Accper": "2018-06-30",
+          "Typrep": "A",
+          "table": "FS_Comins"
+        }
+      ]
+    },
+    {
+      "check": "evidence_file_count",
+      "passed": true,
+      "detail": 50
+    },
+    {
+      "check": "pdf_page_line_readback",
+      "passed": true,
+      "detail": "211 verified target rows"
+    },
+    {
+      "check": "input_hashes",
+      "passed": true,
+      "detail": "49 files"
+    },
+    {
+      "check": "output_hashes",
+      "passed": true,
+      "detail": "60 files"
+    },
+    {
+      "check": "summary_consistent",
+      "passed": true,
+      "detail": "summary counts"
+    }
+  ],
+  "verified_target_rows": 211,
+  "expected_pending_target_rows": 2,
+  "expected_nonstandard_pending_keys": 10,
+  "human_independent_review_completed": false,
+  "note": "程序独立回读已通过；按项目规范仍需另一组员复核后签收"
+}

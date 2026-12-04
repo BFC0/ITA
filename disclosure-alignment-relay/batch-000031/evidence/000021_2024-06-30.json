@@ -1,0 +1,226 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2024-06-30",
+  "report_type": "h1",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "28,135,720,223.82",
+      "required": true,
+      "verified": true,
+      "page": 53,
+      "statement": "合并资产负债表",
+      "line": "资产总计                        28,135,720,223.82         27,382,654,775.73",
+      "numeric_candidate_pages": [
+        7,
+        53,
+        54
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "16,429,079,589.18",
+      "required": true,
+      "verified": true,
+      "page": 55,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                       16,429,079,589.18       13,778,321,290.16",
+      "numeric_candidate_pages": [
+        55,
+        56
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "7,054,564,140.96",
+      "required": true,
+      "verified": true,
+      "page": 57,
+      "statement": "合并利润表",
+      "line": "一、营业收入                                                7,054,564,140.96        7,740,568,953.87",
+      "numeric_candidate_pages": [
+        7,
+        14,
+        15,
+        57
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "648,730,603.24",
+      "required": true,
+      "verified": true,
+      "page": 58,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                                                     648,730,603.24       289,409,939.00",
+      "numeric_candidate_pages": [
+        58
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "603,355,927.73",
+      "required": true,
+      "verified": true,
+      "page": 59,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                            603,355,927.73        -630,967,499.00",
+      "numeric_candidate_pages": [
+        15,
+        59
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "66,552,418.52",
+      "required": true,
+      "verified": true,
+      "page": 60,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                66,552,418.52      522,980,794.54",
+      "numeric_candidate_pages": [
+        60
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "28,135,720,223.82",
+      "required": true,
+      "verified": true,
+      "page": 53,
+      "statement": "合并资产负债表",
+      "line": "资产总计                        28,135,720,223.82         27,382,654,775.73",
+      "numeric_candidate_pages": [
+        7,
+        53,
+        54
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "16,429,079,589.18",
+      "required": true,
+      "verified": true,
+      "page": 55,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                       16,429,079,589.18       13,778,321,290.16",
+      "numeric_candidate_pages": [
+        55,
+        56
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "7,054,564,140.96",
+      "required": true,
+      "verified": true,
+      "page": 57,
+      "statement": "合并利润表",
+      "line": "一、营业收入                                                7,054,564,140.96        7,740,568,953.87",
+      "numeric_candidate_pages": [
+        7,
+        14,
+        15,
+        57
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "648,730,603.24",
+      "required": true,
+      "verified": true,
+      "page": 58,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                                                     648,730,603.24       289,409,939.00",
+      "numeric_candidate_pages": [
+        58
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "603,355,927.73",
+      "required": true,
+      "verified": true,
+      "page": 59,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                            603,355,927.73        -630,967,499.00",
+      "numeric_candidate_pages": [
+        15,
+        59
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "66,552,418.52",
+      "required": true,
+      "verified": true,
+      "page": 60,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                66,552,418.52      522,980,794.54",
+      "numeric_candidate_pages": [
+        60
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 6,
+  "target_fields_required": 6,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2024-08-30",
+  "event_id": "1221049682",
+  "event_title": "2024年半年度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2024-08-30/1221049682.PDF",
+  "candidate_date": "2024-08-30",
+  "sha256": "769e2ea36a401cb97df35e43a3da51b2b17c06f2adc777172dea0c50b0445b81",
+  "signal_day": "2024-09-02",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2024-06-30.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

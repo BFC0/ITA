@@ -1,0 +1,128 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2024-09-30",
+  "report_type": "q3",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "29,154,329,448.12",
+      "required": true,
+      "verified": true,
+      "page": 9,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                      29,154,329,448.12                  27,382,654,775.73",
+      "numeric_candidate_pages": [
+        3,
+        9,
+        10
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "10,851,685,615.18",
+      "required": true,
+      "verified": true,
+      "page": 10,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                         10,851,685,615.18                  10,971,402,550.20",
+      "numeric_candidate_pages": [
+        2,
+        10
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "27,332,036.51",
+      "required": true,
+      "verified": true,
+      "page": 14,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                 27,332,036.51                   -1,529,856,037.44",
+      "numeric_candidate_pages": [
+        14
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "29,154,329,448.12",
+      "required": true,
+      "verified": true,
+      "page": 9,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                      29,154,329,448.12                  27,382,654,775.73",
+      "numeric_candidate_pages": [
+        3,
+        9,
+        10
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "10,851,685,615.18",
+      "required": true,
+      "verified": true,
+      "page": 10,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                         10,851,685,615.18                  10,971,402,550.20",
+      "numeric_candidate_pages": [
+        2,
+        10
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "27,332,036.51",
+      "required": true,
+      "verified": true,
+      "page": 14,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                 27,332,036.51                   -1,529,856,037.44",
+      "numeric_candidate_pages": [
+        14
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 3,
+  "target_fields_required": 3,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2024-10-30",
+  "event_id": "1221558134",
+  "event_title": "2024年三季度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2024-10-30/1221558134.PDF",
+  "candidate_date": "2024-10-30",
+  "sha256": "07c6c83a4a3359a50c47aa30598992770df31d64aef6320ae83815c20699ba5e",
+  "signal_day": "2024-10-31",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2024-09-30.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

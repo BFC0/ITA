@@ -1,0 +1,32 @@
+{
+  "input_status_counts": [
+    {
+      "previous_work_status": "reviewed_pending",
+      "len": 40
+    },
+    {
+      "previous_work_status": "unreviewed",
+      "len": 10
+    }
+  ],
+  "output_status_counts": [
+    {
+      "work_status": "first_date_verified",
+      "len": 40
+    },
+    {
+      "work_status": "reviewed_pending",
+      "len": 10
+    }
+  ],
+  "relay_030_code": "000878.SZ",
+  "relay_030_overlap": 0,
+  "historical_evidence_keys": 40,
+  "historical_date_event_signal_agreements": 40,
+  "confirmed_first_dates": 40,
+  "confirmed_target_rows": 211,
+  "confirmed_full_rows": 0,
+  "next_batch_candidate": "000039.SZ",
+  "shared_progress_updated": false,
+  "note": "本文件仅为组员一新批次，需另一组员独立复核后再更新共享进度"
+}

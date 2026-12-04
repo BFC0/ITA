@@ -1,0 +1,159 @@
+{
+  "team": 1,
+  "batch": 31,
+  "code": "000021.SZ",
+  "market": "SZ",
+  "queue_keys": 50,
+  "standard_period_keys": 40,
+  "nonstandard_period_keys": 10,
+  "first_date_verified_keys": 40,
+  "first_date_coverage_all": 0.8,
+  "first_date_coverage_standard": 1.0,
+  "target_required_rows": 213,
+  "target_verified_rows": 211,
+  "target_pending_rows": 2,
+  "target_coverage": 0.9906103286384976,
+  "target_complete_keys": 38,
+  "full_row_verified_rows": 0,
+  "in_sample_signal_keys": 39,
+  "out_of_sample_keys": 1,
+  "previous_target_verified_rows": 59,
+  "newly_verified_target_rows": 152,
+  "previous_date_event_signal_agreements": 40,
+  "mapping_rows_including_nonstandard": 273,
+  "current_query_events": 12,
+  "current_correction_events": 0,
+  "by_year": [
+    {
+      "year": "2016",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 24,
+      "target_verified": 24,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2017",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 24,
+      "target_verified": 23,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2018",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 24,
+      "target_verified": 23,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2019",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 24,
+      "target_verified": 24,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2020",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 24,
+      "target_verified": 24,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2021",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 21,
+      "target_verified": 21,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2022",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 18,
+      "target_verified": 18,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2023",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 18,
+      "target_verified": 18,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2024",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 18,
+      "target_verified": 18,
+      "out_of_sample": 0
+    },
+    {
+      "year": "2025",
+      "keys": 5,
+      "first_date_verified": 4,
+      "target_rows": 18,
+      "target_verified": 18,
+      "out_of_sample": 1
+    }
+  ],
+  "by_report_type": [
+    {
+      "report_type": "annual",
+      "keys": 10,
+      "first_date_verified": 10,
+      "target_rows": 60,
+      "target_verified": 59
+    },
+    {
+      "report_type": "h1",
+      "keys": 10,
+      "first_date_verified": 10,
+      "target_rows": 60,
+      "target_verified": 59
+    },
+    {
+      "report_type": "other",
+      "keys": 10,
+      "first_date_verified": 0,
+      "target_rows": 0,
+      "target_verified": 0
+    },
+    {
+      "report_type": "q1",
+      "keys": 10,
+      "first_date_verified": 10,
+      "target_rows": 48,
+      "target_verified": 48
+    },
+    {
+      "report_type": "q3",
+      "keys": 10,
+      "first_date_verified": 10,
+      "target_rows": 45,
+      "target_verified": 45
+    }
+  ],
+  "by_market": [
+    {
+      "market": "SZ",
+      "keys": 50,
+      "first_date_verified": 40,
+      "target_rows": 213,
+      "target_verified": 211
+    }
+  ],
+  "pending_scope": [
+    "2017-12-31 与 2018-06-30 的合并营业收入仅有营业总收入原行，保留 2 行待补证",
+    "10 个非标准截止日未定位对应首发全文，保留待补证",
+    "本批仅逐项验收目标字段，全部三表行的其余字段未验收，row_version_verified 均为 false"
+  ]
+}

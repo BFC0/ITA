@@ -1,0 +1,207 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2018-06-30",
+  "report_type": "h1",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "14,882,434,069.89",
+      "required": true,
+      "verified": true,
+      "page": 48,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                            14,882,434,069.89               16,599,483,730.27",
+      "numeric_candidate_pages": [
+        6,
+        48,
+        49
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "7,668,177,071.45",
+      "required": true,
+      "verified": true,
+      "page": 50,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                                     7,668,177,071.45             7,868,871,178.96",
+      "numeric_candidate_pages": [
+        50,
+        51
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "762,987,764.20",
+      "required": true,
+      "verified": true,
+      "page": 53,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                                                     762,987,764.20         1,191,713,984.66",
+      "numeric_candidate_pages": [
+        53
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "61,522,352.48",
+      "required": true,
+      "verified": true,
+      "page": 54,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                  61,522,352.48            -18,504,473.27",
+      "numeric_candidate_pages": [
+        16,
+        54
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "262,394,314.12",
+      "required": true,
+      "verified": true,
+      "page": 55,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                  262,394,314.12         -267,759,306.75",
+      "numeric_candidate_pages": [
+        55
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "14,882,434,069.89",
+      "required": true,
+      "verified": true,
+      "page": 48,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                            14,882,434,069.89               16,599,483,730.27",
+      "numeric_candidate_pages": [
+        6,
+        48,
+        49
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "7,668,177,071.45",
+      "required": true,
+      "verified": true,
+      "page": 50,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                                     7,668,177,071.45             7,868,871,178.96",
+      "numeric_candidate_pages": [
+        50,
+        51
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "8,264,991,735.06",
+      "required": true,
+      "verified": false,
+      "page": null,
+      "statement": null,
+      "line": null,
+      "numeric_candidate_pages": [
+        6,
+        16,
+        52
+      ],
+      "reason": "首发对应报表仅列营业总收入，未单列营业收入；需字段映射或更正版本证据"
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "762,987,764.20",
+      "required": true,
+      "verified": true,
+      "page": 53,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                                                     762,987,764.20         1,191,713,984.66",
+      "numeric_candidate_pages": [
+        53
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "61,522,352.48",
+      "required": true,
+      "verified": true,
+      "page": 54,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                  61,522,352.48            -18,504,473.27",
+      "numeric_candidate_pages": [
+        16,
+        54
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "262,394,314.12",
+      "required": true,
+      "verified": true,
+      "page": 55,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                  262,394,314.12         -267,759,306.75",
+      "numeric_candidate_pages": [
+        55
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 5,
+  "target_fields_required": 6,
+  "target_fields_complete": false,
+  "row_version_verified": false,
+  "reason": "首发对应报表仅列营业总收入，未单列营业收入；需字段映射或更正版本证据",
+  "verified_date": "2018-08-18",
+  "event_id": "1205305114",
+  "event_title": "2018年半年度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2018-08-18/1205305114.PDF",
+  "candidate_date": "2018-08-18",
+  "sha256": "0b8809efadc5d9e3e3e7220a0eb24a2681e38144f5abd0ad5052c995e40384d0",
+  "signal_day": "2018-08-20",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000001\\000021_2018-06-30.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

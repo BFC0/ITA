@@ -1,0 +1,128 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2022-09-30",
+  "report_type": "q3",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "28,476,954,235.96",
+      "required": true,
+      "verified": true,
+      "page": 10,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                     28,476,954,235.96                  27,048,915,810.62",
+      "numeric_candidate_pages": [
+        3,
+        10,
+        11
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "12,012,026,889.69",
+      "required": true,
+      "verified": true,
+      "page": 11,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                         12,012,026,889.69                  12,267,669,423.97",
+      "numeric_candidate_pages": [
+        2,
+        11
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-3,038,763,015.92",
+      "required": true,
+      "verified": true,
+      "page": 15,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                              -3,038,763,015.92                   2,070,316,528.31",
+      "numeric_candidate_pages": [
+        15
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "28,476,954,235.96",
+      "required": true,
+      "verified": true,
+      "page": 10,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                     28,476,954,235.96                  27,048,915,810.62",
+      "numeric_candidate_pages": [
+        3,
+        10,
+        11
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "12,012,026,889.69",
+      "required": true,
+      "verified": true,
+      "page": 11,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                         12,012,026,889.69                  12,267,669,423.97",
+      "numeric_candidate_pages": [
+        2,
+        11
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-3,038,763,015.92",
+      "required": true,
+      "verified": true,
+      "page": 15,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                              -3,038,763,015.92                   2,070,316,528.31",
+      "numeric_candidate_pages": [
+        15
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 3,
+  "target_fields_required": 3,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2022-10-28",
+  "event_id": "1214936718",
+  "event_title": "2022年三季度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2022-10-28/1214936718.PDF",
+  "candidate_date": "2022-10-28",
+  "sha256": "9e0c839e604b1c43c713ca2ac347b316cb3463f954bc2d283247c9617cb0fa9e",
+  "signal_day": "2022-10-31",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2022-09-30.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

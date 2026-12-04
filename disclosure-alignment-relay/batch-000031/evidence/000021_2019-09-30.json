@@ -1,0 +1,220 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2019-09-30",
+  "report_type": "q3",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "17,022,948,393.88",
+      "required": true,
+      "verified": true,
+      "page": 17,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                          17,022,948,393.88             15,539,378,939.58",
+      "numeric_candidate_pages": [
+        3,
+        17,
+        19
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "9,032,460,250.88",
+      "required": true,
+      "verified": true,
+      "page": 20,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                                                            9,032,460,250.88               7,902,440,937.23",
+      "numeric_candidate_pages": [
+        20,
+        21
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "10,086,099,432.80",
+      "required": true,
+      "verified": true,
+      "page": 25,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                              10,086,099,432.80              12,611,111,508.98",
+      "numeric_candidate_pages": [
+        3,
+        25
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "1,348,485,561.29",
+      "required": true,
+      "verified": true,
+      "page": 27,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                                                                       1,348,485,561.29               1,046,227,868.05",
+      "numeric_candidate_pages": [
+        27
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-493,125,294.70",
+      "required": true,
+      "verified": true,
+      "page": 30,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                    -493,125,294.70                314,933,958.75",
+      "numeric_candidate_pages": [
+        30
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "-222,487,589.40",
+      "required": true,
+      "verified": true,
+      "page": 32,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                    -222,487,589.40                403,837,195.84",
+      "numeric_candidate_pages": [
+        32
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "17,022,948,393.88",
+      "required": true,
+      "verified": true,
+      "page": 17,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                          17,022,948,393.88             15,539,378,939.58",
+      "numeric_candidate_pages": [
+        3,
+        17,
+        19
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "9,032,460,250.88",
+      "required": true,
+      "verified": true,
+      "page": 20,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                                                            9,032,460,250.88               7,902,440,937.23",
+      "numeric_candidate_pages": [
+        20,
+        21
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "10,086,099,432.80",
+      "required": true,
+      "verified": true,
+      "page": 25,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                              10,086,099,432.80              12,611,111,508.98",
+      "numeric_candidate_pages": [
+        3,
+        25
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "1,348,485,561.29",
+      "required": true,
+      "verified": true,
+      "page": 27,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                                                                       1,348,485,561.29               1,046,227,868.05",
+      "numeric_candidate_pages": [
+        27
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-493,125,294.70",
+      "required": true,
+      "verified": true,
+      "page": 30,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                    -493,125,294.70                314,933,958.75",
+      "numeric_candidate_pages": [
+        30
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "-222,487,589.40",
+      "required": true,
+      "verified": true,
+      "page": 32,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                    -222,487,589.40                403,837,195.84",
+      "numeric_candidate_pages": [
+        32
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 6,
+  "target_fields_required": 6,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2019-10-31",
+  "event_id": "1207045013",
+  "event_title": "2019年第三季度报告全文",
+  "url": "https://static.cninfo.com.cn/finalpage/2019-10-31/1207045013.PDF",
+  "candidate_date": "2019-10-31",
+  "sha256": "af592fb793ce6bb8bb287aa74329b3baead63466952b2e55f04a4dacd6c45a0e",
+  "signal_day": "2019-11-01",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2019-09-30.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

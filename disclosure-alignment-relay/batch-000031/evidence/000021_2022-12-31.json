@@ -1,0 +1,224 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2022-12-31",
+  "report_type": "annual",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "27,812,939,467.81",
+      "required": true,
+      "verified": true,
+      "page": 101,
+      "statement": "合并资产负债表",
+      "line": "资产总计                             27,812,939,467.81   27,048,915,810.62",
+      "numeric_candidate_pages": [
+        9,
+        101,
+        102
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "12,333,192,853.57",
+      "required": true,
+      "verified": true,
+      "page": 103,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                12,333,192,853.57    12,008,553,259.67",
+      "numeric_candidate_pages": [
+        103,
+        104
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "16,118,375,162.38",
+      "required": true,
+      "verified": true,
+      "page": 105,
+      "statement": "合并利润表",
+      "line": "一、营业收入                      五（四十二）       16,118,375,162.38      16,488,253,175.97",
+      "numeric_candidate_pages": [
+        8,
+        20,
+        105
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "571,366,953.41",
+      "required": true,
+      "verified": true,
+      "page": 106,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                         十四（四）            571,366,953.41         484,881,111.47",
+      "numeric_candidate_pages": [
+        106
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-1,977,036,270.36",
+      "required": true,
+      "verified": true,
+      "page": 107,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                              -1,977,036,270.36    3,512,564,432.40",
+      "numeric_candidate_pages": [
+        26,
+        107
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "-98,179,729.18",
+      "required": true,
+      "verified": true,
+      "page": 108,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                             -98,179,729.18       108,761,770.04",
+      "numeric_candidate_pages": [
+        108
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "27,812,939,467.81",
+      "required": true,
+      "verified": true,
+      "page": 101,
+      "statement": "合并资产负债表",
+      "line": "资产总计                             27,812,939,467.81   27,048,915,810.62",
+      "numeric_candidate_pages": [
+        9,
+        101,
+        102
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "12,333,192,853.57",
+      "required": true,
+      "verified": true,
+      "page": 103,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                12,333,192,853.57    12,008,553,259.67",
+      "numeric_candidate_pages": [
+        103,
+        104
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "16,118,375,162.38",
+      "required": true,
+      "verified": true,
+      "page": 105,
+      "statement": "合并利润表",
+      "line": "一、营业收入                      五（四十二）       16,118,375,162.38      16,488,253,175.97",
+      "numeric_candidate_pages": [
+        8,
+        20,
+        105
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "571,366,953.41",
+      "required": true,
+      "verified": true,
+      "page": 106,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                         十四（四）            571,366,953.41         484,881,111.47",
+      "numeric_candidate_pages": [
+        106
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-1,977,036,270.36",
+      "required": true,
+      "verified": true,
+      "page": 107,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                              -1,977,036,270.36    3,512,564,432.40",
+      "numeric_candidate_pages": [
+        26,
+        107
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "-98,179,729.18",
+      "required": true,
+      "verified": true,
+      "page": 108,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                             -98,179,729.18       108,761,770.04",
+      "numeric_candidate_pages": [
+        108
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 6,
+  "target_fields_required": 6,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2023-04-21",
+  "event_id": "1216497188",
+  "event_title": "2022年年度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2023-04-21/1216497188.PDF",
+  "candidate_date": "2023-04-21",
+  "sha256": "e83cd471a633f473d2a16e3366d09a05c92e61b302bd5672c937325badffe753",
+  "signal_day": "2023-04-24",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2022-12-31.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

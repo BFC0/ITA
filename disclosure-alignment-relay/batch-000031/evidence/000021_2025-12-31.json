@@ -1,0 +1,224 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2025-12-31",
+  "report_type": "annual",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "26,697,828,506.61",
+      "required": true,
+      "verified": true,
+      "page": 101,
+      "statement": "合并资产负债表",
+      "line": "资产总计                            26,697,828,506.61   26,773,186,448.82",
+      "numeric_candidate_pages": [
+        8,
+        101,
+        102
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "14,043,882,602.79",
+      "required": true,
+      "verified": true,
+      "page": 103,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                            14,043,882,602.79   17,060,322,806.82",
+      "numeric_candidate_pages": [
+        103,
+        104
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "15,747,393,092.50",
+      "required": true,
+      "verified": true,
+      "page": 105,
+      "statement": "合并利润表",
+      "line": "一、营业收入                    五、（四十六）   15,747,393,092.50   14,827,166,508.53",
+      "numeric_candidate_pages": [
+        8,
+        21,
+        105
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "706,469,449.75",
+      "required": true,
+      "verified": true,
+      "page": 106,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                    十七、（四）       706,469,449.75   1,224,367,113.56",
+      "numeric_candidate_pages": [
+        106
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "2,106,129,400.73",
+      "required": true,
+      "verified": true,
+      "page": 107,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                             2,106,129,400.73     -165,757,231.11",
+      "numeric_candidate_pages": [
+        30,
+        107
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "399,181,546.07",
+      "required": true,
+      "verified": true,
+      "page": 108,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                          399,181,546.07       -213,285,015.55",
+      "numeric_candidate_pages": [
+        108
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "26,697,828,506.61",
+      "required": true,
+      "verified": true,
+      "page": 101,
+      "statement": "合并资产负债表",
+      "line": "资产总计                            26,697,828,506.61   26,773,186,448.82",
+      "numeric_candidate_pages": [
+        8,
+        101,
+        102
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "14,043,882,602.79",
+      "required": true,
+      "verified": true,
+      "page": 103,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                            14,043,882,602.79   17,060,322,806.82",
+      "numeric_candidate_pages": [
+        103,
+        104
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "15,747,393,092.50",
+      "required": true,
+      "verified": true,
+      "page": 105,
+      "statement": "合并利润表",
+      "line": "一、营业收入                    五、（四十六）   15,747,393,092.50   14,827,166,508.53",
+      "numeric_candidate_pages": [
+        8,
+        21,
+        105
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "706,469,449.75",
+      "required": true,
+      "verified": true,
+      "page": 106,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                    十七、（四）       706,469,449.75   1,224,367,113.56",
+      "numeric_candidate_pages": [
+        106
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "2,106,129,400.73",
+      "required": true,
+      "verified": true,
+      "page": 107,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                             2,106,129,400.73     -165,757,231.11",
+      "numeric_candidate_pages": [
+        30,
+        107
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "399,181,546.07",
+      "required": true,
+      "verified": true,
+      "page": 108,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                          399,181,546.07       -213,285,015.55",
+      "numeric_candidate_pages": [
+        108
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 6,
+  "target_fields_required": 6,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2026-04-29",
+  "event_id": "1225227167",
+  "event_title": "2025年年度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225227167.PDF",
+  "candidate_date": "2026-04-29",
+  "sha256": "b8b26fd370ed962a5d1d4b3aef566de91a5661c73ae3eaeaa3dc2dadcf548337",
+  "signal_day": null,
+  "availability_status": "out_of_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2025-12-31.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

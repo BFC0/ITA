@@ -1,0 +1,128 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2023-03-31",
+  "report_type": "q1",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "27,659,049,830.05",
+      "required": true,
+      "verified": true,
+      "page": 10,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                      27,659,049,830.05                  27,812,939,467.81",
+      "numeric_candidate_pages": [
+        3,
+        10,
+        12
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "3,933,775,539.21",
+      "required": true,
+      "verified": true,
+      "page": 12,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                           3,933,775,539.21                    3,650,790,157.67",
+      "numeric_candidate_pages": [
+        2,
+        12
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-491,769,923.06",
+      "required": true,
+      "verified": true,
+      "page": 16,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                               -491,769,923.06                   -1,597,727,893.42",
+      "numeric_candidate_pages": [
+        16
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "27,659,049,830.05",
+      "required": true,
+      "verified": true,
+      "page": 10,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                                                      27,659,049,830.05                  27,812,939,467.81",
+      "numeric_candidate_pages": [
+        3,
+        10,
+        12
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "3,933,775,539.21",
+      "required": true,
+      "verified": true,
+      "page": 12,
+      "statement": "合并利润表",
+      "line": "其中：营业收入                                                           3,933,775,539.21                    3,650,790,157.67",
+      "numeric_candidate_pages": [
+        2,
+        12
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-491,769,923.06",
+      "required": true,
+      "verified": true,
+      "page": 16,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                               -491,769,923.06                   -1,597,727,893.42",
+      "numeric_candidate_pages": [
+        16
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 3,
+  "target_fields_required": 3,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2023-04-29",
+  "event_id": "1216685485",
+  "event_title": "2023年一季度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2023-04-29/1216685485.PDF",
+  "candidate_date": "2023-04-29",
+  "sha256": "ea42cf8884719b24caa25b03eb76fee78356dc78ff58b621d5f6c2faa866b4be",
+  "signal_day": "2023-05-04",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2023-03-31.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}
