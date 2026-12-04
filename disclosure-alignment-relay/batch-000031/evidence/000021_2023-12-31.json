@@ -1,0 +1,224 @@
+{
+  "Stkcd": "000021",
+  "Accper": "2023-12-31",
+  "report_type": "annual",
+  "fields": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "27,382,654,775.73",
+      "required": true,
+      "verified": true,
+      "page": 107,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                  27,382,654,775.73   27,812,939,467.81",
+      "numeric_candidate_pages": [
+        8,
+        107,
+        108
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "13,778,321,290.16",
+      "required": true,
+      "verified": true,
+      "page": 109,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                  13,778,321,290.16  12,333,192,853.57",
+      "numeric_candidate_pages": [
+        109,
+        110
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "14,264,648,386.89",
+      "required": true,
+      "verified": true,
+      "page": 111,
+      "statement": "合并利润表",
+      "line": "一、营业收入                                五、（四十三）               14,264,648,386.89            16,118,375,162.38",
+      "numeric_candidate_pages": [
+        8,
+        21,
+        111
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "1,007,062,014.33",
+      "required": true,
+      "verified": true,
+      "page": 112,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                    十七、（四）    1,007,062,014.33     571,366,953.41",
+      "numeric_candidate_pages": [
+        112
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-945,551,517.70",
+      "required": true,
+      "verified": true,
+      "page": 113,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                 -945,551,517.70        -1,977,036,270.36",
+      "numeric_candidate_pages": [
+        27,
+        113
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "397,691,703.03",
+      "required": true,
+      "verified": true,
+      "page": 114,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                     397,691,703.03         -98,179,729.18",
+      "numeric_candidate_pages": [
+        114
+      ],
+      "reason": null
+    }
+  ],
+  "field_results": [
+    {
+      "table": "FS_Combas",
+      "Typrep": "A",
+      "field": "A001000000",
+      "value": "27,382,654,775.73",
+      "required": true,
+      "verified": true,
+      "page": 107,
+      "statement": "合并资产负债表",
+      "line": "资产总计                                  27,382,654,775.73   27,812,939,467.81",
+      "numeric_candidate_pages": [
+        8,
+        107,
+        108
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Combas",
+      "Typrep": "B",
+      "field": "A001000000",
+      "value": "13,778,321,290.16",
+      "required": true,
+      "verified": true,
+      "page": 109,
+      "statement": "母公司资产负债表",
+      "line": "资产总计                                  13,778,321,290.16  12,333,192,853.57",
+      "numeric_candidate_pages": [
+        109,
+        110
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "A",
+      "field": "B001101000",
+      "value": "14,264,648,386.89",
+      "required": true,
+      "verified": true,
+      "page": 111,
+      "statement": "合并利润表",
+      "line": "一、营业收入                                五、（四十三）               14,264,648,386.89            16,118,375,162.38",
+      "numeric_candidate_pages": [
+        8,
+        21,
+        111
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comins",
+      "Typrep": "B",
+      "field": "B001101000",
+      "value": "1,007,062,014.33",
+      "required": true,
+      "verified": true,
+      "page": 112,
+      "statement": "母公司利润表",
+      "line": "一、营业收入                    十七、（四）    1,007,062,014.33     571,366,953.41",
+      "numeric_candidate_pages": [
+        112
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "A",
+      "field": "C005000000",
+      "value": "-945,551,517.70",
+      "required": true,
+      "verified": true,
+      "page": 113,
+      "statement": "合并现金流量表",
+      "line": "五、现金及现金等价物净增加额                                                 -945,551,517.70        -1,977,036,270.36",
+      "numeric_candidate_pages": [
+        27,
+        113
+      ],
+      "reason": null
+    },
+    {
+      "table": "FS_Comscfd",
+      "Typrep": "B",
+      "field": "C005000000",
+      "value": "397,691,703.03",
+      "required": true,
+      "verified": true,
+      "page": 114,
+      "statement": "母公司现金流量表",
+      "line": "五、现金及现金等价物净增加额                                     397,691,703.03         -98,179,729.18",
+      "numeric_candidate_pages": [
+        114
+      ],
+      "reason": null
+    }
+  ],
+  "first_date_verified": true,
+  "target_fields_verified": 6,
+  "target_fields_required": 6,
+  "target_fields_complete": true,
+  "row_version_verified": false,
+  "reason": "其余字段未逐项回连首发或更正版本",
+  "verified_date": "2024-04-11",
+  "event_id": "1219568873",
+  "event_title": "2023年年度报告",
+  "url": "https://static.cninfo.com.cn/finalpage/2024-04-11/1219568873.PDF",
+  "candidate_date": "2024-04-11",
+  "sha256": "fa04b758c95c7f4574915e9a267b402d3d00f75ac914a26f70c033601ac6d2c6",
+  "signal_day": "2024-04-12",
+  "availability_status": "in_sample",
+  "precision": "date",
+  "previous_evidence": "financial\\evidence\\disclosure-alignment-relay\\batch-000002\\000021_2023-12-31.json",
+  "previous_date_event_signal_agreement": true,
+  "source_snapshots": [
+    "000021_1.json",
+    "000021_2.json",
+    "000021_3.json"
+  ],
+  "current_collection": "collection/000021_cninfo_20261031_20261204.json"
+}

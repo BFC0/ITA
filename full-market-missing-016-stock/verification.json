@@ -1,0 +1,223 @@
+{
+  "status": "passed_programmatic_readback",
+  "created_at": "2026-12-04T12:24:38.913524+08:00",
+  "checks": [
+    {
+      "check": "task_count",
+      "passed": true,
+      "detail": 883
+    },
+    {
+      "check": "task_unique",
+      "passed": true,
+      "detail": "code + date"
+    },
+    {
+      "check": "task_exact",
+      "passed": true,
+      "detail": "883 input keys"
+    },
+    {
+      "check": "all_full_day_pending",
+      "passed": true,
+      "detail": "no full-day confirmation"
+    },
+    {
+      "check": "all_research_window_pending",
+      "passed": true,
+      "detail": "no research-window confirmation"
+    },
+    {
+      "check": "pending_reasons_complete",
+      "passed": true,
+      "detail": "all 883 keys have reasons"
+    },
+    {
+      "check": "candidate_count",
+      "passed": true,
+      "detail": 825
+    },
+    {
+      "check": "candidate_unique",
+      "passed": true,
+      "detail": "code + trade_time"
+    },
+    {
+      "check": "candidate_only_1500",
+      "passed": true,
+      "detail": "only 15:00 keys"
+    },
+    {
+      "check": "circuit_breakers_excluded",
+      "passed": true,
+      "detail": "2016-01-04 and 2016-01-07"
+    },
+    {
+      "check": "paused_excluded",
+      "passed": true,
+      "detail": "no paused candidates"
+    },
+    {
+      "check": "before_values_empty",
+      "passed": true,
+      "detail": "original source remains missing"
+    },
+    {
+      "check": "candidate_keys_match_results",
+      "passed": true,
+      "detail": "825 keys"
+    },
+    {
+      "check": "positive_candidate_count",
+      "passed": true,
+      "detail": 823
+    },
+    {
+      "check": "positive_ohlc_valid",
+      "passed": true,
+      "detail": "positive prices"
+    },
+    {
+      "check": "auction_four_price_equal",
+      "passed": true,
+      "detail": "four prices equal close"
+    },
+    {
+      "check": "vwap_valid",
+      "passed": true,
+      "detail": "amount / volume inside OHLC"
+    },
+    {
+      "check": "zero_candidate_count",
+      "passed": true,
+      "detail": 2
+    },
+    {
+      "check": "zero_amount",
+      "passed": true,
+      "detail": "zero amount"
+    },
+    {
+      "check": "zero_prices_empty",
+      "passed": true,
+      "detail": "zero-volume prices remain null"
+    },
+    {
+      "check": "candidate_close_tolerance",
+      "passed": true,
+      "detail": "0.001 yuan"
+    },
+    {
+      "check": "candidate_daily_volume_tolerance",
+      "passed": true,
+      "detail": "max(1 share, 1 ppm)"
+    },
+    {
+      "check": "candidate_external_grid",
+      "passed": true,
+      "detail": "240 external labels; opening two main labels remain unallocated"
+    },
+    {
+      "check": "candidate_reason_scope",
+      "passed": true,
+      "detail": "candidate status is not full confirmation"
+    },
+    {
+      "check": "overlap_count",
+      "passed": true,
+      "detail": 727
+    },
+    {
+      "check": "overlap_volume",
+      "passed": true,
+      "detail": "727 of 727"
+    },
+    {
+      "check": "overlap_amount",
+      "passed": true,
+      "detail": "727 of 727"
+    },
+    {
+      "check": "overlap_close_expected",
+      "passed": true,
+      "detail": "712 exact; remaining 15 require per-key daily check"
+    },
+    {
+      "check": "overlap_clock_coverage",
+      "passed": true,
+      "detail": 239
+    },
+    {
+      "check": "research_window_not_promoted",
+      "passed": true,
+      "detail": "insufficient per-minute agreement"
+    },
+    {
+      "check": "opening_aggregate_count",
+      "passed": true,
+      "detail": 883
+    },
+    {
+      "check": "opening_time",
+      "passed": true,
+      "detail": "aggregate remains at 09:31"
+    },
+    {
+      "check": "opening_not_allocated",
+      "passed": true,
+      "detail": "no 09:30/09:31 split"
+    },
+    {
+      "check": "window_coverage_unchanged",
+      "passed": true,
+      "detail": "before equals after"
+    },
+    {
+      "check": "coverage_candidate_total",
+      "passed": true,
+      "detail": {
+        "year": "total",
+        "task_days": 883,
+        "circuit_breaker_days": 2,
+        "candidate_1500_days": 825,
+        "research_applicable_days": 881,
+        "close_1456_covered_before": 0,
+        "close_1456_covered_after": 0,
+        "dual_endpoints_covered_before": 0,
+        "dual_endpoints_covered_after": 0,
+        "w60_seven_fields_covered_before": 0,
+        "w60_seven_fields_covered_after": 0
+      }
+    },
+    {
+      "check": "no_formal_research_view",
+      "passed": true,
+      "detail": "candidate patch only"
+    },
+    {
+      "check": "input_hashes",
+      "passed": true,
+      "detail": "8 files"
+    },
+    {
+      "check": "output_hashes",
+      "passed": true,
+      "detail": "12 files"
+    },
+    {
+      "check": "external_source_hash",
+      "passed": true,
+      "detail": "fixed external file"
+    },
+    {
+      "check": "summary_consistent",
+      "passed": true,
+      "detail": "summary counts"
+    }
+  ],
+  "candidate_1500_rows": 825,
+  "full_day_confirmed_days": 0,
+  "research_window_confirmed_days": 0,
+  "human_independent_review_completed": false,
+  "note": "程序独立回读已通过；候选补丁需另一组员复核，完整分钟仍需其他合格来源"
+}

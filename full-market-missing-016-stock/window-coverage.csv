@@ -1,0 +1,6 @@
+year,task_days,circuit_breaker_days,candidate_1500_days,research_applicable_days,close_1456_covered_before,close_1456_covered_after,dual_endpoints_covered_before,dual_endpoints_covered_after,w60_seven_fields_covered_before,w60_seven_fields_covered_after
+2016,175,2,157,173,0,0,0,0,0,0
+2017,244,0,227,244,0,0,0,0,0,0
+2018,243,0,228,243,0,0,0,0,0,0
+2019,221,0,213,221,0,0,0,0,0,0
+total,883,2,825,881,0,0,0,0,0,0

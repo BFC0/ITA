@@ -1,0 +1,54 @@
+{
+  "team": 1,
+  "batch": 16,
+  "code": "001914.SZ",
+  "task_keys": 883,
+  "date_range": [
+    "20160104",
+    "20191213"
+  ],
+  "external_source_sha256": "5b279757b4196f91f29d88582d9ef91a66b7c344f4589feca5666784e527c34c",
+  "overlap_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "overlap_1500": {
+    "clock": "15:00",
+    "rows": 727,
+    "close_matches": 712,
+    "volume_matches": 727,
+    "amount_matches": 727,
+    "max_close_diff": 0.01000213623046875,
+    "max_volume_diff": 0.0,
+    "max_amount_diff": 1.0,
+    "close_match_ratio": 0.9793672627235214,
+    "volume_match_ratio": 1.0,
+    "amount_match_ratio": 1.0,
+    "evaluated_for_candidate_patch": true
+  },
+  "research_window_amount_match_ratio": 0.19056531445193586,
+  "candidate_1500_rows": 825,
+  "candidate_1500_positive_volume_rows": 823,
+  "candidate_1500_zero_volume_rows": 2,
+  "circuit_breaker_excluded_days": 2,
+  "paused_conflict_days": 0,
+  "close_mismatch_days": 55,
+  "daily_volume_mismatch_days": 1,
+  "full_day_confirmed_days": 0,
+  "research_window_confirmed_days": 0,
+  "close_1456_coverage_before_after": [
+    0,
+    0
+  ],
+  "dual_endpoints_coverage_before_after": [
+    0,
+    0
+  ],
+  "w60_seven_fields_coverage_before_after": [
+    0,
+    0
+  ],
+  "status": "evidence_and_candidate_patch_only",
+  "blocking": "09:30–14:56的逐分钟重叠对账不足，不能将此外源直接作为完整清洗分钟；15:00候选也需另一组员复核"
+}
