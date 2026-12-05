@@ -2,23 +2,23 @@
 
 ## 最终版的日线上游快照
 
-2026-11-17 核对。正式日线输入为分钟最终版的 [`daily_inputs.parquet`](../../outputs/final-factor-data-20261116/daily_inputs.parquet)，共 **1,009,083 行、52 列**。它保留上游快照 `20261111T171040402190+0800` 的 50 列，另加连接键 `code, date`。覆盖 2016-01-04 至 2025-12-31、499 只沪深证券、2,430 个市场交易日。其中 996,232 行有源成交，12,851 行为确认停牌或暂停上市的对齐行，980,572 行满足研究样本筛选条件。 [最终版字段字典](final-factor-data-fields.md) · [上游快照清单](../../data/snapshots/artifacts/factor-library/trd-dalyr-clean/20261111T171040402190+0800/manifest.json)
+2026-11-17 核对。正式日线输入为分钟最终版的 `daily_inputs.parquet`（本地归档），共 **1,009,083 行、52 列**。它保留上游快照 `20261111T171040402190+0800` 的 50 列，另加连接键 `code, date`。覆盖 2016-01-04 至 2025-12-31、499 只沪深证券、2,430 个市场交易日。其中 996,232 行有源成交，12,851 行为确认停牌或暂停上市的对齐行，980,572 行满足研究样本筛选条件。 [最终版字段字典](final-factor-data-fields.md) · 上游快照清单（本地归档）
 
 | 文件 | 行 × 列 | 用途 |
 | --- | ---: | --- |
-| [trd_dalyr_clean.parquet](../../data/snapshots/artifacts/factor-library/trd-dalyr-clean/20261111T171040402190+0800/trd_dalyr_clean.parquet) | 1,009,083 × 50 | 配套日线的冻结上游 |
-| [gap_crosscheck.parquet](../../data/snapshots/artifacts/factor-library/trd-dalyr-clean/20261111T171040402190+0800/gap_crosscheck.parquet) | 12,851 × 6 | 停牌缺行与证据 |
-| [anomaly_review.parquet](../../data/snapshots/artifacts/factor-library/trd-dalyr-clean/20261111T171040402190+0800/anomaly_review.parquet) | 54,554 × 21 | 报价、限价或收益异常筛查 |
-| [rule_derived_limits.parquet](../../data/snapshots/artifacts/factor-library/trd-dalyr-official/20261111T150000+0800/rule_derived_limits.parquet) | 128 × 9 | 独立归档的规则推导限价 |
+| trd_dalyr_clean.parquet（本地归档） | 1,009,083 × 50 | 配套日线的冻结上游 |
+| gap_crosscheck.parquet（本地归档） | 12,851 × 6 | 停牌缺行与证据 |
+| anomaly_review.parquet（本地归档） | 54,554 × 21 | 报价、限价或收益异常筛查 |
+| rule_derived_limits.parquet（本地归档） | 128 × 9 | 独立归档的规则推导限价 |
 
-主表 SHA-256 为 `8f1ed95c5e6f62c2c8f433b8eade3d7858b57d6f7ffcc7ba164264682cd24aff`。日历用 Qlib 对齐，停牌对照行情用于审计。上交所行情和派息公告用于修订安琪酵母自 2021-06-29 起的 1,096 条含红利后复权收盘，其中 2 日重算 `Dretwd`。东凌国际 122 个交易日使用公告核验后的有效交易状态。 [安琪酵母修订](../../data/snapshots/artifacts/factor-library/trd-dalyr-angel-yeast/20261111T1707037585255+0800/work_log.md) · [风险警示修订](../../data/snapshots/artifacts/factor-library/trd-dalyr-risk-warning/20261111T1652581213198+0800/work_log.md)
+主表 SHA-256 为 `8f1ed95c5e6f62c2c8f433b8eade3d7858b57d6f7ffcc7ba164264682cd24aff`。日历用 Qlib 对齐，停牌对照行情用于审计。上交所行情和派息公告用于修订安琪酵母自 2021-06-29 起的 1,096 条含红利后复权收盘，其中 2 日重算 `Dretwd`。东凌国际 122 个交易日使用公告核验后的有效交易状态。 安琪酵母修订（本地归档） · 风险警示修订（本地归档）
 
 ## 使用口径
 
 1. **价格和撮合。** `price_adjustment_factor = Adjprcwd / 原始收盘价`，价格基准为上市首日，含现金红利再投资。OHLC、前收参考价、双边限价均以当日因子换算，`Clsprc` 等于 `Adjprcwd`。撮合和按成交价格计算费用时，用相应报价除以因子还原。成交量和成交额保留原单位。
 2. **收益和标签。** 连续市场日的含红利收盘收益用 `return_total_daily_checked`。源收益及 `return_total_source_checked` 可包含首观测和跨停牌收益。交易涨跌幅 `ChangeRatio` 使用交易所前收参考价。开盘到开盘总收益需按实际开盘价和持有期公司行动权益计算，收盘复权因子在除息日包含当天收盘信息。
 3. **停牌、估值与可交易性。** 已确认停牌日的成交股数为 0，实报价格、成交额与收益为空。`reference_close` 可用于估值，连续确认停牌达 300 个市场交易日时留空。`research_eligible` 用于当日收盘后研究筛选。实际下单另查执行日成交、停牌和涨跌停约束。
-4. **核验范围。** 当前版两套收盘收益均通过源内一致性核查。主表成交行仍有 672 对源限价为空，128 对规则推导结果保存在独立补充表。全样本公司行动及上市至样本前的复权倍率尚未逐笔按独立公告核验。 [全量复权核查](../../data/snapshots/artifacts/factor-library/trd-dalyr-recheck/20261111T172119800763+0800/work_log.md) · [CSMAR 字段与公式](https://file.csmar.com/group1/M00/AA/99/CuIKV2XAnKiABeLbAB4nDGC5Ano840.pdf)
+4. **核验范围。** 当前版两套收盘收益均通过源内一致性核查。主表成交行仍有 672 对源限价为空，128 对规则推导结果保存在独立补充表。全样本公司行动及上市至样本前的复权倍率尚未逐笔按独立公告核验。 全量复权核查（本地归档） · [CSMAR 字段与公式](https://file.csmar.com/group1/M00/AA/99/CuIKV2XAnKiABeLbAB4nDGC5Ano840.pdf)
 
 ## 主表字典
 
@@ -171,4 +171,4 @@
 
 ## 复现与历史版本
 
-研究运行记录分钟最终版版本及所用文件的 SHA-256。上游日线的版本与主表哈希由导出清单追溯。清洗代码、输入、补证和验收身份可从当前快照清单追溯。旧运行按其原始清单复现。若接入 FMZ 日 K 线，用有源成交行映射 OHLCV，适配器将 `Trddt` 转为约定的北京时间周期起点毫秒时间戳。 [当前快照验收](../../data/snapshots/artifacts/factor-library/trd-dalyr-clean/20261111T171040402190+0800/verification.json) · [上一版字段文档备份](../../data/snapshots/artifacts/factor-library/trd-dalyr-documentation/20261111T173228921505+0800/before/trd_dalyr.md) · [FMZ Record](https://www.fmz.com/syntax-guide/struct#record)
+研究运行记录分钟最终版版本及所用文件的 SHA-256。上游日线的版本与主表哈希由导出清单追溯。清洗代码、输入、补证和验收身份可从当前快照清单追溯。旧运行按其原始清单复现。若接入 FMZ 日 K 线，用有源成交行映射 OHLCV，适配器将 `Trddt` 转为约定的北京时间周期起点毫秒时间戳。 当前快照验收（本地归档） · 上一版字段文档备份（本地归档） · [FMZ Record](https://www.fmz.com/syntax-guide/struct#record)

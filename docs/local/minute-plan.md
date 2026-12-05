@@ -1,6 +1,6 @@
 # ITA 中证 500 指数增强｜分钟行情清洗与验收方案
 
-2026-11-16（北京时间）制定。本方案记录分钟清洗规则及验收范围。清洗后的[分钟最终版](final-factor-data.md)已登记为唯一研究数据集，可选用严格版[分钟 Alpha158](minute-alpha158-fit.md) 和[世坤 Alpha101 分钟版](../../outputs/minute-alpha101-20261123/README.md) 的可用公式开展日频因子研究。信号使用 d 日源 14:56 及此前的固定窗口，对应 d+1 收盘执行和 d+2 收盘标签到期。
+2026-11-16（北京时间）制定。本方案记录分钟清洗规则及验收范围。清洗后的[分钟最终版](final-factor-data.md)已登记为唯一研究数据集，可选用严格版[分钟 Alpha158](minute-alpha158-fit.md) 和世坤 Alpha101 分钟版（本地归档） 的可用公式开展日频因子研究。信号使用 d 日源 14:56 及此前的固定窗口，对应 d+1 收盘执行和 d+2 收盘标签到期。
 
 ## 执行顺序
 
@@ -27,4 +27,4 @@
 
 本次完成方案修订和入口更新。下一批工作从 14:56 前的窗口与字段缺口盘点开始。
 
-[现行分钟读取与修订说明](minute-fields.md) · [行情数据清洗与验收指南](../../shared/market_data_quality.md) · [既有分钟时点方案](../../data/snapshots/artifacts/factor-library/alpha158-minute-daily-design/20261115T201010+0800/plan.md)
+[现行分钟读取与修订说明](minute-fields.md) · [行情数据清洗与验收指南](../../shared/market_data_quality.md) · 既有分钟时点方案（本地归档）

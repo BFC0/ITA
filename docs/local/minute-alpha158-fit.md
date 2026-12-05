@@ -1,6 +1,6 @@
 # Alpha158 分钟版输入资格验收
 
-本次验收覆盖严格版分钟 Alpha158 的 158 个表达式，公式版本为本地工作区归档 `artifacts/factor-library/alpha158-minute-validation/20261115T195417+0800/audit.py` 中的 `NAMES` 与 `EXPRS`（相对 QuantResearch 根目录）。信号固定在 d 日源 14:56，窗口为同一下午时段的固定 5、10、20、30、60 个分钟位置；`ROC60` 等最长需要第 61 个位置（13:56）。本次验收覆盖数据与公式，正式因子值及模型验证待开展。 [日频研究方案](../../data/snapshots/artifacts/factor-library/alpha158-minute-daily-design/20261115T201010+0800/plan.md)
+本次验收覆盖严格版分钟 Alpha158 的 158 个表达式，公式版本为本地工作区归档 `artifacts/factor-library/alpha158-minute-validation/20261115T195417+0800/audit.py` 中的 `NAMES` 与 `EXPRS`（相对 QuantResearch 根目录）。信号固定在 d 日源 14:56，窗口为同一下午时段的固定 5、10、20、30、60 个分钟位置；`ROC60` 等最长需要第 61 个位置（13:56）。本次验收覆盖数据与公式，正式因子值及模型验证待开展。 日频研究方案（本地归档）
 
 公式、逐因子资格与验收文件的字段说明见 [Alpha158 分钟版因子说明](minute-alpha158.md)。
 
@@ -20,6 +20,6 @@
 
 接入实验时保留原公式和每列的严格资格：先遮挡不合格输入，再遮挡非有限输出。`VMA/VSTD` 建议做一组「保留原式」对照和一组「当期量为零留空」敏感性测试；如采用变体，单独命名并在开发折定规则。首轮不以 158 项全齐作为全局过滤；研究短窗/端点因子与长窗因子的增量时，用共同证券日和标签，并按日期、市场与流动性报告覆盖。未来标签不能进入信号生成或当时可投资范围的判定。
 
-证据位于 [`outputs/alpha158-minute-fit-20261116/`](../../outputs/alpha158-minute-fit-20261116/)：逐公式、逐字段、逐偏移的 [`factor_coverage.csv`](../../outputs/alpha158-minute-fit-20261116/factor_coverage.csv)，逐键 158 列布尔资格的 `input_eligibility.parquet`，以及 `by_date.csv`、`by_year_market.csv`、`by_turnover_market.csv`、`native_sample_validity.parquet` 和 `manifest.json`。复现：`python -B scripts/audit_minute_alpha158.py alpha158-minute-fit-rerun`（需本地归档公式及 Qlib 0.9.8）。
+证据位于 `outputs/alpha158-minute-fit-20261116/`（本地归档）：逐公式、逐字段、逐偏移的 `factor_coverage.csv`（本地归档），逐键 158 列布尔资格的 `input_eligibility.parquet`，以及 `by_date.csv`、`by_year_market.csv`、`by_turnover_market.csv`、`native_sample_validity.parquet` 和 `manifest.json`。复现：`python -B scripts/audit_minute_alpha158.py alpha158-minute-fit-rerun`（需本地归档公式及 Qlib 0.9.8）。
 
 新研究从[分钟数据最终版](final-factor-data.md)重算因子，运行前核验清单中的输入文件哈希。原资格验收脚本同时核验上游冻结日线。历史中证 500 全成分与真实收盘竞价容量仍待补证。

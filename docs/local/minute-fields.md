@@ -1,14 +1,14 @@
 # TRD_Dalyr 股票池分钟行情清洗版
 
-快照 `20261113T165539897346+0800` 覆盖 2016-01-04 至 2025-12-31。499 只股票、2,430 个交易日、243,001,264 条源分钟键全部保留。按 `YYYY/YYYYMMDD.parquet` 分片，`code, trade_time` 为唯一键。 [清洗版 Parquet](../../data/snapshots/data/factor-library/clean/minute_trd_dalyr/20261113T165539897346+0800) · [源分钟行情](../../data/snapshots/projects/factor-library/docs/datasets/minute_trd_dalyr.md)
+快照 `20261113T165539897346+0800` 覆盖 2016-01-04 至 2025-12-31。499 只股票、2,430 个交易日、243,001,264 条源分钟键全部保留。按 `YYYY/YYYYMMDD.parquet` 分片，`code, trade_time` 为唯一键。 清洗版 Parquet（本地归档） · 源分钟行情（本地归档）
 
-[严格审查与验收](../../data/snapshots/projects/factor-library/docs/datasets/min2016_25_audit.md)
+严格审查与验收（本地归档）
 
 正式研究从[分钟数据最终版](final-factor-data.md)读取。13:56–14:56 的研究表结构见[最终版字段字典](final-factor-data-fields.md)。本页说明清洗上游的整日分钟分片、字段和审计入口。
 
 ## 清洗上游读取入口
 
-从 ITA 的 `scripts/` 运行以下 Polars 读法。版本 `20261114T120000+0800` 叠加在冻结分片和上一轮质量修订上，按原分钟键读取。 [续查验收](../../data/snapshots/artifacts/factor-library/min2016-25-cleaning/20261114T120000+0800/work_log.md)
+从 ITA 的 `scripts/` 运行以下 Polars 读法。版本 `20261114T120000+0800` 叠加在冻结分片和上一轮质量修订上，按原分钟键读取。 续查验收（本地归档）
 
 ```python
 from minute_research import scan_minutes, scan_stock_day_corrections
@@ -19,27 +19,27 @@ corrections = scan_stock_day_corrections().filter(date="20160122").collect()
 
 - `auction_backfilled` 表示从外部归档确认有对应的 15:00 成交，并用官方收盘价和已对账的量额重建该分钟。四个未复权价格都取官方收盘价，后复权价格使用冻结日线因子。原状态、质量原因及补录来源可分别查 `base_bar_status`、`minute_quality_reason` 和 `backfill_source`。
 - `research_unavailable` 的八个价格字段和两项量额均为空，涵盖原分钟 VWAP 冲突、已屏蔽的时序异常和仍待补证的尾盘。已证实的临停标为 `intraday_halt` 并保留双零。源量额在冻结分片中可审计。
-- 续查后，默认读取另外屏蔽 1,243 个原因待核的长零成交分钟，涉及缺临停时刻的 IPO 上界分钟、临停边界和聚隆科技个股疑点。复现 2026-11-14 12:00 读取口径时传入 `mask_unverified_zero=False`。 [续查范围与验收](../../data/snapshots/artifacts/factor-library/min2016-25-cross-source/20261114T122835936+0800/work_log.md)
+- 续查后，默认读取另外屏蔽 1,243 个原因待核的长零成交分钟，涉及缺临停时刻的 IPO 上界分钟、临停边界和聚隆科技个股疑点。复现 2026-11-14 12:00 读取口径时传入 `mask_unverified_zero=False`。 续查范围与验收（本地归档）
 - 证券日更正表提供原始差额、已恢复差额及剩余差额。日量额使用 `Dnshrtrd`、`Dnvaltrd`。分钟量额为空时，相应的区间合计及成交量因子须传播缺失。连续分钟收益须检查两个有效价格端点和分钟相邻性。
-- 深交所官方日行情核实的开盘参考前收通过 `scan_stock_day_corrections()` 按 `code, date` 读取。使用 `reference_preclose`，源 09:30 值见 `raw_open_reference`。本轮接入 2024-05-30、2025-05-30、2025-06-13 共 35 条；仅有前收更正的记录，量额差额字段为空。 [对账和验收](../../data/snapshots/artifacts/factor-library/min2016-25-opening-reference/20261115T200000+0800/work_log.md)
+- 深交所官方日行情核实的开盘参考前收通过 `scan_stock_day_corrections()` 按 `code, date` 读取。使用 `reference_preclose`，源 09:30 值见 `raw_open_reference`。本轮接入 2024-05-30、2025-05-30、2025-06-13 共 35 条；仅有前收更正的记录，量额差额字段为空。 对账和验收（本地归档）
 
 ## 2016-01-22 尾盘研究修订
 
-[研究修订分片](../../data/snapshots/artifacts/factor-library/min2016-25-official-tail/20261115T183013986+0800/research_20160122_inferred.parquet) 可用 `pl.scan_parquet(...)` 读取，键和字段沿用当日 `scan_minutes("20160122")`。其中 30 个创业板 15:00 键标为 `bar_status = "auction_inferred_from_daily"`。四价取深交所官方日收盘价，股数取日线与原始分钟的差额，成交额按股数乘官方收盘价推算。用 `bar_status` 筛选推算记录用于敏感性分析，盘中撮合和时序验证应使用正式研究入口。现有证券日覆盖资格按正式研究入口计算。 [逐键对账](../../data/snapshots/artifacts/factor-library/min2016-25-official-tail/20261115T183013986+0800/closing_auction_reconstruction.csv) · [复核与验收](../../data/snapshots/artifacts/factor-library/min2016-25-official-tail/20261115T183013986+0800/work_log.md)
+研究修订分片（本地归档） 可用 `pl.scan_parquet(...)` 读取，键和字段沿用当日 `scan_minutes("20160122")`。其中 30 个创业板 15:00 键标为 `bar_status = "auction_inferred_from_daily"`。四价取深交所官方日收盘价，股数取日线与原始分钟的差额，成交额按股数乘官方收盘价推算。用 `bar_status` 筛选推算记录用于敏感性分析，盘中撮合和时序验证应使用正式研究入口。现有证券日覆盖资格按正式研究入口计算。 逐键对账（本地归档） · 复核与验收（本地归档）
 
 ## 证券日可用性清单
 
-[深市集中断档的官方日级更正表](../../data/snapshots/artifacts/factor-library/min2016-25-official-followup/20261115T190000+0800/official_daily_corrections.parquet)按 `code, date` 连接，覆盖 2016-01-25 和 2016-06-20 的 289 个证券日。用 `official_open/high/low/close` 和 `official_preclose` 做日级分析。`official_shares_all`、`official_yuan_all` 包含大宗交易；需精确股数及与交易所扣除大宗成交后对账的口径，使用 `Dnshrtrd`、`Dnvaltrd`。这张表不改变对应分钟窗口的资格和空值。[复核与验收](../../data/snapshots/artifacts/factor-library/min2016-25-official-followup/20261115T190000+0800/work_log.md)
+深市集中断档的官方日级更正表（本地归档）按 `code, date` 连接，覆盖 2016-01-25 和 2016-06-20 的 289 个证券日。用 `official_open/high/low/close` 和 `official_preclose` 做日级分析。`official_shares_all`、`official_yuan_all` 包含大宗交易；需精确股数及与交易所扣除大宗成交后对账的口径，使用 `Dnshrtrd`、`Dnvaltrd`。这张表不改变对应分钟窗口的资格和空值。复核与验收（本地归档）
 
-[读取当前证券日 Parquet](../../data/snapshots/artifacts/factor-library/min2016-25-quote-coverage/20261115T181018664+0800/stock_day_coverage.parquet)，按 `code, date` 关联，覆盖 1,009,085 个证券日。用 `coverage_status` 区分成交日、全天停牌和上市前占位。只有完整 241 标签且量额无缺失时才提供 `minute_shares`、`minute_yuan`。691,847 个成交日量额完整并通过日线对账；304,385 个成交日含未知分钟，日汇总留空。
+读取当前证券日 Parquet（本地归档），按 `code, date` 关联，覆盖 1,009,085 个证券日。用 `coverage_status` 区分成交日、全天停牌和上市前占位。只有完整 241 标签且量额无缺失时才提供 `minute_shares`、`minute_yuan`。691,847 个成交日量额完整并通过日线对账；304,385 个成交日含未知分钟，日汇总留空。
 
 - `minute_open/high/low/close` 是当前研究分钟的首开、最高、最低、末收；`Opnprc/Hiprc/Loprc/Clsprc` 是冻结日线未复权价格。各自价差大于 0.001 元时，`open_diff/high_diff/low_diff/close_diff` 为真；缺少比较值时为空。部分分钟聚合值仅供诊断。
 - `daily_ohlc_eligible` 仅在成交日量额完整且四价均匹配时为真。量额完整的证券日中，591,108 日通过，69,091 日存在其他价格差异，31,648 日是沪市旧制期间仅收盘价不同；对应 `ohlc_status` 为 `matches_daily`、`daily_price_diff`、`legacy_sh_close_only`。有未知分钟或无成交分别标为 `unknown_minutes`、`no_trade`。
-- 日 OHLC 与日收益优先读取日线；分钟窗口因子仍应独立检查窗口。日价吻合不能证明分钟成交时刻正确。 [本轮核查与验收](../../data/snapshots/artifacts/factor-library/min2016-25-quote-coverage/20261115T181018664+0800/work_log.md) · [上一版数量覆盖与字段说明](../../data/snapshots/artifacts/factor-library/min2016-25-coverage/20261114T181927501+0800/work_log.md)
+- 日 OHLC 与日收益优先读取日线；分钟窗口因子仍应独立检查窗口。日价吻合不能证明分钟成交时刻正确。 本轮核查与验收（本地归档） · 上一版数量覆盖与字段说明（本地归档）
 
 ## 盘中研究修订
 
-对快照 `20261113T165539897346+0800` 应用[修订表](../../data/snapshots/data/factor-library/clean/minute_trd_dalyr/20261113T220240141+0800)。`minute_quality.parquet` 按 `code, trade_time` 左连接，涵盖 71,225 个已有分钟键。两个 2016 年深市集中断档及紧随的量额集中标签、2024-09-27 沪市成交确认异常窗口、攀钢钒钛部分缺量尾盘均有风险标记。2,304 个有披露支持的临停分钟仍保留零量额，公告转载与原始披露分别标记。 [范围、依据及验收](../../data/snapshots/artifacts/factor-library/min2016-25-repair/20261113T220240141+0800/work_log.md)
+对快照 `20261113T165539897346+0800` 应用修订表（本地归档）。`minute_quality.parquet` 按 `code, trade_time` 左连接，涵盖 71,225 个已有分钟键。两个 2016 年深市集中断档及紧随的量额集中标签、2024-09-27 沪市成交确认异常窗口、攀钢钒钛部分缺量尾盘均有风险标记。2,304 个有披露支持的临停分钟仍保留零量额，公告转载与原始披露分别标记。 范围、依据及验收（本地归档）
 
 以下读取方式用于复现 2026-11-13 版。它将异常窗口的研究量额设为空，并按修订资格屏蔽实报及复权 OHLC。用修订键是否命中判断量额覆盖，显式空值代表该分钟量额未知。
 
@@ -119,7 +119,7 @@ import polars as pl
 
 bars = (
     pl.scan_parquet(
-        r"D:\QuantResearch\data\factor-library\clean\minute_trd_dalyr\20261113T165539897346+0800\2025\20251231.parquet"
+        "path/to/20251231.parquet"
     )
     .filter((pl.col("code") == "600298.SH") & pl.col("valid_trade_quote"))
     .select("code", "trade_time", "open", "high", "low", "close", "vol", "amount")
@@ -142,4 +142,4 @@ bars = (
 - **149 个证券日量额与日线不符。** 2016-01-22 深市 148 只股票的 15:00 源记录为零，且全天量额低于日线，清洗版标为疑似缺失收盘成交。2016-03-16 的 `000629.SZ` 有日总量额缺口，具体缺失分钟待查。日线差额只用于核对。
 - **54,412 个证券日的最后有成交分钟收盘与日线收盘不一致。** 54,264 个发生在沪市 2018-08-20 启用收盘集合竞价之前。历史收盘价计算与分钟末价口径的差异可能解释其中一部分。逐日开高低收、量额对账均保留在证据表。 [沪市收盘规则变更](https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20180806_4607055.shtml) · [熔断时收盘价口径](https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20151204_4019390.shtml)
 
-[任务与验收](../../data/snapshots/artifacts/factor-library/minute-trd-dalyr-clean/20261113T165539897346+0800/work_log.md) · [证券日对账](../../data/snapshots/artifacts/factor-library/minute-trd-dalyr-clean/20261113T165539897346+0800/stock_day_reconciliation.parquet) · [分钟异常明细](../../data/snapshots/artifacts/factor-library/minute-trd-dalyr-clean/20261113T165539897346+0800/anomaly_minutes)
+任务与验收（本地归档） · 证券日对账（本地归档） · 分钟异常明细（本地归档）

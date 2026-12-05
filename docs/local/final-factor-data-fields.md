@@ -1,6 +1,6 @@
 # 分钟数据最终版字段字典
 
-2026-11-17 核对。适用版本 [final-factor-data-20261116](../../outputs/final-factor-data-20261116/)。读取前按 [manifest.json](../../outputs/final-factor-data-20261116/manifest.json) 的 `output_sha256` 核验所用文件。数据范围、覆盖率和导出命令见 [最终数据说明](final-factor-data.md)。
+2026-11-17 核对。适用版本 final-factor-data-20261116（本地归档）。读取前按 manifest.json（本地归档） 的 `output_sha256` 核验所用文件。数据范围、覆盖率和导出命令见 [最终数据说明](final-factor-data.md)。
 
 ## 表、主键与时间
 
@@ -30,7 +30,7 @@
 | `vol, amount` | `Float64` | 股数、人民币元。已确认正常零成交可保留 0，未知或不合格留空 |
 | `vwap` | `Float64` | 合格分钟的 `amount / vol`，元/股，零量时为空 |
 
-`reason` 当前取值包括零成交或限价相关状态（`zero_volume`、`price_at_down_limit`、`price_at_up_limit`、`ipo_upper_after_resumption`），时段或证据缺口（`intraday_halt_notice_mirror`、`intraday_halt_primary`、`market_circuit_breaker`、`ipo_upper_notice_unavailable`、`source_timing_boundary`、`source_timing_gap`）和均价冲突（`vwap_ohlc_conflict`）。一个原因可以对应部分字段缺失，计算时以各字段实际空值及对应资格为准。逐键证据见 [分钟验收目录](../../artifacts/minute-cleaning/20261116T182000+0800/) 的年度 `gaps_YYYY.parquet`。
+`reason` 当前取值包括零成交或限价相关状态（`zero_volume`、`price_at_down_limit`、`price_at_up_limit`、`ipo_upper_after_resumption`），时段或证据缺口（`intraday_halt_notice_mirror`、`intraday_halt_primary`、`market_circuit_breaker`、`ipo_upper_notice_unavailable`、`source_timing_boundary`、`source_timing_gap`）和均价冲突（`vwap_ohlc_conflict`）。一个原因可以对应部分字段缺失，计算时以各字段实际空值及对应资格为准。逐键证据见 分钟验收目录（本地归档） 的年度 `gaps_YYYY.parquet`。
 
 ## 窗口资格
 
@@ -47,7 +47,7 @@
 | `wN_turnover_ok`、`wN_vwap_path_ok` | `Boolean` | 窗内量额全齐、每分钟 VWAP 全齐，均要求相关计数等于 `N` |
 | `ret60_endpoints_ok` | `Boolean` | 13:56 和 14:56 两个收盘价有效 |
 
-无分钟窗口时，四类窗级布尔资格及 `ret60_endpoints_ok` 均为 false。整窗验证以固定长度 `N` 为分母。需要 `N` 次相邻分钟变化的因子还需检查额外的历史位置。按 Alpha158 具体公式计算时使用 [逐因子输入资格](minute-alpha158.md)。世坤分钟版按[可用公式清单](../../outputs/minute-alpha101-20261123/selected.json)中的 inputs 和 bars 取字段与窗口。
+无分钟窗口时，四类窗级布尔资格及 `ret60_endpoints_ok` 均为 false。整窗验证以固定长度 `N` 为分母。需要 `N` 次相邻分钟变化的因子还需检查额外的历史位置。按 Alpha158 具体公式计算时使用 [逐因子输入资格](minute-alpha158.md)。世坤分钟版按可用公式清单（本地归档）中的 inputs 和 bars 取字段与窗口。
 
 ## 收盘端点与标签
 
