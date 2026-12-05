@@ -11,7 +11,8 @@
 ## 现行数据与因子
 
 - 两份实验数据包清单（本地归档）
-- [日频因子库与必选 VRB](../FACTORS.md)
+- [指定因子库与必选 VRB](../FACTORS.md)
+- [SFTP 低频因子登记与复算](factors/sftp-low-frequency.md)
 
 ## 历史数据与因子
 

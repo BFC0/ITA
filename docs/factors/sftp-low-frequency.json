@@ -1,0 +1,1604 @@
+{
+  "id": "ita-sftp-low-frequency-v1",
+  "universe": "上市期间全市场证券",
+  "coverage_period": "2013–2026-09",
+  "origin": "ITA 本地目录式重算",
+  "high_frequency_disabled_count": 75,
+  "entries": [
+    {
+      "factor": "Amount_20D_Avg",
+      "feature": "sftp__Amount_20D_Avg",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9427306,
+      "input_groups": [
+        "amount"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Amount_240D_Avg",
+      "feature": "sftp__Amount_240D_Avg",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70150197,
+      "input_groups": [
+        "amount"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Asset_LR",
+      "feature": "sftp__Asset_LR",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99983949,
+      "input_groups": [
+        "total_assets"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Asset_LR_Gr",
+      "feature": "sftp__Asset_LR_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96416479,
+      "input_groups": [
+        "total_assets",
+        "total_assets_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Asset_LR_Ln",
+      "feature": "sftp__Asset_LR_Ln",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99983949,
+      "input_groups": [
+        "total_assets"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "BP_LR",
+      "feature": "sftp__BP_LR",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99881222,
+      "input_groups": [
+        "equity_parent",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "BP_LR_Tangible",
+      "status": "disabled",
+      "reason": "无形资产及商誉"
+    },
+    {
+      "factor": "Bias_20D",
+      "feature": "sftp__Bias_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9427306,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Bias_5D",
+      "feature": "sftp__Bias_5D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9663999,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Bias_60D",
+      "feature": "sftp__Bias_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8855995,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "BuyMinusSell_5D_Amount",
+      "status": "disabled",
+      "reason": "逐笔主动买卖方向与金额/数量"
+    },
+    {
+      "factor": "BuyMinusSell_5D_Vol",
+      "status": "disabled",
+      "reason": "逐笔主动买卖方向与金额/数量"
+    },
+    {
+      "factor": "CFROA_TTM",
+      "feature": "sftp__CFROA_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96374134,
+      "input_groups": [
+        "operating_cf_ttm",
+        "total_assets",
+        "total_assets_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "CFROE_TTM",
+      "feature": "sftp__CFROE_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96361293,
+      "input_groups": [
+        "operating_cf_ttm",
+        "equity_all",
+        "equity_all_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "CL",
+      "feature": "sftp__CL",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9663999,
+      "input_groups": [
+        "raw_close",
+        "low"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Capex2Revenue",
+      "feature": "sftp__Capex2Revenue",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.98724626,
+      "input_groups": [
+        "capex_ttm",
+        "revenue_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Close2MaxClose_240D",
+      "feature": "sftp__Close2MaxClose_240D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70150197,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "CloseTrend_240D_Reg",
+      "feature": "sftp__CloseTrend_240D_Reg",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70150197,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Close_Ln",
+      "feature": "sftp__Close_Ln",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.97296143,
+      "input_groups": [
+        "raw_close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "CurAsset_LR_Gr",
+      "status": "disabled",
+      "reason": "流动资产合计"
+    },
+    {
+      "factor": "CurDebt_LR_Gr",
+      "status": "disabled",
+      "reason": "流动负债合计"
+    },
+    {
+      "factor": "CurrentRatio_LR",
+      "status": "disabled",
+      "reason": "流动资产合计；流动负债合计"
+    },
+    {
+      "factor": "DP_LTM",
+      "feature": "sftp__DP_LTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.67745708,
+      "input_groups": [
+        "cash_div",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "DayReturn_5D_Reg",
+      "feature": "sftp__DayReturn_5D_Reg",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.95835316,
+      "input_groups": [
+        "five_day_return"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Debt_LR_Gr",
+      "feature": "sftp__Debt_LR_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96371994,
+      "input_groups": [
+        "total_liabilities",
+        "total_liabilities_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "EBIT2EV",
+      "status": "disabled",
+      "reason": "缺能核对供应方口径的完整带息债务构成。"
+    },
+    {
+      "factor": "EBITDA2EV",
+      "status": "disabled",
+      "reason": "缺能核对供应方口径的完整带息债务构成。"
+    },
+    {
+      "factor": "EPS_FY0_CV",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EPS_FY0_R1M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EPS_FY0_R3M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EPS_Fwd12M_R1M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EPS_Fwd12M_R3M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EP_FY0",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EP_FY1",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EP_Fwd12M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "EP_LYR",
+      "feature": "sftp__EP_LYR",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9989391,
+      "input_groups": [
+        "annual_net_profit",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "EP_LYR_Deducted",
+      "status": "disabled",
+      "reason": "扣非净利润"
+    },
+    {
+      "factor": "EP_TTM",
+      "feature": "sftp__EP_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99734928,
+      "input_groups": [
+        "net_profit_parent_ttm",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "EP_TTM_Deducted",
+      "status": "disabled",
+      "reason": "扣非净利润"
+    },
+    {
+      "factor": "Equity_LR_Gr",
+      "feature": "sftp__Equity_LR_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96403638,
+      "input_groups": [
+        "equity_all",
+        "equity_all_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "FCFP_LYR",
+      "feature": "sftp__FCFP_LYR",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95844448,
+      "input_groups": [
+        "annual_fcff",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "FCFP_TTM",
+      "feature": "sftp__FCFP_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.91404715,
+      "input_groups": [
+        "fcff_ttm",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "FixAsset_LR_Gr",
+      "status": "disabled",
+      "reason": "固定资产余额"
+    },
+    {
+      "factor": "FloatCap",
+      "feature": "sftp__FloatCap",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9989284,
+      "input_groups": [
+        "float_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "FloatCap_Ln",
+      "feature": "sftp__FloatCap_Ln",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9989284,
+      "input_groups": [
+        "float_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "FreeFloatCap_Ln",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "Free_FloatCap",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "GrossMargin_TTM",
+      "feature": "sftp__GrossMargin_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97795038,
+      "input_groups": [
+        "revenue_ttm",
+        "operating_cost_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "GrossMargin_TTM_CV",
+      "feature": "sftp__GrossMargin_TTM_CV",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.49006743,
+      "input_groups": [
+        "gross_margin_monthly_window_count"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "GrossMargin_TTM_YoY",
+      "feature": "sftp__GrossMargin_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.87385216,
+      "input_groups": [
+        "gross_margin",
+        "gross_margin_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "GrossProfit2SalesExpenses_TTM",
+      "feature": "sftp__GrossProfit2SalesExpenses_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95781314,
+      "input_groups": [
+        "revenue_ttm",
+        "operating_cost_ttm",
+        "selling_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "High2Low_20D",
+      "feature": "sftp__High2Low_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9427306,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "High2Low_5D",
+      "feature": "sftp__High2Low_5D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9663999,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "High2Low_60D",
+      "feature": "sftp__High2Low_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8855995,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "High2Low_Vol_20D_Corr",
+      "feature": "sftp__High2Low_Vol_20D_Corr",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.94270167,
+      "input_groups": [
+        "high_low",
+        "volume"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "High2Low_Vol_5D_Corr",
+      "feature": "sftp__High2Low_Vol_5D_Corr",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.96552453,
+      "input_groups": [
+        "high_low",
+        "volume"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "High2Low_Vol_60D_Corr",
+      "feature": "sftp__High2Low_Vol_60D_Corr",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8855995,
+      "input_groups": [
+        "high_low",
+        "volume"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "ILLIQ_20D",
+      "feature": "sftp__ILLIQ_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.94120085,
+      "input_groups": [
+        "returns",
+        "amount"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "ILLIQ_240D",
+      "feature": "sftp__ILLIQ_240D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70068824,
+      "input_groups": [
+        "returns",
+        "amount"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "IVFF_20D",
+      "status": "disabled",
+      "reason": "FF3、无风险收益与回归约定"
+    },
+    {
+      "factor": "IVR_20D",
+      "status": "disabled",
+      "reason": "FF3、无风险收益与回归约定"
+    },
+    {
+      "factor": "InventoryTurnover",
+      "status": "disabled",
+      "reason": "存货"
+    },
+    {
+      "factor": "LPNP",
+      "status": "disabled",
+      "reason": "营业外收入；支付给职工及为职工支付的现金"
+    },
+    {
+      "factor": "LTDebt2Equity_LR",
+      "status": "disabled",
+      "reason": "非流动负债合计"
+    },
+    {
+      "factor": "LTDebt2Equity_LR_YoY",
+      "status": "disabled",
+      "reason": "缺非流动负债合计及其历史同期值。"
+    },
+    {
+      "factor": "MarketCap",
+      "feature": "sftp__MarketCap",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9989391,
+      "input_groups": [
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "MaxReturn_20D",
+      "feature": "sftp__MaxReturn_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.94120085,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "MktCap_Ln",
+      "feature": "sftp__MktCap_Ln",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9989391,
+      "input_groups": [
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfitDeducted_SQ_QoQ",
+      "status": "disabled",
+      "reason": "扣非净利润"
+    },
+    {
+      "factor": "NetProfitDeducted_SQ_YoY",
+      "status": "disabled",
+      "reason": "扣非净利润"
+    },
+    {
+      "factor": "NetProfitDeducted_TTM_YoY",
+      "status": "disabled",
+      "reason": "扣非净利润"
+    },
+    {
+      "factor": "NetProfitMargin_TTM",
+      "feature": "sftp__NetProfitMargin_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99766418,
+      "input_groups": [
+        "net_profit_all_ttm",
+        "revenue_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_3Y_Gr",
+      "feature": "sftp__NetProfit_3Y_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99997554,
+      "input_groups": [
+        "profit_annual_0",
+        "profit_annual_1",
+        "profit_annual_2"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_5Y_Gr",
+      "feature": "sftp__NetProfit_5Y_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97346831,
+      "input_groups": [
+        "profit_annual_0",
+        "profit_annual_1",
+        "profit_annual_2",
+        "profit_annual_3",
+        "profit_annual_4"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_FY0_YoY",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "NetProfit_FY1_Gr",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "NetProfit_LYR_YoY",
+      "feature": "sftp__NetProfit_LYR_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99999541,
+      "input_groups": [
+        "profit_annual",
+        "profit_annual_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_SQ_Acc",
+      "feature": "sftp__NetProfit_SQ_Acc",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97933995,
+      "input_groups": [
+        "profit_quarter_0",
+        "profit_quarter_1",
+        "profit_quarter_4",
+        "profit_quarter_5"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_SQ_QoQ",
+      "feature": "sftp__NetProfit_SQ_QoQ",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.98152595,
+      "input_groups": [
+        "profit_quarter_0",
+        "profit_quarter_1"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_SQ_YoY",
+      "feature": "sftp__NetProfit_SQ_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99311637,
+      "input_groups": [
+        "net_profit_all_sq",
+        "net_profit_all_sq_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProfit_TTM_YoY",
+      "feature": "sftp__NetProfit_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95699835,
+      "input_groups": [
+        "net_profit_all_ttm",
+        "net_profit_all_ttm_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "NetProft_8Q_Acc",
+      "feature": "sftp__NetProft_8Q_Acc",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95168162,
+      "input_groups": [
+        "profit_quarter_0",
+        "profit_quarter_1",
+        "profit_quarter_2",
+        "profit_quarter_3",
+        "profit_quarter_4",
+        "profit_quarter_5",
+        "profit_quarter_6",
+        "profit_quarter_7"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Num_EPS_FY0",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "Num_Emp",
+      "status": "disabled",
+      "reason": "员工人数"
+    },
+    {
+      "factor": "OCF2CurDebt",
+      "status": "disabled",
+      "reason": "流动负债合计"
+    },
+    {
+      "factor": "OCF2OperProfit_TTM",
+      "feature": "sftp__OCF2OperProfit_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99822368,
+      "input_groups": [
+        "operating_cf_ttm",
+        "operating_profit_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCFA_Para",
+      "status": "disabled",
+      "reason": "固定资产余额"
+    },
+    {
+      "factor": "OCFA_Resd",
+      "status": "disabled",
+      "reason": "固定资产余额"
+    },
+    {
+      "factor": "OCFP_LYR",
+      "feature": "sftp__OCFP_LYR",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9989391,
+      "input_groups": [
+        "annual_ocf",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCFP_TTM",
+      "feature": "sftp__OCFP_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99722545,
+      "input_groups": [
+        "operating_cf_ttm",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_3Y_Gr",
+      "feature": "sftp__OCF_3Y_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9999679,
+      "input_groups": [
+        "ocf_annual_0",
+        "ocf_annual_1",
+        "ocf_annual_2"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_5Y_Gr",
+      "feature": "sftp__OCF_5Y_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97325888,
+      "input_groups": [
+        "ocf_annual_0",
+        "ocf_annual_1",
+        "ocf_annual_2",
+        "ocf_annual_3",
+        "ocf_annual_4"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_LYR_YoY",
+      "feature": "sftp__OCF_LYR_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99999541,
+      "input_groups": [
+        "ocf_annual",
+        "ocf_annual_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_SQ_Acc",
+      "feature": "sftp__OCF_SQ_Acc",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97902657,
+      "input_groups": [
+        "ocf_quarter_0",
+        "ocf_quarter_1",
+        "ocf_quarter_4",
+        "ocf_quarter_5"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_SQ_QoQ",
+      "feature": "sftp__OCF_SQ_QoQ",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9812936,
+      "input_groups": [
+        "ocf_quarter_0",
+        "ocf_quarter_1"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_SQ_YoY",
+      "feature": "sftp__OCF_SQ_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99289166,
+      "input_groups": [
+        "operating_cf_sq",
+        "operating_cf_sq_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OCF_TTM_YoY",
+      "feature": "sftp__OCF_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95669109,
+      "input_groups": [
+        "operating_cf_ttm",
+        "operating_cf_ttm_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OperProfitMargin_TTM",
+      "feature": "sftp__OperProfitMargin_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99765807,
+      "input_groups": [
+        "operating_profit_ttm",
+        "revenue_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OperProfit_SQ_Acc",
+      "feature": "sftp__OperProfit_SQ_Acc",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97929103,
+      "input_groups": [
+        "operating_profit_quarter_0",
+        "operating_profit_quarter_1",
+        "operating_profit_quarter_4",
+        "operating_profit_quarter_5"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OperProfit_SQ_QoQ",
+      "feature": "sftp__OperProfit_SQ_QoQ",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.98147551,
+      "input_groups": [
+        "operating_profit_quarter_0",
+        "operating_profit_quarter_1"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OperProfit_SQ_YoY",
+      "feature": "sftp__OperProfit_SQ_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99307969,
+      "input_groups": [
+        "operating_profit_sq",
+        "operating_profit_sq_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "OperProfit_TTM_YoY",
+      "feature": "sftp__OperProfit_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95683173,
+      "input_groups": [
+        "operating_profit_ttm",
+        "operating_profit_ttm_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "PROC",
+      "feature": "sftp__PROC",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.92944397,
+      "input_groups": [
+        "revenue_quarter_0",
+        "revenue_quarter_1",
+        "revenue_quarter_2",
+        "revenue_quarter_3",
+        "revenue_quarter_4",
+        "revenue_quarter_5",
+        "revenue_quarter_6",
+        "revenue_quarter_7",
+        "cost_quarter_0",
+        "cost_quarter_1",
+        "cost_quarter_2",
+        "cost_quarter_3",
+        "cost_quarter_4",
+        "cost_quarter_5",
+        "cost_quarter_6",
+        "cost_quarter_7"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Piotroski_F_Score",
+      "status": "disabled",
+      "reason": "扣非净利润"
+    },
+    {
+      "factor": "QuickRatio_LR",
+      "status": "disabled",
+      "reason": "流动资产合计；流动负债合计；存货"
+    },
+    {
+      "factor": "ROA_TTM",
+      "feature": "sftp__ROA_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96374593,
+      "input_groups": [
+        "net_profit_all_ttm",
+        "total_assets",
+        "total_assets_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "ROA_TTM_CV",
+      "feature": "sftp__ROA_TTM_CV",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.47654476,
+      "input_groups": [
+        "ROA_ttm_monthly_window_count"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "ROA_TTM_YoY",
+      "feature": "sftp__ROA_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.8584003,
+      "input_groups": [
+        "ROA_ttm",
+        "ROA_ttm_last_year"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "ROE_FY0",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "ROE_FY0_R1M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "ROE_FY0_R3M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "ROE_Fwd12M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "ROE_Fwd12M_R1M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "ROE_Fwd12M_R3M",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS"
+    },
+    {
+      "factor": "ROE_TTM",
+      "feature": "sftp__ROE_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96361752,
+      "input_groups": [
+        "net_profit_all_ttm",
+        "equity_all",
+        "equity_all_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "ROE_TTM_CV",
+      "feature": "sftp__ROE_TTM_CV",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.47648515,
+      "input_groups": [
+        "ROE_ttm_monthly_window_count"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "ROE_TTM_YoY",
+      "feature": "sftp__ROE_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.85827036,
+      "input_groups": [
+        "ROE_ttm",
+        "ROE_ttm_last_year"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "ROIC_TTM",
+      "status": "disabled",
+      "reason": "无息流动/非流动负债"
+    },
+    {
+      "factor": "RSI_20D",
+      "feature": "sftp__RSI_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.94120085,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RSI_5D",
+      "feature": "sftp__RSI_5D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.96476836,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RSI_60D",
+      "feature": "sftp__RSI_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8842722,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_1200D",
+      "feature": "sftp__RTN_1200D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.48151365,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_120D",
+      "feature": "sftp__RTN_120D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.89935111,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_180D",
+      "feature": "sftp__RTN_180D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.87373452,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_1D",
+      "feature": "sftp__RTN_1D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.97131194,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_20D",
+      "feature": "sftp__RTN_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.95414707,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_240D",
+      "feature": "sftp__RTN_240D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.84875935,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_5D",
+      "feature": "sftp__RTN_5D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.96629985,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_60D",
+      "feature": "sftp__RTN_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.92893438,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RTN_720D",
+      "feature": "sftp__RTN_720D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.65724884,
+      "input_groups": [
+        "close"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RV",
+      "status": "disabled",
+      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+    },
+    {
+      "factor": "Rating",
+      "status": "disabled",
+      "reason": "分析师评级序列"
+    },
+    {
+      "factor": "Rating_R1M",
+      "status": "disabled",
+      "reason": "分析师评级序列"
+    },
+    {
+      "factor": "Rating_R3M",
+      "status": "disabled",
+      "reason": "分析师评级序列"
+    },
+    {
+      "factor": "Rating_adj",
+      "status": "disabled",
+      "reason": "分析师评级序列"
+    },
+    {
+      "factor": "RealizedKurtosis_240D",
+      "feature": "sftp__RealizedKurtosis_240D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70068824,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RealizedKurtosis_60D",
+      "feature": "sftp__RealizedKurtosis_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8842722,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RealizedSkewness_240D",
+      "feature": "sftp__RealizedSkewness_240D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70068824,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RealizedSkewness_60D",
+      "feature": "sftp__RealizedSkewness_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8842722,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RealizedVolatility_20D",
+      "feature": "sftp__RealizedVolatility_20D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.94120085,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RealizedVolatility_240D",
+      "feature": "sftp__RealizedVolatility_240D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70068824,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "RealizedVolatility_60D",
+      "feature": "sftp__RealizedVolatility_60D",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.8842722,
+      "input_groups": [
+        "returns"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "ReceivablesTurnover",
+      "status": "disabled",
+      "reason": "应收账款"
+    },
+    {
+      "factor": "Revenue2Asset",
+      "feature": "sftp__Revenue2Asset",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.96315433,
+      "input_groups": [
+        "revenue_ttm",
+        "total_assets",
+        "total_assets_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue2EV",
+      "status": "disabled",
+      "reason": "缺能核对供应方口径的完整带息债务构成。"
+    },
+    {
+      "factor": "Revenue_3Y_Gr",
+      "feature": "sftp__Revenue_3Y_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99938242,
+      "input_groups": [
+        "revenue_annual_0",
+        "revenue_annual_1",
+        "revenue_annual_2"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_5Y_Gr",
+      "feature": "sftp__Revenue_5Y_Gr",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97328181,
+      "input_groups": [
+        "revenue_annual_0",
+        "revenue_annual_1",
+        "revenue_annual_2",
+        "revenue_annual_3",
+        "revenue_annual_4"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_LYR_YoY",
+      "feature": "sftp__Revenue_LYR_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99945426,
+      "input_groups": [
+        "revenue_annual",
+        "revenue_annual_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_SQ_Acc",
+      "feature": "sftp__Revenue_SQ_Acc",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.97806809,
+      "input_groups": [
+        "revenue_quarter_0",
+        "revenue_quarter_1",
+        "revenue_quarter_4",
+        "revenue_quarter_5"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_SQ_QoQ",
+      "feature": "sftp__Revenue_SQ_QoQ",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.98075397,
+      "input_groups": [
+        "revenue_quarter_0",
+        "revenue_quarter_1"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_SQ_YoY",
+      "feature": "sftp__Revenue_SQ_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99214566,
+      "input_groups": [
+        "revenue_sq",
+        "revenue_sq_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_TTM",
+      "feature": "sftp__Revenue_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9977024,
+      "input_groups": [
+        "revenue_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_TTM_Ln",
+      "feature": "sftp__Revenue_TTM_Ln",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.9970359,
+      "input_groups": [
+        "revenue_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Revenue_TTM_YoY",
+      "feature": "sftp__Revenue_TTM_YoY",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95629669,
+      "input_groups": [
+        "revenue_ttm",
+        "revenue_ttm_ly"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "SP_LYR",
+      "feature": "sftp__SP_LYR",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99869145,
+      "input_groups": [
+        "annual_revenue",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "SP_TTM",
+      "feature": "sftp__SP_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.99673781,
+      "input_groups": [
+        "revenue_ttm",
+        "total_mv"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "SUE0",
+      "status": "disabled",
+      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+    },
+    {
+      "factor": "SUE1",
+      "status": "disabled",
+      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+    },
+    {
+      "factor": "SUR0",
+      "status": "disabled",
+      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+    },
+    {
+      "factor": "SUR1",
+      "status": "disabled",
+      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+    },
+    {
+      "factor": "SmallTradeFlow_1D",
+      "status": "disabled",
+      "reason": "逐笔主动买卖方向与金额/数量"
+    },
+    {
+      "factor": "TargetReturn",
+      "status": "disabled",
+      "reason": "一致预期净利润/预测 EPS；一致预测目标价"
+    },
+    {
+      "factor": "ThreeCosts2Revenue_TTM",
+      "feature": "sftp__ThreeCosts2Revenue_TTM",
+      "status": "enabled",
+      "frequency": "month",
+      "coverage": 0.95817696,
+      "input_groups": [
+        "selling_ttm",
+        "admin_ttm",
+        "financial_ttm",
+        "revenue_ttm"
+      ],
+      "implementation": "sftp_low_frequency_financial.py"
+    },
+    {
+      "factor": "Turnover_20D_Avg",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "Turnover_240D_Avg",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "Turnover_Close_20D_Corr",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "Turnover_Close_5D_Corr",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "Turnover_Close_60D_Corr",
+      "status": "disabled",
+      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+    },
+    {
+      "factor": "Vol_20D_240D_Avg",
+      "feature": "sftp__Vol_20D_240D_Avg",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.70150197,
+      "input_groups": [
+        "volume"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    },
+    {
+      "factor": "Vol_20D_CV",
+      "feature": "sftp__Vol_20D_CV",
+      "status": "enabled",
+      "frequency": "day",
+      "coverage": 0.9427306,
+      "input_groups": [
+        "volume"
+      ],
+      "implementation": "sftp_low_frequency_market.py"
+    }
+  ]
+}
