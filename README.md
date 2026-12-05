@@ -2,6 +2,26 @@
 
 仓库链接：[https://github.com/BFC0/ITA](https://github.com/BFC0/ITA)
 
+## 项目结构
+
+```mermaid
+flowchart TD
+    ITA["ITA · 中证 500 周频指数增强"]
+    ITA --> Docs["项目文档"]
+    ITA --> Code["计算与复现"]
+    ITA --> Dataset["合成数据集说明"]
+    ITA --> Local["本地数据与归档"]
+    Docs --> Guide["README.md · AGENTS.md · FACTORS.md"]
+    Docs --> Notes["docs/ · shared/"]
+    Code --> Scripts["scripts/ · requirements*.txt"]
+    Dataset --> Layout["outputs/combined-data-20261205/"]
+    Layout --> Files["15 张表的文件清单 · 处理规则 · 汇总验收"]
+    Local --> Inputs["data/ · 合成数据包与运行产物"]
+    Local --> Archive["artifacts/ · history/"]
+```
+
+[文档导航](docs/README.md) · [因子目录](FACTORS.md) · [合成数据集文件结构](outputs/combined-data-20261205/README.md)
+
 **2026-12-05 版 ITA 合成数据集是现行研究与新实验的唯一数据源。** 公式与已有结果见[因子目录](FACTORS.md)，其余材料见[文档导航](docs/README.md)。
 
 策略使用日频行情计算训练特征，在每周最后一个交易日收盘后取样并预测，下一交易日开盘调仓。因子库包含启用的日频 Alpha158、日频 Alpha101、106 项 SFTP 低频本地重算因子和必选自建因子 **VRB v1**。分钟及其他高频因子、缺少必需数据或行业分类的因子禁用。[因子禁用清单](FACTORS.md#禁用规则)
@@ -28,26 +48,6 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 - **组合。** 以历史生效成分及权重构建中证 500 增强组合，正式绩效对照中证 500 全收益指数。
 - **固定池参考。** 固定 499 股的分钟窗口、配套日线和 d+1/d+2 标签按原清单复现。分钟公式及验收记录见因子目录的历史复现章节。[固定池数据说明](docs/local/final-factor-data.md) · [因子目录](FACTORS.md)
 - **全市场历史实验。** 按原清单复现旧版输入、披露代理设定和既有基本面试算。SFTP 供应方原始序列留作历史对照，现行低频特征按因子目录本地重算。分钟验收（本地归档） · 财报三表清单（本地归档） · 披露粗对齐（本地归档） · 基本面试算（本地归档）
-
-## 项目文件结构
-
-```text
-ITA/
-├── README.md        项目入口与数据源
-├── AGENTS.md        执行约定
-├── FACTORS.md       因子公式、入口与历史结果
-├── docs/
-│   ├── project/     项目流程与协作材料
-│   ├── factors/     公式与交付清单
-│   ├── local/       字段、清洗和验收
-│   └── archive/     历史计划
-├── shared/          训练与数据质量规范
-├── scripts/         计算、验收和复现脚本
-├── data/            登记原包及上游快照
-├── outputs/         合成数据集及运行产物
-├── artifacts/       冻结版本和验收证据
-└── history/         早期项目备份
-```
 
 ## 本地运行
 
