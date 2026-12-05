@@ -1,0 +1,8 @@
+{
+  "existing_rows": 5440744,
+  "existing_non_suspended_null_rows": 0,
+  "existing_non_suspended_zero_volume_or_amount_rows": 0,
+  "stocks": 21,
+  "overlap_compared": 34359,
+  "cap_null_rows": 663
+}

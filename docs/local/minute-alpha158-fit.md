@@ -22,4 +22,4 @@
 
 证据位于 `outputs/alpha158-minute-fit-20261116/`（本地归档）：逐公式、逐字段、逐偏移的 `factor_coverage.csv`（本地归档），逐键 158 列布尔资格的 `input_eligibility.parquet`，以及 `by_date.csv`、`by_year_market.csv`、`by_turnover_market.csv`、`native_sample_validity.parquet` 和 `manifest.json`。复现：`python -B scripts/audit_minute_alpha158.py alpha158-minute-fit-rerun`（需本地归档公式及 Qlib 0.9.8）。
 
-新研究从[分钟数据最终版](final-factor-data.md)重算因子，运行前核验清单中的输入文件哈希。原资格验收脚本同时核验上游冻结日线。历史中证 500 全成分与真实收盘竞价容量仍待补证。
+固定池复现从[分钟数据最终版](final-factor-data.md)重算因子，全市场实验按[项目数据登记](../../README.md#唯一数据源)选用输入并另行核验资格。运行前核验清单中的输入文件哈希。原资格验收脚本同时核验上游冻结日线。历史中证 500 全成分与真实收盘竞价容量仍待补证。

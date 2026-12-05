@@ -78,13 +78,16 @@ def extend_catalog(con, panel, catalog):
     for field in ("profit", "ocf", "operating_profit", "revenue", "cost"):
         cumulative = wide(q, field, 9)
         series[field] = cumulative[:, :-1] - np.where(q1[:, :-1], 0, cumulative[:, 1:])
-    for name, field in (("NetProfit", "profit"), ("OCF", "ocf"), ("OperProfit", "operating_profit"),
-                        ("Revenue", "revenue")):
-        v = series[field]
-        put(f"{name}_SQ_QoQ", divide(v[:, 0], v[:, 1])-1,
-            **{f"{field}_quarter_{k}": v[:, k] for k in (0, 1)})
-        put(f"{name}_SQ_Acc", divide(v[:, 0], v[:, 4])-divide(v[:, 1], v[:, 5]),
-            **{f"{field}_quarter_{k}": v[:, k] for k in (0, 1, 4, 5)})
+
+    for name, field in (("NetProfit", "profit"), ("OCF", "ocf"),
+                        ("OperProfit", "operating_profit"), ("Revenue", "revenue")):
+        values = series[field]
+        put(f"{name}_SQ_QoQ", divide(values[:, 0], values[:, 1]) - 1,
+            **{f"{field}_quarter_{k}": values[:, k] for k in (0, 1)})
+        current_yoy = divide(values[:, 0], values[:, 4])
+        previous_yoy = divide(values[:, 1], values[:, 5])
+        put(f"{name}_SQ_Acc", current_yoy - previous_yoy,
+            **{f"{field}_quarter_{k}": values[:, k] for k in (0, 1, 4, 5)})
 
     profits = series["profit"]
     time = np.arange(8, dtype=float)[::-1]
@@ -100,17 +103,23 @@ def extend_catalog(con, panel, catalog):
     put("PROC", residual, **{f"{field}_quarter_{k}": series[field][:, k]
                              for field in ("revenue", "cost") for k in range(8)})
 
-    ordered = panel.sort_values(["stock_code", "month_end"])
-    months = pd.PeriodIndex(ordered.month_end.str[:6], freq="M").asi8
-    for field, factor in (("ROE_ttm","ROE_TTM_CV"), ("ROA_ttm","ROA_TTM_CV"),
-                          ("gross_margin","GrossMargin_TTM_CV")):
-        by_stock = ordered.groupby("stock_code", sort=False)
-        rolling = by_stock[field].rolling(60)
-        mean = rolling.mean().droplevel(0)
-        std = rolling.std().droplevel(0)
-        prior = pd.Series(months, index=ordered.index).groupby(ordered.stock_code).shift(59)
-        complete = (months - prior == 59) & np.isfinite(mean) & np.isfinite(std)
-        cv = (std / mean.where(mean.ne(0))).where(complete)
-        put(factor, cv.reindex(panel.index),
-            **{f"{field}_monthly_window_count": complete.map({True: 60.0, False: np.nan}).reindex(panel.index)})
+    month = panel.month_end.str[:6]
+    year = month.str[:4].astype(int).to_numpy()
+    latest_year = year - month.str[4:].ne("12").to_numpy(dtype=int)
+    year_end = month.str[4:].eq("12")
+    samples = (panel.loc[year_end].assign(sample_year=year[year_end])
+               .sort_values("month_end").drop_duplicates(["stock_code", "sample_year"], keep="last")
+               .set_index(["stock_code", "sample_year"]))
+    for field, factor in (("ROE_ttm", "ROE_TTM_CV"), ("ROA_ttm", "ROA_TTM_CV"),
+                          ("gross_margin", "GrossMargin_TTM_CV")):
+        values = np.column_stack([
+            samples[field].reindex(pd.MultiIndex.from_arrays([
+                panel.stock_code, latest_year - lag
+            ])).to_numpy(dtype=float)
+            for lag in range(5)
+        ])
+        mean = values.mean(axis=1)
+        cv = divide(values.std(axis=1, ddof=1), mean)
+        complete = np.isfinite(values).all(axis=1)
+        put(factor, cv, **{f"{field}_annual_window_count": np.where(complete, 5.0, np.nan)})
     return derived_inputs

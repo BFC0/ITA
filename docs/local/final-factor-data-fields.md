@@ -47,7 +47,7 @@
 | `wN_turnover_ok`、`wN_vwap_path_ok` | `Boolean` | 窗内量额全齐、每分钟 VWAP 全齐，均要求相关计数等于 `N` |
 | `ret60_endpoints_ok` | `Boolean` | 13:56 和 14:56 两个收盘价有效 |
 
-无分钟窗口时，四类窗级布尔资格及 `ret60_endpoints_ok` 均为 false。整窗验证以固定长度 `N` 为分母。需要 `N` 次相邻分钟变化的因子还需检查额外的历史位置。按 Alpha158 具体公式计算时使用 [逐因子输入资格](minute-alpha158.md)。世坤分钟版按可用公式清单（本地归档）中的 inputs 和 bars 取字段与窗口。
+无分钟窗口时，四类窗级布尔资格及 `ret60_endpoints_ok` 均为 false。整窗验证以固定长度 `N` 为分母。需要 `N` 次相邻分钟变化的因子还需检查额外的历史位置。按 Alpha158 具体公式计算时使用 [逐因子输入资格](minute-alpha158.md)。世坤分钟版按[可用公式清单](minute-alpha101/selected.json)中的 inputs 和 bars 取字段与窗口。
 
 ## 收盘端点与标签
 

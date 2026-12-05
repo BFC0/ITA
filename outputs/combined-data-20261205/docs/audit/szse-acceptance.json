@@ -1,0 +1,11 @@
+{
+  "accepted": 9250,
+  "counts": {
+    "zero": 7858,
+    "no_record": 1392
+  },
+  "stocks": 42,
+  "additional_days": 3423,
+  "unmapped": 0,
+  "patch_rows": 0
+}

@@ -428,11 +428,12 @@
       "feature": "sftp__GrossMargin_TTM_CV",
       "status": "enabled",
       "frequency": "month",
-      "coverage": 0.49006743,
+      "coverage": 0.51921927,
       "input_groups": [
-        "gross_margin_monthly_window_count"
+        "gross_margin_annual_window_count"
       ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "implementation": "sftp_low_frequency_financial.py",
+      "coverage_note": "按每年 12 月最后快照连续五年取样，2026-12-05 复算。"
     },
     {
       "factor": "GrossMargin_TTM_YoY",
@@ -618,12 +619,12 @@
     {
       "factor": "NetProfitDeducted_SQ_QoQ",
       "status": "disabled",
-      "reason": "扣非净利润"
+      "reason": "两份登记数据包缺少可按历史时点取得的扣非净利润，无法计算单季变化。"
     },
     {
       "factor": "NetProfitDeducted_SQ_YoY",
       "status": "disabled",
-      "reason": "扣非净利润"
+      "reason": "两份登记数据包缺少可按历史时点取得的扣非净利润，无法计算单季变化。"
     },
     {
       "factor": "NetProfitDeducted_TTM_YoY",
@@ -1027,11 +1028,12 @@
       "feature": "sftp__ROA_TTM_CV",
       "status": "enabled",
       "frequency": "month",
-      "coverage": 0.47654476,
+      "coverage": 0.50209505,
       "input_groups": [
-        "ROA_ttm_monthly_window_count"
+        "ROA_ttm_annual_window_count"
       ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "implementation": "sftp_low_frequency_financial.py",
+      "coverage_note": "按每年 12 月最后快照连续五年取样，2026-12-05 复算。"
     },
     {
       "factor": "ROA_TTM_YoY",
@@ -1093,11 +1095,12 @@
       "feature": "sftp__ROE_TTM_CV",
       "status": "enabled",
       "frequency": "month",
-      "coverage": 0.47648515,
+      "coverage": 0.50200639,
       "input_groups": [
-        "ROE_ttm_monthly_window_count"
+        "ROE_ttm_annual_window_count"
       ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "implementation": "sftp_low_frequency_financial.py",
+      "coverage_note": "按每年 12 月最后快照连续五年取样，2026-12-05 复算。"
     },
     {
       "factor": "ROE_TTM_YoY",

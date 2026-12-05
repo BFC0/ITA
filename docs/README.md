@@ -1,6 +1,6 @@
 # ITA 文档导航
 
-数据源和运行命令见[项目首页](../README.md)。
+数据源、目录树和运行命令见[项目首页](../README.md)。
 
 ## 项目计划与协作
 
@@ -10,7 +10,10 @@
 
 ## 现行数据与因子
 
-- 两份实验数据包清单（本地归档）
+- [合成数据集与清洗验收](../outputs/combined-data-20261205/README.md)
+
+- [数据访问与保密说明](../outputs/combined-data-20261205/docs/保密说明.md)
+- [指定数据集修改说明](../outputs/combined-data-20261205/docs/designated-dataset-changes.md)
 - [指定因子库与必选 VRB](../FACTORS.md)
 - [SFTP 低频因子登记与复算](factors/sftp-low-frequency.md)
 
@@ -32,8 +35,12 @@
 - [分钟行情清洗与验收规则](local/minute-plan.md)
 - [分钟行情清洗执行计划与完成状态](local/minute-execution.md)
 - [本地分钟行情验收与待补证清单](local/minute-audit.md)
+- 本地缺口试查记录见 分钟缺口（本地归档）、公开网页（本地归档）和 Investing 试查（本地归档）。
 
-## 历史日线资料
+## 历史与冻结证据
 
-- [TRD_Dalyr 发布说明](trd-dalyr/RELEASE_NOTES.md)
-
+- [已废止的五周计划](archive/中证500指数增强项目_5周计划.md)
+- [原八周计划](archive/中证500指数增强项目_8周计划.md)
+- 迁移报告（本地归档）
+- 冻结证据见 分钟验收（本地归档）和 TRD_Dalyr 发布说明（本地归档）。
+- 历史副本见 早期项目备份（本地归档）和 数据源、GitHub 发布与项目整理记录（本地归档）。

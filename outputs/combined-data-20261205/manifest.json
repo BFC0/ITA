@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-05",
+  "archive": "combined.zip",
+  "format": "Parquet",
+  "archive_in_repository": false,
+  "members": [
+    "balance.parquet",
+    "capital.parquet",
+    "cashflow.parquet",
+    "dividend.parquet",
+    "eod_prices.parquet",
+    "fin_pit_monthly.parquet",
+    "income.parquet",
+    "market_cap.parquet",
+    "monthly_data.parquet",
+    "ref_data/AShareDescription.parquet",
+    "ref_data/AShareFreeFloat.parquet",
+    "ref_data/AShareST.parquet",
+    "ref_data/AShareSWNIndustriesClass.parquet",
+    "ref_data/AShareTradingSuspension.parquet",
+    "ref_data/Stock_Industry_Year.parquet"
+  ]
+}

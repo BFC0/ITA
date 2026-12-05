@@ -1,0 +1,26 @@
+{
+  "modified_fields": [
+    "open_price",
+    "high_price",
+    "low_price",
+    "close_price",
+    "adjusted_close",
+    "volume"
+  ],
+  "rule": "Existing rows with trade_status=停牌 only. Set volume to null. Carry the most recent valid trading close within the same stock and price basis through suspension, without a day limit. Leave price null when no prior valid close is available. The reference table is a coverage check.",
+  "verification": {
+    "rows": 13189601,
+    "unique_keys": 13189601,
+    "stocks": 5834,
+    "start_date": "20130104",
+    "end_date": "20260930",
+    "suspended_rows": 343130,
+    "missing_status": 0,
+    "halted_without_raw_anchor": 2237,
+    "halted_without_adjusted_anchor": 2237,
+    "reference_dates_with_trading": 2335,
+    "reference_dates_missing_within_source_bounds": 0,
+    "reference_dates_missing_outside_source_bounds": 64,
+    "verified_suspended_rows": 343130
+  }
+}

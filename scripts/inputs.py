@@ -71,3 +71,4 @@ def daily_reference():
         pl.coalesce("LimitDown", "limit_down_raw").alias("down"),
         pl.coalesce("LimitUp", "limit_up_raw").alias("up"),
     )
+

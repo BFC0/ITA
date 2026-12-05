@@ -103,10 +103,11 @@ catalog={
 "Capex2Revenue":(m.capex_ttm/m.revenue_ttm,"capex_ttm revenue_ttm"),
 }
 for prefix,col in [("NetProfit","net_profit_all"),("OCF","operating_cf"),("OperProfit","operating_profit"),("Revenue","revenue")]:
-    for flavor in ["sq","ttm"]:
-        a=f"{col}_{flavor}"
-        b=f"{a}_ly"
-        catalog[f"{prefix}_{flavor.upper()}_YoY"]=(m[a]/m[b]-1,f"{a} {b}")
+    for flavor in ("sq", "ttm"):
+        current = f"{col}_{flavor}"
+        previous = f"{current}_ly"
+        base = m[previous].where(m[previous].ne(0))
+        catalog[f"{prefix}_{flavor.upper()}_YoY"] = (m[current] / base - 1, f"{current} {previous}")
 for factor,f in [("Debt_LR_Gr","total_liabilities"),("Equity_LR_Gr","equity_all"),("Asset_LR_Gr","total_assets")]:
     catalog[factor]=((m[f]-m[f+"_ly"])/m[f+"_ly"].abs(),f"{f} {f}_ly")
 is_annual=m.report_period.fillna("").str.endswith("1231")
