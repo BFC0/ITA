@@ -1,0 +1,46 @@
+{
+  "dataset": "2026-12-05",
+  "inputs": {
+    "outputs/combined-data-20261205/combined.zip": "e4d8683fe1dd6b3777d354278b909af08d00bc8a8b755c913cdb8dbb3d6c3add",
+    "outputs/lgbm-month-end-20261206/input/db/eod_prices.parquet": "e759727bac0347b318f52f8f8bafb93b940859974ff9b55f1c92117b985df939",
+    "outputs/lgbm-month-end-20261206/inputs.json": "2583e2ebbf1ea6b392b4fd58fb9d4dcae79c4ccf5042fc9d48accb73275daa95",
+    "outputs/lgbm-weekly-excess-20261206/predictions.parquet": "927116818498bf90330c98b37b80464bc949aa461fefe409b5569a5b18b2a693",
+    "outputs/lgbm-weekly-excess-20261206-small/predictions.parquet": "91864c2626c80a6cdd3980f7c753022f44418cd5c1aaebc25bfa3cb8d2c476c5",
+    "data/benchmarks/csi500/csi500_month_end_weights_201601_202512.parquet": "0cbe7e71f989a8e1ca941b2f55718bb4c9a357013a9dea00b4479bec97e6f742"
+  },
+  "config_sha256": "af7147ce8e73f55fee6089a9ddedbfe6bb58ed9d45d8f9d43d08da437efad7e1",
+  "code_sha256": "6668b2be6ddf08bf3991730b2729c0849a6cedcb69e31551ef564e645a7fd8b8",
+  "common_weeks": 154,
+  "candidate_security_weeks": 77000,
+  "eligible_security_weeks": 76938,
+  "source_market_rows": 606222,
+  "securities": 732,
+  "first_open": "20230109",
+  "final_open": "20260112",
+  "opening_limits_verified_orders": 0,
+  "switches": {
+    "lgbm_7_31": {
+      "formal_inputs": false,
+      "base_gain": false,
+      "base_ir_gain": false,
+      "realized_te": true,
+      "gain_all_slippage": false,
+      "promote": false
+    },
+    "lgbm_9_63": {
+      "formal_inputs": false,
+      "base_gain": false,
+      "base_ir_gain": false,
+      "realized_te": true,
+      "gain_all_slippage": false,
+      "promote": false
+    }
+  },
+  "outputs": {
+    "metrics.csv": "999d0b2500f5320b49ceda81d3211d8c58ea740c2120385d228723b768cfe7f3",
+    "weekly.parquet": "3decf45d4464d9d8401875e05448de013f6dbfcd6bff530e8d7637c5eeb8d623",
+    "passive_weekly.csv": "dec9cbcae5b7eccc05a469adf1fc07a4d1eba9f92f7578d1426dbade9a1565b1",
+    "orders.parquet": "922a9cb3bb1a3a0120f7f466b06719de7e3b63c12506a9049536c8529177d1fb",
+    "holdings.parquet": "a5fcf3fa7fa5a48e6e0b122b746e7c201721cf451af38e860818ad70351dddcc"
+  }
+}

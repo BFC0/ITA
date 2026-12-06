@@ -1,0 +1,57 @@
+{
+  "configuration": {
+    "dataset": "2026-12-05",
+    "mode": "research_proxy",
+    "initial_cash_cny": 10000000,
+    "one_way_slippage_bps": {
+      "low": 2,
+      "base": 5,
+      "high": 10
+    },
+    "commission_bps": 3,
+    "sell_tax_scenarios_bps": {
+      "before_20230828": 10,
+      "from_20230828": 5
+    },
+    "annual_management_bps": 50,
+    "annual_custody_bps": 10,
+    "weekly_fee_periods": 52,
+    "risk_window_days": 60,
+    "risk_min_observations": 48,
+    "risk_diagonal_shrinkage": 0.5,
+    "annual_target_te": 0.04,
+    "max_absolute_active_per_stock": 0.005,
+    "max_target_active_share": 0.2,
+    "switch_gate": {
+      "requires_formal_verified_inputs": true,
+      "base_min_paired_annualized_relative_gain": 0.005,
+      "base_min_ir_gain": 0.1,
+      "max_realized_te_each_scenario": 0.06,
+      "positive_paired_gain_all_scenarios": true
+    }
+  },
+  "inputs": {
+    "outputs/combined-data-20261205/combined.zip": "e4d8683fe1dd6b3777d354278b909af08d00bc8a8b755c913cdb8dbb3d6c3add",
+    "outputs/lgbm-month-end-20261206/input/db/eod_prices.parquet": "e759727bac0347b318f52f8f8bafb93b940859974ff9b55f1c92117b985df939",
+    "outputs/lgbm-month-end-20261206/inputs.json": "2583e2ebbf1ea6b392b4fd58fb9d4dcae79c4ccf5042fc9d48accb73275daa95",
+    "outputs/lgbm-weekly-excess-20261206/predictions.parquet": "927116818498bf90330c98b37b80464bc949aa461fefe409b5569a5b18b2a693",
+    "outputs/lgbm-weekly-excess-20261206-small/predictions.parquet": "91864c2626c80a6cdd3980f7c753022f44418cd5c1aaebc25bfa3cb8d2c476c5",
+    "data/benchmarks/csi500/csi500_month_end_weights_201601_202512.parquet": "0cbe7e71f989a8e1ca941b2f55718bb4c9a357013a9dea00b4479bec97e6f742"
+  },
+  "stage3_manifest": "581bbc31bc31e110bebc914535bdd8414e4d967780ace8ce637e7a95bd185692",
+  "predictions": "dba5036eea0482c3cb82d5cf1fa24e9ac5d000c0589a9ddcf0cb8d50ebe2adce",
+  "code": "d74c4b487f2dfc4907cc82c1dc659436e58cbb1938fde603e975bca09d8edff6",
+  "rows": 77000,
+  "eligible": 76938,
+  "securities": 732,
+  "market_rows": 606222,
+  "weeks": 154,
+  "first_open": "20230109",
+  "final_open": "20260112",
+  "outputs": {
+    "portfolio_weekly.parquet": "a573b965937617d7933c1723ba176f80202c6f620c7e01f8db3b583eaee1774c",
+    "portfolio_orders.parquet": "6b605e8a30a86e690ee43e2acd463ba7dcff3f7d0ae6d0158e165fe1c06125a0",
+    "portfolio_holdings.parquet": "d13e7b210965c9513bc60c3d317962db5882d41026944e4d26be175b8569e098",
+    "portfolio_metrics.csv": "8aeb792683311631322f91eb629acc06ade09ccfb25349d9ea0a257c2164c345"
+  }
+}

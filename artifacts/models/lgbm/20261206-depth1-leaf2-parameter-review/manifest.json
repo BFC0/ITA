@@ -1,0 +1,162 @@
+{
+  "run": "outputs/lgbm-parameter-sensitivity-20261206",
+  "config": {
+    "version": "20261206-depth7-leaf31-5d",
+    "oos_years": [
+      2023,
+      2024,
+      2025
+    ],
+    "training_years": 7,
+    "validation_weeks": 52,
+    "validation_shift_weeks": 13,
+    "minimum_feature_coverage": 0.6,
+    "maximum_optional_features": 80,
+    "boosting_rounds": [
+      5000
+    ],
+    "max_depth": 1,
+    "num_leaves": 2,
+    "min_child_samples": 100,
+    "adjusted_min_child_samples": [
+      50,
+      100,
+      200
+    ],
+    "ridge_alpha": 100.0,
+    "threads": 4,
+    "seed": 20261206
+  },
+  "protocol": {
+    "defaults": {
+      "learning_rate": 0.03,
+      "min_child_samples": 100,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "min_split_gain": 0.0,
+      "colsample_bytree": 1.0,
+      "subsample": 1.0,
+      "subsample_freq": 0,
+      "max_bin": 255
+    },
+    "sensitivity": {
+      "base": {},
+      "learning_rate=0.01": {
+        "learning_rate": 0.01
+      },
+      "learning_rate=0.02": {
+        "learning_rate": 0.02
+      },
+      "learning_rate=0.05": {
+        "learning_rate": 0.05
+      },
+      "learning_rate=0.1": {
+        "learning_rate": 0.1
+      },
+      "min_child_samples=25": {
+        "min_child_samples": 25
+      },
+      "min_child_samples=50": {
+        "min_child_samples": 50
+      },
+      "min_child_samples=200": {
+        "min_child_samples": 200
+      },
+      "min_child_samples=500": {
+        "min_child_samples": 500
+      },
+      "reg_alpha=0.1": {
+        "reg_alpha": 0.1
+      },
+      "reg_alpha=1": {
+        "reg_alpha": 1
+      },
+      "reg_alpha=10": {
+        "reg_alpha": 10
+      },
+      "reg_lambda=0": {
+        "reg_lambda": 0
+      },
+      "reg_lambda=0.1": {
+        "reg_lambda": 0.1
+      },
+      "reg_lambda=5": {
+        "reg_lambda": 5
+      },
+      "reg_lambda=20": {
+        "reg_lambda": 20
+      },
+      "min_split_gain=0.001": {
+        "min_split_gain": 0.001
+      },
+      "min_split_gain=0.01": {
+        "min_split_gain": 0.01
+      },
+      "colsample_bytree=0.6": {
+        "colsample_bytree": 0.6
+      },
+      "colsample_bytree=0.8": {
+        "colsample_bytree": 0.8
+      },
+      "subsample=0.6": {
+        "subsample": 0.6,
+        "subsample_freq": 1
+      },
+      "subsample=0.8": {
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      "max_bin=63": {
+        "max_bin": 63
+      },
+      "max_bin=127": {
+        "max_bin": 127
+      },
+      "max_bin=511": {
+        "max_bin": 511
+      }
+    },
+    "fixed_rounds": 1500,
+    "validation_rounds": [
+      1000,
+      1500,
+      2000
+    ],
+    "shifts": [
+      0,
+      13
+    ],
+    "validation_selection": "Highest mean weekly Rank IC among the full one-at-a-time grid at 1500 rounds and base at 1000/2000; ties by lower MSE, then fewer rounds, then name.",
+    "bootstrap": {
+      "block_weeks": 4,
+      "replicates": 10000,
+      "seed": 20261206
+    }
+  },
+  "artifacts": {
+    "2023-base-preprocess.json": "652d75590be5dbcd8dcb511ef3dc2c59ab07169bef459d4197c9003f0e2eb751",
+    "2023-base.txt": "991f8bafc763a2b3082c5ffcce800e421285f069a2411cccd268bf0379ae52e6",
+    "2023-validated_shift0-preprocess.json": "652d75590be5dbcd8dcb511ef3dc2c59ab07169bef459d4197c9003f0e2eb751",
+    "2023-validated_shift0.txt": "f851e41d004a1994f705c9710ea0691c7d418cbd3d27195db2a901f0dfd2849e",
+    "2023-validated_shift13-preprocess.json": "652d75590be5dbcd8dcb511ef3dc2c59ab07169bef459d4197c9003f0e2eb751",
+    "2023-validated_shift13.txt": "f851e41d004a1994f705c9710ea0691c7d418cbd3d27195db2a901f0dfd2849e",
+    "2023-without-vrb-preprocess.json": "a36f042edaf6b569da7a987ee5c40a9bf3c5c0b5ad232fa078b99a8ebf25f27d",
+    "2023-without-vrb.txt": "a9024f725435749c12ff40b0b78bbb6be654d36ed37b88800f609aca299efd13",
+    "2024-base-preprocess.json": "15fac6e5cb196a05a1bfcfb42cd8ce2f6ea4027a66dff952c585bf35b86e8749",
+    "2024-base.txt": "c26b05b6efe244fd9677a555d7961f8d131d922d8ff5730a5e5b15eb82ab5338",
+    "2024-validated_shift0-preprocess.json": "15fac6e5cb196a05a1bfcfb42cd8ce2f6ea4027a66dff952c585bf35b86e8749",
+    "2024-validated_shift0.txt": "e281304ee8d345eb3935d75fa91c0828d5167e70bf818053cfa5a3b25f79b7d0",
+    "2024-validated_shift13-preprocess.json": "15fac6e5cb196a05a1bfcfb42cd8ce2f6ea4027a66dff952c585bf35b86e8749",
+    "2024-validated_shift13.txt": "e281304ee8d345eb3935d75fa91c0828d5167e70bf818053cfa5a3b25f79b7d0",
+    "2024-without-vrb-preprocess.json": "96bccf547026b6a59e38552303022ccfe67787f124e9bfa29c69dc6f7b45790d",
+    "2024-without-vrb.txt": "196d657c9352bc2658bba7d6ae4f8136121041a72f0a618af7cfaa988de9207f",
+    "2025-base-preprocess.json": "54dacb17ca6833cbb01bc65f8656ca103a1f71b525a731b5c9d4ad00f622944b",
+    "2025-base.txt": "d66cfc550dd9b3bb4c108776ccdae5b6ee9b1fc897fa68fb5965888204b39384",
+    "2025-validated_shift0-preprocess.json": "54dacb17ca6833cbb01bc65f8656ca103a1f71b525a731b5c9d4ad00f622944b",
+    "2025-validated_shift0.txt": "392e4171f92dc87d186e1cf213d5a659fef5ca6ba128a21d3a5a95aeb7bb69ef",
+    "2025-validated_shift13-preprocess.json": "54dacb17ca6833cbb01bc65f8656ca103a1f71b525a731b5c9d4ad00f622944b",
+    "2025-validated_shift13.txt": "3d64a3306bc5257ebae3b392b71c4c81440ba5f61ab1e646043e10e4f8a0235d",
+    "2025-without-vrb-preprocess.json": "2eb8cc9b2b7a9dd8589cd369e294b436b87f2e6fb4733fe9f2697120325c0321",
+    "2025-without-vrb.txt": "d2d1a01e607f1849da6531501f4ee8780c4eddd3c776b5e54c6cf9f2b601a3c1"
+  }
+}

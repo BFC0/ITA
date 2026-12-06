@@ -1,0 +1,1 @@
+{"rounds":[1000,1500,2000,3000,5000],"sizes":{"2x3":[2,3],"1x2":[1,2]},"scope":"Train 5,000 trees per size and year. Score prefixes on the same weekly panel, preserving all learner settings except n_estimators."}

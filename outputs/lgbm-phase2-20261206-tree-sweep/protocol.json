@@ -1,0 +1,1 @@
+{"tree_sizes":{"3x7":[3,7],"2x3":[2,3],"1x2":[1,2]},"control":"4x15","rounds_by_prediction_year":{"2023":100,"2024":250,"2025":250},"selection":"Fixed rounds and preprocessing from the preceding 4/15 run. Only maximum depth and leaves vary."}

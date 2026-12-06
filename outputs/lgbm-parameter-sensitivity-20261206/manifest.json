@@ -1,0 +1,62 @@
+{
+  "dataset_version": "2026-12-05",
+  "input_hashes": {
+    "outputs/lgbm-month-end-20261206/inputs.json": "2583e2ebbf1ea6b392b4fd58fb9d4dcae79c4ccf5042fc9d48accb73275daa95",
+    "outputs/lgbm-weekly-excess-20261206/samples.parquet": "9e0b73001311d6685b86f9c3e0b39f23bbe27f0637ac5c744049149854b320a6",
+    "outputs/lgbm-weekly-excess-20261206/monthly_factor_timing.parquet": "b3753fb93bab8b8654534cb4a7e112abe4d2401d87a69c30256e82df469f3083",
+    "outputs/combined-data-20261205/combined.zip": "e4d8683fe1dd6b3777d354278b909af08d00bc8a8b755c913cdb8dbb3d6c3add",
+    "outputs/lgbm-month-end-20261206/input/db/eod_prices.parquet": "e759727bac0347b318f52f8f8bafb93b940859974ff9b55f1c92117b985df939",
+    "outputs/lgbm-month-end-20261206/input/db/market_cap.parquet": "0b63508677722999cad6a89f6761143d03c845fcb03aab9d283f35a95cb13edb",
+    "outputs/lgbm-month-end-20261206/input/db/fin_pit_monthly.parquet": "20a77374dba2ca2150ac646184d417063d8e33c665a39a87ee4afeb61b7bc55f",
+    "outputs/lgbm-month-end-20261206/input/db/income.parquet": "df0a075ee3e003c7b77ef687d335838f782432b6e763086000bbf7eae9f374af",
+    "outputs/lgbm-month-end-20261206/input/db/cashflow.parquet": "8460b38fe70a82c3e9b262e24c967b014c5528cc69e54859fbe79df85d7d6ae7",
+    "outputs/lgbm-month-end-20261206/input/db/dividend.parquet": "fa51456ad1962aa9773b9960c7210a95659501fae8ab735dc03eaa31bbb6ab22",
+    "outputs/lgbm-month-end-20261206/input/ref/AShareDescription.parquet": "9f879f4401480efe6bf38482bffe188adc3d77e4070eb1ec49046031f1931500",
+    "data/benchmarks/csi500/csi500_month_end_weights_201601_202512.parquet": "0cbe7e71f989a8e1ca941b2f55718bb4c9a357013a9dea00b4479bec97e6f742",
+    "data/benchmarks/csi500/csi500_month_end_weights_20151231.parquet": "2b72f384a69557f2dd3fd359016dbe17bb3d1b759480c50665f5c25a9295fdbd",
+    "outputs/lgbm-month-end-20261206/samples.parquet": "96e90051742075c0445a3d44d393d2e812603a612345fd9672d6ca801ddf8d8f",
+    "outputs/lgbm-month-end-20261206/a158.parquet": "5a0c4371199cdab80bcd66b376e40dd7f9d79f91d5f17cdeae6d2c5723a96b54",
+    "outputs/lgbm-month-end-20261206/a101.parquet": "847afa3ec06be2fdded673880690c8f7d0c451a4642f30f684301f2e226f5310",
+    "outputs/lgbm-month-end-20261206/factors/market.parquet": "1327a16fbf7e7eddcd2ea652a1d0b93f29696a5ef98133441ef686c618959e8e",
+    "outputs/lgbm-month-end-20261206/factors/financial.parquet": "cd8eeeee162556dc1f280d989f233d4647a1777bc2061b4a2c75f123f868fdda",
+    "outputs/lgbm-weekly-excess-20261206/manifest.json": "e693b947891f9732d4b80145187115289d411158c197e81a0a950e814bf3618b",
+    "outputs/lgbm-weekly-excess-20261206-small/manifest.json": "e114377d97ea2ae7438c1ae31aa0b8fdf85a04f541022ce20b9988f992199939"
+  },
+  "source_manifest": "f9c8374de6b512faba2a8fcf2fbe44196e95f36dedb8bc64439cdec7dc688812",
+  "source": "outputs/lgbm-phase2-20261206-5000-trees",
+  "common": {
+    "rows": 76820,
+    "weeks": 154
+  },
+  "code": {
+    "outputs/lgbm-parameter-sensitivity-20261206/run.py": "0eea870a4ccf9991ca87708bc711ba0fc3851a91c05661f1f285af9fcf37aa29",
+    "models/lgbm/train.py": "9b20beee76732e988b361091c03e5242d3c80f9b2eac0de61ecffb1e200b1da7",
+    "models/lgbm/build_weekly.py": "932cee8ee5625544cec9921e3836e613a288650936ae23539bad4393956cf612",
+    "docs/factors/sftp-low-frequency.json": "26b329f1b51b1d97ac3a3df340cc1443b2b9d82bf36ef8339b93babe6f09194e"
+  },
+  "versions": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "lightgbm": "4.7.0",
+    "pandas": "2.3.3",
+    "polars": "2.1.0",
+    "numpy": "2.3.5"
+  },
+  "frozen": "artifacts/models/lgbm/20261206-depth1-leaf2-parameter-review",
+  "frozen_manifest": "010067c5c16284b8e5d63a34a4fa6435e9bc56091e34daf6f50f2fea06cd223e",
+  "outputs": {
+    "protocol.json": "6b156ad78b3d3a17d876c61d0bd58cb0305a1ab8345b566c336cbca1384697fb",
+    "predictions.parquet": "dba5036eea0482c3cb82d5cf1fa24e9ac5d000c0589a9ddcf0cb8d50ebe2adce",
+    "weekly_rank_ic.csv": "438ece28c3b92ba85709e6fa94c531ab666c5468a882d6fc8fb9d8d7b089b6e3",
+    "metrics.csv": "27b0c3100b503d844f35a196d2eafdd14e0c5408c6fdc9ccea18a2bcb38eb99d",
+    "paired_comparisons.csv": "f310c05acd057c261de3c41ab8c47f78f541c125f667461483c766826a8ca983",
+    "validation.csv": "b20230297cd15b394efc9960bd2f9d405bd2bbeb28e573fd47af480c9064dee2",
+    "weekly_groups.csv": "580595b248fe94e35f8ee33be8b8d385675b138ac55cd686241535f4ec2e0df7",
+    "folds.json": "1d2f6147f92c72ac2892f6bdc0937f178403a36be9b2c94bf0a5c46802b905e4"
+  },
+  "publication": {
+    "weekly_groups.csv": {
+      "rule": "Group means for fewer than five securities are suppressed.",
+      "published_sha256": "1dcb3542844393e758316dfcfa18e7db531800eb668aee8ef4d3722899f05029"
+    }
+  }
+}

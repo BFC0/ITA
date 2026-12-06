@@ -1,0 +1,17 @@
+{
+  "version": "20261206-depth7-leaf31-5d",
+  "oos_years": [2023, 2024, 2025],
+  "training_years": 7,
+  "validation_weeks": 52,
+  "validation_shift_weeks": 13,
+  "minimum_feature_coverage": 0.6,
+  "maximum_optional_features": 80,
+  "boosting_rounds": [100, 250],
+  "max_depth": 7,
+  "num_leaves": 31,
+  "min_child_samples": 100,
+  "adjusted_min_child_samples": [50, 100, 200],
+  "ridge_alpha": 100.0,
+  "threads": 4,
+  "seed": 20261206
+}

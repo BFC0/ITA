@@ -1,0 +1,72 @@
+# LightGBM 中证 500 周频预测
+
+## 深度 1 / 最多 2 叶 / 1,500 棵
+
+[公开核验报告](../../docs/reports/lgbm-depth1-leaf2-1500-20261206.md) · [实验目录](../../outputs/lgbm-parameter-sensitivity-20261206/README.md) · [代表配置权重](../../artifacts/models/lgbm/20261206-depth1-leaf2-1500/manifest.json)
+
+推理入口为 [predict.py](predict.py)。复核本报告的周频样本外结果使用[归档验收脚本](../../outputs/lgbm-parameter-sensitivity-20261206/verify.py)及经授权的本地运行产物。
+
+## 周度成分超额标签与树规模对照
+
+版本 `20261206-depth9-leaf63-weekly-excess` 用相邻两次周度调仓开盘间的个股总收益，减去同期有效成分股等权平均收益作为标签。周度端点随市场交易日历变化。小树对照使用深度 7、31 叶，扩大版使用深度 9、63 叶。两版每叶至少 100 个样本，按时序验证 MSE 从 100 和 250 轮选择。扩大版另存前移 13 周的验证窗复测。
+
+使用现有基准运行的已核验数据和因子面板。月末成分快照用于研究，正式组合执行所需的历史生效权重、执行限价、基准和归因输入见交付报告。本节训练、推理及报告依赖 `requirements-factors.txt` 中的包，以及 LightGBM 4.7.0 和 scikit-learn，版本明细见运行清单。
+
+```powershell
+$base = "outputs/lgbm-month-end-20261206"
+$run = "outputs/lgbm-weekly-excess-20261206"
+$samples = "$run/samples.parquet"
+$version = "20261206-depth9-leaf63-weekly-excess"
+python -B models/lgbm/build_weekly.py $base samples --weekly-output $samples
+python -B models/lgbm/train.py $base "$run-small" base --version 20261206-depth7-leaf31-weekly-excess --weekly-samples $samples
+python -B models/lgbm/train.py $base $run base --version $version --tree-size 9 63 --weekly-samples $samples
+python -B models/lgbm/train.py $base "$run-shift" shift --version $version --tree-size 9 63 --weekly-samples $samples
+python -B models/lgbm/weekly_report.py $base outputs/lgbm-depth9-leaf63-20261206 $run "$run-small" "$run-shift"
+python -B models/lgbm/predict.py "artifacts/models/lgbm/$version" 2025 $base "$run/rescored-2025.parquet"
+```
+
+复算使用新的运行目录和模型版本。推理可直接复用基准运行的同键特征面板。
+
+[周频交付报告](../../outputs/lgbm-weekly-excess-20261206/README.md) · [扩大版冻结权重](../../artifacts/models/lgbm/20261206-depth9-leaf63-weekly-excess/manifest.json)
+
+## 固定 5 日标签参考运行
+
+模型 ID 为 `lgbm`，基准版本为 `20261206-depth7-leaf31-5d`。按 7+1 年度滚动固定 2023、2024 和 2025 年三个样本外年度。每折在训练窗筛选因子、选择方向并拟合中位数填补和标准化，在独立时序验证窗按 MSE 选参，使用预测窗开始前已实现的标签重新训练。
+
+标签为信号后 d+1 开盘至 d+6 开盘的 5 个交易日个股总收益。固定最大深度 7、31 叶、MSE 损失。基准最少叶样本数为 100，调整版在 50、100、200 中按验证 MSE 选择。另将验证窗前移 13 周复测基准。
+
+使用 158 项日频 Alpha158、82 项日频 Alpha101、106 项 SFTP 本地重算低频因子及必选 VRB v1。与同样本 Ridge 和剔除 VRB 的 LightGBM 比较。[主配置](config.json)
+
+特征来自指定合成包。候选股票池采用信号日前最近一期已登记月末快照。中航成飞使用统一行情键连接，输出保留历史时点代码。月内调样、实际发布时刻与组合执行仍待核验。[月末成分与权重](../../docs/local/csi500-month-end-weights.md)
+
+从项目根安装现有因子依赖及 `lightgbm`。使用本地目录运行，已有训练产物可直接用于推理。
+复算时使用新的运行目录，并为各训练命令指定同一个新的 `--version YYYYMMDD-说明`。
+
+```powershell
+$run = "outputs/lgbm-month-end-20261206"
+$shift = "outputs/lgbm-month-end-20261206-shift"
+$adjusted = "outputs/lgbm-month-end-20261206-adjusted"
+python -B models/lgbm/prepare_inputs.py $run
+python -B models/lgbm/build_weekly.py $run samples
+python -B models/lgbm/build_weekly.py $run a158
+python -B models/lgbm/build_weekly.py $run a101
+python -B scripts/sftp_low_frequency_market.py $run "$run/factors" --values
+python -B scripts/sftp_low_frequency_financial.py $run "$run/factors" --values
+python -B models/lgbm/train.py $run $run base
+python -B models/lgbm/train.py $run $shift shift
+python -B models/lgbm/train.py $run $adjusted adjusted
+python -B models/lgbm/report.py $run $shift $adjusted
+python -B models/lgbm/predict.py artifacts/models/lgbm/20261206-depth7-leaf31-5d 2025 $run "$run/rescored-2025.parquet"
+```
+
+[结果报告](../../outputs/lgbm-month-end-20261206/README.md) · [冻结版本](../../artifacts/models/lgbm/20261206-depth7-leaf31-5d/manifest.json)
+
+## 扩大单棵树
+
+复用已准备的 5 日标签和因子面板，指定新的深度、叶数和冻结版本。
+
+```powershell
+python -B models/lgbm/train.py outputs/lgbm-month-end-20261206 outputs/lgbm-depth9-leaf63-20261206 base --version 20261206-depth9-leaf63-5d --tree-size 9 63
+```
+
+[共同样本比较](../../outputs/lgbm-depth9-leaf63-20261206/README.md)

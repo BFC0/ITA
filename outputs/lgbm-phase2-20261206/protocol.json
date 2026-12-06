@@ -1,0 +1,11 @@
+{
+  "dataset_version": "2026-12-05",
+  "panel_status": "diagnostic_month_end_membership_and_unverified_monthly_availability",
+  "validation_shifts_weeks": [0, 52],
+  "original_rounds": [100, 250],
+  "expanded_rounds": [25, 50, 100, 250],
+  "tree_sizes": {"small": [7, 31], "large": [9, 63]},
+  "selection": "Equal weight across segments. Rank IC descending, MSE ascending, rounds ascending. Require finite Rank IC in every segment used.",
+  "bootstrap": {"block_weeks": 4, "replicates": 10000, "seed": 20261206},
+  "label": "original weekly excess on frozen panel. Corporate-action review labels are outside this archived comparison."
+}

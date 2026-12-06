@@ -1,0 +1,106 @@
+{
+  "defaults": {
+    "learning_rate": 0.03,
+    "min_child_samples": 100,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0,
+    "min_split_gain": 0.0,
+    "colsample_bytree": 1.0,
+    "subsample": 1.0,
+    "subsample_freq": 0,
+    "max_bin": 255
+  },
+  "sensitivity": {
+    "base": {},
+    "learning_rate=0.01": {
+      "learning_rate": 0.01
+    },
+    "learning_rate=0.02": {
+      "learning_rate": 0.02
+    },
+    "learning_rate=0.05": {
+      "learning_rate": 0.05
+    },
+    "learning_rate=0.1": {
+      "learning_rate": 0.1
+    },
+    "min_child_samples=25": {
+      "min_child_samples": 25
+    },
+    "min_child_samples=50": {
+      "min_child_samples": 50
+    },
+    "min_child_samples=200": {
+      "min_child_samples": 200
+    },
+    "min_child_samples=500": {
+      "min_child_samples": 500
+    },
+    "reg_alpha=0.1": {
+      "reg_alpha": 0.1
+    },
+    "reg_alpha=1": {
+      "reg_alpha": 1
+    },
+    "reg_alpha=10": {
+      "reg_alpha": 10
+    },
+    "reg_lambda=0": {
+      "reg_lambda": 0
+    },
+    "reg_lambda=0.1": {
+      "reg_lambda": 0.1
+    },
+    "reg_lambda=5": {
+      "reg_lambda": 5
+    },
+    "reg_lambda=20": {
+      "reg_lambda": 20
+    },
+    "min_split_gain=0.001": {
+      "min_split_gain": 0.001
+    },
+    "min_split_gain=0.01": {
+      "min_split_gain": 0.01
+    },
+    "colsample_bytree=0.6": {
+      "colsample_bytree": 0.6
+    },
+    "colsample_bytree=0.8": {
+      "colsample_bytree": 0.8
+    },
+    "subsample=0.6": {
+      "subsample": 0.6,
+      "subsample_freq": 1
+    },
+    "subsample=0.8": {
+      "subsample": 0.8,
+      "subsample_freq": 1
+    },
+    "max_bin=63": {
+      "max_bin": 63
+    },
+    "max_bin=127": {
+      "max_bin": 127
+    },
+    "max_bin=511": {
+      "max_bin": 511
+    }
+  },
+  "fixed_rounds": 1500,
+  "validation_rounds": [
+    1000,
+    1500,
+    2000
+  ],
+  "shifts": [
+    0,
+    13
+  ],
+  "validation_selection": "Highest mean weekly Rank IC among the full one-at-a-time grid at 1500 rounds and base at 1000/2000; ties by lower MSE, then fewer rounds, then name.",
+  "bootstrap": {
+    "block_weeks": 4,
+    "replicates": 10000,
+    "seed": 20261206
+  }
+}
