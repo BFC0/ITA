@@ -4,22 +4,28 @@
 
 ## 项目结构
 
-```mermaid
-flowchart TD
-    ITA["ITA · 中证 500 周频指数增强"]
-    ITA --> Docs["项目文档"]
-    ITA --> Code["计算与复现"]
-    ITA --> Dataset["合成数据集说明"]
-    ITA --> Local["本地数据与归档"]
-    Docs --> Guide["README.md · AGENTS.md · FACTORS.md"]
-    Docs --> Notes["docs/ · shared/"]
-    Code --> Scripts["scripts/ · requirements*.txt"]
-    Code --> Models["models/ · 模型代码、配置与说明"]
-    Dataset --> Layout["outputs/combined-data-20261205/"]
-    Layout --> Files["15 张表的文件清单 · 处理规则 · 汇总验收"]
-    Local --> Inputs["data/ · 合成数据包与运行产物"]
-    Local --> Archive["artifacts/ · history/"]
-    Archive --> Weights["artifacts/models/ · 冻结模型权重与版本清单"]
+```text
+ITA/
+├── README.md                              # 项目首页
+├── AGENTS.md                              # 项目执行约定
+├── FACTORS.md                             # 因子目录
+├── docs/                                  # 项目文档与因子说明
+├── shared/
+│   ├── market_data_quality.md             # 行情缺失与补数规则
+│   └── model_training_requirements.md     # 模型训练与交付标准
+├── scripts/                               # 数据处理、因子计算与复现脚本
+├── requirements.txt                       # 项目运行依赖
+├── requirements-factors.txt               # 因子计算依赖
+├── models/
+│   ├── README.md                          # 模型目录使用说明
+│   └── <模型名>/                          # 模型实现、配置和说明
+├── outputs/
+│   ├── combined-data-20261205/             # 数据集文件结构、处理规则和验收说明
+│   └── <运行名>/                          # 本地训练和回测产物
+├── artifacts/
+│   └── models/<模型名>/<版本>/             # 本地冻结权重、预处理对象和版本清单
+├── data/                                  # 本地数据
+└── history/                               # 本地历史归档
 ```
 
 [文档导航](docs/README.md) · [模型目录](models/README.md) · [因子目录](FACTORS.md) · [合成数据集文件结构](outputs/combined-data-20261205/README.md)
@@ -53,7 +59,7 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 
 ## 模型与运行产物
 
-在 `models/<模型名>/` 存放模型实现和可复用配置。每次训练或回测把运行清单、预测和指标写入 `outputs/<运行名>/`。需要冻结的权重和预处理对象存入本地 `artifacts/models/<模型名>/<版本>/`，通过版本清单关联来源运行和权重对应的预测年度。[模型目录与版本清单](models/README.md)
+在 `models/<模型名>/` 存放模型实现、可复用配置和说明。每次训练或回测把运行清单、预测和指标写入 `outputs/<运行名>/`。冻结权重和预处理对象存入本地 `artifacts/models/<模型名>/<版本>/`，通过版本清单关联来源运行和权重对应的预测年度。[模型目录与版本清单](models/README.md) · [模型交付标准与存放位置](shared/model_training_requirements.md#四中证-500-指数增强项目交付标准)
 
 ## 本地运行
 
