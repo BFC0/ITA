@@ -14,13 +14,15 @@ flowchart TD
     Docs --> Guide["README.md · AGENTS.md · FACTORS.md"]
     Docs --> Notes["docs/ · shared/"]
     Code --> Scripts["scripts/ · requirements*.txt"]
+    Code --> Models["models/ · 模型代码、配置与说明"]
     Dataset --> Layout["outputs/combined-data-20261205/"]
     Layout --> Files["15 张表的文件清单 · 处理规则 · 汇总验收"]
     Local --> Inputs["data/ · 合成数据包与运行产物"]
     Local --> Archive["artifacts/ · history/"]
+    Archive --> Weights["artifacts/models/ · 冻结模型权重与版本清单"]
 ```
 
-[文档导航](docs/README.md) · [因子目录](FACTORS.md) · [合成数据集文件结构](outputs/combined-data-20261205/README.md)
+[文档导航](docs/README.md) · [模型目录](models/README.md) · [因子目录](FACTORS.md) · [合成数据集文件结构](outputs/combined-data-20261205/README.md)
 
 **2026-12-05 版 ITA 合成数据集是现行研究与新实验的唯一数据源。** 公式与已有结果见[因子目录](FACTORS.md)，其余材料见[文档导航](docs/README.md)。
 
@@ -46,8 +48,12 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 
 - **预测。** 用日频特征构建周度样本，标签为本次调仓开盘至下次调仓开盘的个股收益减同期成分股平均收益。采用 7+1 年度滚动训练，样本外预测年度为 2023–2025 年。
 - **组合。** 以历史生效成分及权重构建中证 500 增强组合，正式绩效对照中证 500 全收益指数。
-- **固定池参考。** 固定 499 股的分钟窗口、配套日线和 d+1/d+2 标签按原清单复现。分钟公式及验收记录见因子目录的历史复现章节。[固定池数据说明](docs/local/final-factor-data.md) · [因子目录](FACTORS.md)
-- **全市场历史实验。** 按原清单复现旧版输入、披露代理设定和既有基本面试算。SFTP 供应方原始序列留作历史对照，现行低频特征按因子目录本地重算。分钟验收（本地归档） · 财报三表清单（本地归档） · 披露粗对齐（本地归档） · 基本面试算（本地归档）
+- **固定池参考。** 固定 499 股的分钟窗口、配套日线和 d+1/d+2 标签按原清单复现。数据说明位于本地 `docs/local/final-factor-data.md`，分钟公式及验收记录见因子目录的历史复现章节。[因子目录](FACTORS.md)
+- **全市场历史实验。** 按原清单复现旧版输入、披露代理设定和既有基本面试算。SFTP 供应方原始序列留作历史对照，现行低频特征按因子目录本地重算。分钟验收、财报三表清单、披露粗对齐和基本面试算材料见本地 `outputs/`。[低频因子登记与复算](docs/factors/sftp-low-frequency.md)
+
+## 模型与运行产物
+
+在 `models/<模型名>/` 存放模型实现和可复用配置。每次训练或回测把运行清单、预测和指标写入 `outputs/<运行名>/`。需要冻结的权重和预处理对象存入本地 `artifacts/models/<模型名>/<版本>/`，通过版本清单关联来源运行和权重对应的预测年度。[模型目录与版本清单](models/README.md)
 
 ## 本地运行
 
@@ -58,4 +64,4 @@ python -m pip install -r requirements.txt
 python -B scripts/audit.py smoke-01 --smoke
 ```
 
-导出和公式复核见[固定池数据说明](docs/local/final-factor-data.md)及 [Alpha158 输入验收](docs/local/minute-alpha158-fit.md)。
+固定池快照和验收材料从本地项目目录读取。导出与公式复核见本地 `docs/local/final-factor-data.md` 和 `docs/local/minute-alpha158-fit.md`。
