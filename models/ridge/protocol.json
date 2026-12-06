@@ -1,0 +1,12 @@
+{
+  "oos_years": [2023, 2024, 2025],
+  "training_years": 7,
+  "validation_weeks": 52,
+  "validation_shift_weeks": 13,
+  "minimum_feature_coverage": 0.6,
+  "maximum_optional_features": 80,
+  "selection_metric": "validation_mse",
+  "max_iter": 20000,
+  "tol": 0.000001,
+  "threads": 4
+}

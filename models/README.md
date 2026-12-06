@@ -13,3 +13,7 @@
 冻结目录和运行目录由 Git 忽略。训练数据及可还原原始记录的派生材料须遵守[项目保密约定](../README.md#唯一数据源)。训练口径见[模型训练要求](../shared/model_training_requirements.md)。
 
 [LightGBM 1,500 棵模型与实验文件](lgbm/README.md)
+
+## 周频线性回归
+
+[Ridge（L2）](ridge/README.md) · [Lasso（L1）](lasso/README.md) · [Elastic Net（L1 + L2）](elastic_net/README.md)

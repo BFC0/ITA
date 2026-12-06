@@ -1,0 +1,5 @@
+{
+  "model_id": "elastic_net",
+  "l1_ratio": [0.2, 0.5, 0.8],
+  "alpha_fraction_of_zero_solution": [0.5, 0.1, 0.03, 0.01, 0.003, 0.001]
+}

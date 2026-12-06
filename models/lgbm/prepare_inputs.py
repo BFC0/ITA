@@ -15,11 +15,19 @@ TABLES = (
 )
 
 
-def main(out):
+def main(out, archive=None, checksum_manifest=None):
     source = ROOT / "outputs/combined-data-20261205"
-    manifest = json.loads((source / "manifest.json").read_text(encoding="utf8"))
-    archive = source / "combined.zip"
-    assert digest(archive) == manifest["zip_sha256"]
+    default_archive = archive is None
+    checksum_manifest = checksum_manifest or source / "manifest.json"
+    manifest = json.loads(checksum_manifest.read_text(encoding="utf-8-sig"))
+    archive = (archive or source / "combined.zip").resolve()
+    if "zip_sha256" not in manifest or not isinstance(manifest.get("members"), dict):
+        raise ValueError("Use the authorized checksum manifest with zip_sha256 and member hashes.")
+    if manifest.get("version", "2026-12-05") != "2026-12-05":
+        raise ValueError("Expected checksum manifest for ITA dataset 2026-12-05.")
+    if digest(archive) != manifest["zip_sha256"]:
+        raise ValueError(f"SHA-256 mismatch: {archive}")
+    archive_path = archive.relative_to(ROOT) if default_archive else archive
     benchmark = ROOT / "data/benchmarks/csi500"
     bm = json.loads((benchmark / "manifest.json").read_text(encoding="utf8"))
     for name, entry in bm["files"].items():
@@ -40,7 +48,7 @@ def main(out):
             with package.open(name) as stream, target.open("xb") as destination:
                 shutil.copyfileobj(stream, destination, 1024 * 1024)
             assert digest(target) == manifest["members"][name]["sha256"], name
-            staged.setdefault(group, dict(package=archive.relative_to(ROOT).as_posix(),
+            staged.setdefault(group, dict(package=archive_path.as_posix(),
                 sha256=manifest["zip_sha256"], tables={}))["tables"][filename] = manifest["members"][name]
     staged.update(dataset_version="2026-12-05", benchmark=bm,
                   benchmark_policy="strictly earlier month-end; release timestamp unverified; month-end membership proxy")
