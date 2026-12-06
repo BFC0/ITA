@@ -1,0 +1,26 @@
+{
+  "dataset_version": "2026-12-05",
+  "required_standard": "a941ba461c713dfbc925a23a0309eebb805fb7a55c9278ca69f6d45be4f1fb86",
+  "portfolio_manifest": "8cd642814df37d2de7ce28d984637500186652dfbde64dd71316fc7ff96c8a8c",
+  "prediction_manifest": "01289163dedf7d24ebed8f0275d4149e80dff94995e3807f4b42a84ed780452e",
+  "code": "2ee434810cdcfc7a2b9e1dca2a2e0ae6f871b22f543d7595eb76be68155671d2",
+  "common_weeks": 154,
+  "common_prediction_rows": 76820,
+  "missing_formal_inputs": [
+    "official_total_return_benchmark",
+    "weekly_risk_free_returns",
+    "weekly_ff3_factors"
+  ],
+  "outputs": {
+    "performance_weekly.csv": "123ee72d95dcb153eb31dd80158c8cffe2ddcce7d2911fa2d44d4b5b5baeec8d",
+    "performance_summary.csv": "33f28f58cc944da032248d9eac187683fa52f4d7c4fa58709aeda64efe24386d",
+    "ic_weekly.csv": "37e388ecba438c78f418d181c57545e4ed703c6efdced84e9a874cd908aa91fc",
+    "ic_summary.csv": "e1d0afcd5da2391f3c30a189cf7afedaa288f494a92632dd29147fde83c505c7",
+    "performance-delivery.md": "0dc5091543e68cf977e2e9c806497db0fe21bce74a83919ac104df94b8ec0f02"
+  },
+  "publication": {
+    "performance-delivery.md": {
+      "published_sha256": "b47493c1a6f6219bc1039c2084711a5c00299fb8dc9e9c5780eaadb88b53c1bd"
+    }
+  }
+}

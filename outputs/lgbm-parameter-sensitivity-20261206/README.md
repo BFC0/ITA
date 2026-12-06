@@ -1,5 +1,7 @@
 # LightGBM 深度 1 / 2 叶 / 1,500 棵
 
+[共同有效期绩效与 IC 更新](performance-delivery.md) · [逐周净值与费用](performance_weekly.csv) · [全期及逐年绩效](performance_summary.csv) · [IC 与 ICIR](ic_summary.csv) · [汇总生成脚本](performance.py)
+
 [参数敏感性与交付核验报告](../../docs/reports/lgbm-depth1-leaf2-1500-20261206.md)
 
 - [实验协议](protocol.json)、[逐折训练与特征记录](folds.json)、[验证集结果](validation.csv)。
