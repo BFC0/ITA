@@ -1,0 +1,667 @@
+{
+  "index_code": "000905.SH",
+  "retrieved_on": "2026-12-06",
+  "requested_range": [
+    "2016-01-01",
+    "2025-12-31"
+  ],
+  "source": {
+    "provider": "Tushare index_weight",
+    "mirror": "chenditc/investment_data",
+    "commit": "j1mjd0rt8uv4bkgrrin8hktp5fkanh36",
+    "table": "ts_index_weight",
+    "source_rows_with_seed": 60514
+  },
+  "frequency": "month_end_trading_day",
+  "files": {
+    "csi500_month_end_weights_201601_202512.parquet": {
+      "sha256": "0cbe7e71f989a8e1ca941b2f55718bb4c9a357013a9dea00b4479bec97e6f742",
+      "rows": 60000
+    },
+    "csi500_month_end_weights_20151231.parquet": {
+      "sha256": "2b72f384a69557f2dd3fd359016dbe17bb3d1b759480c50665f5c25a9295fdbd",
+      "rows": 500
+    },
+    "ts_index_weight_000905_raw_201512_202512.csv": {
+      "sha256": "d96c5e00906128aad7194ac79677ea03718c62364cf675b880c491b735416919",
+      "rows": 60514
+    }
+  },
+  "profile": {
+    "first_snapshot": "2016-01-29",
+    "last_snapshot": "2025-12-31",
+    "snapshots": 120,
+    "missing_months": 0,
+    "distinct_stock_codes": 1264,
+    "stocks_per_snapshot": 500,
+    "duplicate_keys": 0,
+    "rows_with_nulls": 0,
+    "weight_sum_pct_min": 99.984,
+    "weight_sum_pct_max": 100.019
+  },
+  "code_change": {
+    "before": "300114.SZ",
+    "after": "302132.SZ",
+    "effective_on": "2025-02-17",
+    "dropped_premature_alias_rows": 14,
+    "announcement": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2025-02-15/cedb693a-f5ee-4463-9682-ea33d406b569.PDF",
+    "affected_snapshots": [
+      "2023-12-29",
+      "2024-01-31",
+      "2024-02-29",
+      "2024-03-29",
+      "2024-04-30",
+      "2024-05-31",
+      "2024-06-28",
+      "2024-07-31",
+      "2024-08-30",
+      "2024-09-30",
+      "2024-10-31",
+      "2024-11-29",
+      "2024-12-31",
+      "2025-01-27"
+    ]
+  },
+  "monthly_checks": [
+    {
+      "snapshot_date": "2016-01-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.008
+    },
+    {
+      "snapshot_date": "2016-02-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2016-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.005
+    },
+    {
+      "snapshot_date": "2016-04-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2016-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.991
+    },
+    {
+      "snapshot_date": "2016-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.994
+    },
+    {
+      "snapshot_date": "2016-07-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2016-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.989
+    },
+    {
+      "snapshot_date": "2016-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.992
+    },
+    {
+      "snapshot_date": "2016-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.003
+    },
+    {
+      "snapshot_date": "2016-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.999
+    },
+    {
+      "snapshot_date": "2016-12-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.015
+    },
+    {
+      "snapshot_date": "2017-01-26",
+      "stocks": 500,
+      "weight_sum_pct": 99.995
+    },
+    {
+      "snapshot_date": "2017-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.992
+    },
+    {
+      "snapshot_date": "2017-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2017-04-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.002
+    },
+    {
+      "snapshot_date": "2017-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2017-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2017-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2017-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.006
+    },
+    {
+      "snapshot_date": "2017-09-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2017-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.002
+    },
+    {
+      "snapshot_date": "2017-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2017-12-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.004
+    },
+    {
+      "snapshot_date": "2018-01-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.994
+    },
+    {
+      "snapshot_date": "2018-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.99
+    },
+    {
+      "snapshot_date": "2018-03-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2018-04-27",
+      "stocks": 500,
+      "weight_sum_pct": 100.003
+    },
+    {
+      "snapshot_date": "2018-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2018-06-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2018-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.003
+    },
+    {
+      "snapshot_date": "2018-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2018-09-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.005
+    },
+    {
+      "snapshot_date": "2018-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.996
+    },
+    {
+      "snapshot_date": "2018-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.989
+    },
+    {
+      "snapshot_date": "2018-12-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.994
+    },
+    {
+      "snapshot_date": "2019-01-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.997
+    },
+    {
+      "snapshot_date": "2019-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.007
+    },
+    {
+      "snapshot_date": "2019-03-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2019-04-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2019-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.008
+    },
+    {
+      "snapshot_date": "2019-06-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.994
+    },
+    {
+      "snapshot_date": "2019-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.015
+    },
+    {
+      "snapshot_date": "2019-08-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.99
+    },
+    {
+      "snapshot_date": "2019-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2019-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2019-11-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.993
+    },
+    {
+      "snapshot_date": "2019-12-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.011
+    },
+    {
+      "snapshot_date": "2020-01-23",
+      "stocks": 500,
+      "weight_sum_pct": 100.006
+    },
+    {
+      "snapshot_date": "2020-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2020-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.996
+    },
+    {
+      "snapshot_date": "2020-04-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.01
+    },
+    {
+      "snapshot_date": "2020-05-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.003
+    },
+    {
+      "snapshot_date": "2020-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.999
+    },
+    {
+      "snapshot_date": "2020-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.01
+    },
+    {
+      "snapshot_date": "2020-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.003
+    },
+    {
+      "snapshot_date": "2020-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2020-10-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2020-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.991
+    },
+    {
+      "snapshot_date": "2020-12-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.005
+    },
+    {
+      "snapshot_date": "2021-01-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.984
+    },
+    {
+      "snapshot_date": "2021-02-26",
+      "stocks": 500,
+      "weight_sum_pct": 100.002
+    },
+    {
+      "snapshot_date": "2021-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2021-04-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.996
+    },
+    {
+      "snapshot_date": "2021-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.993
+    },
+    {
+      "snapshot_date": "2021-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.005
+    },
+    {
+      "snapshot_date": "2021-07-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.994
+    },
+    {
+      "snapshot_date": "2021-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.997
+    },
+    {
+      "snapshot_date": "2021-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.984
+    },
+    {
+      "snapshot_date": "2021-10-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.996
+    },
+    {
+      "snapshot_date": "2021-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.002
+    },
+    {
+      "snapshot_date": "2021-12-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2022-01-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2022-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.992
+    },
+    {
+      "snapshot_date": "2022-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.997
+    },
+    {
+      "snapshot_date": "2022-04-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.01
+    },
+    {
+      "snapshot_date": "2022-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.994
+    },
+    {
+      "snapshot_date": "2022-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.999
+    },
+    {
+      "snapshot_date": "2022-07-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.993
+    },
+    {
+      "snapshot_date": "2022-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2022-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2022-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.992
+    },
+    {
+      "snapshot_date": "2022-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.996
+    },
+    {
+      "snapshot_date": "2022-12-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.012
+    },
+    {
+      "snapshot_date": "2023-01-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.007
+    },
+    {
+      "snapshot_date": "2023-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2023-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2023-04-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.993
+    },
+    {
+      "snapshot_date": "2023-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.006
+    },
+    {
+      "snapshot_date": "2023-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.008
+    },
+    {
+      "snapshot_date": "2023-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.002
+    },
+    {
+      "snapshot_date": "2023-08-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2023-09-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.992
+    },
+    {
+      "snapshot_date": "2023-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.006
+    },
+    {
+      "snapshot_date": "2023-11-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.99
+    },
+    {
+      "snapshot_date": "2023-12-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.999
+    },
+    {
+      "snapshot_date": "2024-01-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.001
+    },
+    {
+      "snapshot_date": "2024-02-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.019
+    },
+    {
+      "snapshot_date": "2024-03-29",
+      "stocks": 500,
+      "weight_sum_pct": 100.014
+    },
+    {
+      "snapshot_date": "2024-04-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.002
+    },
+    {
+      "snapshot_date": "2024-05-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.005
+    },
+    {
+      "snapshot_date": "2024-06-28",
+      "stocks": 500,
+      "weight_sum_pct": 99.997
+    },
+    {
+      "snapshot_date": "2024-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.007
+    },
+    {
+      "snapshot_date": "2024-08-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.999
+    },
+    {
+      "snapshot_date": "2024-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.004
+    },
+    {
+      "snapshot_date": "2024-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2024-11-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.999
+    },
+    {
+      "snapshot_date": "2024-12-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.005
+    },
+    {
+      "snapshot_date": "2025-01-27",
+      "stocks": 500,
+      "weight_sum_pct": 99.992
+    },
+    {
+      "snapshot_date": "2025-02-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.011
+    },
+    {
+      "snapshot_date": "2025-03-31",
+      "stocks": 500,
+      "weight_sum_pct": 100.0
+    },
+    {
+      "snapshot_date": "2025-04-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.006
+    },
+    {
+      "snapshot_date": "2025-05-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2025-06-30",
+      "stocks": 500,
+      "weight_sum_pct": 99.998
+    },
+    {
+      "snapshot_date": "2025-07-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.993
+    },
+    {
+      "snapshot_date": "2025-08-29",
+      "stocks": 500,
+      "weight_sum_pct": 99.995
+    },
+    {
+      "snapshot_date": "2025-09-30",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2025-10-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.988
+    },
+    {
+      "snapshot_date": "2025-11-28",
+      "stocks": 500,
+      "weight_sum_pct": 100.009
+    },
+    {
+      "snapshot_date": "2025-12-31",
+      "stocks": 500,
+      "weight_sum_pct": 99.995
+    }
+  ]
+}

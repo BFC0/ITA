@@ -46,7 +46,9 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 
 ### 中证 500 月末成分与权重
 
-2026-12-06 已归档 2016 年 1 月至 2025 年 12 月的 120 期月末快照。每期 500 只，共 60,000 条成分权重。另有 2015-12-31 快照供期初参考。数据来源为 Tushare 的月度指数成分权重表，经 DoltHub 公开镜像取得。数据文件位于项目本地 `data/benchmarks/csi500/`。[Tushare 字段说明](https://tushare.pro/document/2?doc_id=96) · [DoltHub 镜像](https://www.dolthub.com/repositories/chenditc/investment_data)
+2026-12-06 已归档 2016 年 1 月至 2025 年 12 月的 120 期月末快照。每期 500 只，共 60,000 条成分权重。另有 2015-12-31 快照供期初参考。数据来源为 Tushare 的月度指数成分权重表，经 DoltHub 公开镜像取得。文件存于 `data/benchmarks/csi500/`。[Tushare 字段说明](https://tushare.pro/document/2?doc_id=96) · [DoltHub 镜像](https://www.dolthub.com/repositories/chenditc/investment_data)
+
+[月末权重主表](data/benchmarks/csi500/csi500_month_end_weights_201601_202512.parquet) · [2015 年末参考快照](data/benchmarks/csi500/csi500_month_end_weights_20151231.parquet) · [原始镜像导出](data/benchmarks/csi500/ts_index_weight_000905_raw_201512_202512.csv) · [验收清单与 SHA-256](data/benchmarks/csi500/manifest.json)
 
 复现时，在镜像提交 `j1mjd0rt8uv4bkgrrin8hktp5fkanh36` 的 `ts_index_weight` 表筛选 `index_code = '000905.SH'`、`trade_date BETWEEN '2015-12-01' AND '2025-12-31'`。按 `trade_date, stock_code` 排序，保留原权重百分数。中航成飞的新代码 `302132.SZ` 于 2025-02-17 开市启用，移除此前 14 期与 `300114.SZ` 权重相同的新代码行。主表首末快照为 2016-01-29 和 2025-12-31，每期权重合计为 99.984% 至 100.019%。[深交所披露公告](https://disc.static.szse.cn/download/disc/disk03/finalpage/2025-02-15/cedb693a-f5ee-4463-9682-ea33d406b569.PDF)
 
