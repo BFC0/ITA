@@ -17,3 +17,5 @@
 ## 周频线性回归
 
 [Ridge（L2）](ridge/README.md) · [Lasso（L1）](lasso/README.md) · [Elastic Net（L1 + L2）](elastic_net/README.md)
+
+[线性模型公开核验报告与样本汇总](../docs/reports/linear-weekly-20261207/README.md)
