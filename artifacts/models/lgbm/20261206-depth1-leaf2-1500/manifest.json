@@ -1,0 +1,31 @@
+{
+  "model": "lgbm",
+  "version": "20261206-depth1-leaf2-1500",
+  "lightgbm": "4.7.0",
+  "config": {
+    "objective": "regression",
+    "max_depth": 1,
+    "num_leaves": 2,
+    "n_estimators": 1500,
+    "learning_rate": 0.03,
+    "min_child_samples": 100,
+    "reg_alpha": 0,
+    "reg_lambda": 1,
+    "seed": 20261206,
+    "threads": 4
+  },
+  "dataset_version": "2026-12-05",
+  "oos_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "artifacts": {
+    "2023-lgbm.txt": "991f8bafc763a2b3082c5ffcce800e421285f069a2411cccd268bf0379ae52e6",
+    "2023-lgbm-preprocess.json": "652d75590be5dbcd8dcb511ef3dc2c59ab07169bef459d4197c9003f0e2eb751",
+    "2024-lgbm.txt": "c26b05b6efe244fd9677a555d7961f8d131d922d8ff5730a5e5b15eb82ab5338",
+    "2024-lgbm-preprocess.json": "15fac6e5cb196a05a1bfcfb42cd8ce2f6ea4027a66dff952c585bf35b86e8749",
+    "2025-lgbm.txt": "d66cfc550dd9b3bb4c108776ccdae5b6ee9b1fc897fa68fb5965888204b39384",
+    "2025-lgbm-preprocess.json": "54dacb17ca6833cbb01bc65f8656ca103a1f71b525a731b5c9d4ad00f622944b"
+  }
+}
