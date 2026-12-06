@@ -42,7 +42,15 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 
 **严禁外传。** 合成包、登记原包、随附资料、解压文件及可还原原始记录的派生材料仅限项目内使用。禁止提交 Git、上传外部平台或随交付材料外发。[保密说明](outputs/combined-data-20261205/docs/保密说明.md)
 
-**待核验。** 正式回测与归因仍需历史指数成分及权重、全收益基准、FF3 和无风险利率。逐项核验日频字段、复权、证券状态和历史行业生效时间，记录覆盖和缺项。
+**待核验。** 正式周频回测与归因仍需核验月内调样和权重、全收益基准、FF3 和无风险利率。逐项核验日频字段、复权、证券状态和历史行业生效时间，记录覆盖和缺项。
+
+### 中证 500 月末成分与权重
+
+2026-12-06 已归档 2016 年 1 月至 2025 年 12 月的 120 期月末快照。每期 500 只，共 60,000 条成分权重。另有 2015-12-31 快照供期初参考。数据来源为 Tushare 的月度指数成分权重表，经 DoltHub 公开镜像取得。数据文件位于项目本地 `data/benchmarks/csi500/`。[Tushare 字段说明](https://tushare.pro/document/2?doc_id=96) · [DoltHub 镜像](https://www.dolthub.com/repositories/chenditc/investment_data)
+
+复现时，在镜像提交 `j1mjd0rt8uv4bkgrrin8hktp5fkanh36` 的 `ts_index_weight` 表筛选 `index_code = '000905.SH'`、`trade_date BETWEEN '2015-12-01' AND '2025-12-31'`。按 `trade_date, stock_code` 排序，保留原权重百分数。中航成飞的新代码 `302132.SZ` 于 2025-02-17 开市启用，移除此前 14 期与 `300114.SZ` 权重相同的新代码行。主表首末快照为 2016-01-29 和 2025-12-31，每期权重合计为 99.984% 至 100.019%。[深交所披露公告](https://disc.static.szse.cn/download/disc/disk03/finalpage/2025-02-15/cedb693a-f5ee-4463-9682-ea33d406b569.PDF)
+
+月末快照可用于月末对照。周频研究按信号时点实际可取得的最近一期快照取值，正式归因仍需核验月内换样、生效日及日度权重。
 
 **日市值。** 合成包内的 `market_cap.parquet` 已按挂牌披露的无限售股数和未复权收盘价补齐 35 条有成交记录的流通市值。[修补依据与验收](outputs/combined-data-20261205/docs/market-data-repairs.md)
 
