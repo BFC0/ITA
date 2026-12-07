@@ -1,0 +1,13 @@
+{
+  "mode": "monthly_weights_research_proxy",
+  "common_weeks": 154,
+  "source_run": "linear-base-20261207",
+  "verified_against_archived_passive": true,
+  "files": {
+    "data/fee_totals_baseline.csv": "cd44572c5e0ed837b7ac1c50294d92e5d50e71014e7394ef06e9cfef3e8d6671",
+    "data/formal_metric_status.csv": "e87eeded4e5ecc30b9fb4c8107ddb70b1055b3c6a7dd0a99f1dcdf57eeace6aa",
+    "data/performance_summary.csv": "d8ecb8c351940d504380070b43d17aba43e749571f52c9df0dca65f1cd35d8d4",
+    "data/performance_weekly.csv": "afc0b7305d8beb493e9003ad0697bd21a5d79de2fd743b82211dbbd48986591f",
+    "data/required_intervals.csv": "9abc9786204e20d64f058241b0cbf1d538ae5d897cfaa5de7ce7128e0ce0ea6a"
+  }
+}
