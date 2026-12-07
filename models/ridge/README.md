@@ -1,5 +1,7 @@
 # ITA 中证 500 周频 Ridge
 
+[组合代理回测与费用报告](../../docs/reports/linear-portfolio-20261207/README.md)
+
 [公开核验报告与数据下载说明](../../docs/reports/linear-weekly-20261207/README.md)
 
 模型 ID 为 `ridge`，使用 scikit-learn Ridge。截距独立拟合，系数施加 L2 正则。训练使用 [Ridge 网格](config.json) 和[三模型共用协议](protocol.json)。同一入口还训练 [Lasso](../lasso/README.md) 和 [Elastic Net](../elastic_net/README.md)。
