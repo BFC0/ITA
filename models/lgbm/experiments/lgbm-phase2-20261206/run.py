@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 OUT = Path(__file__).resolve().parent
-ROOT = OUT.parents[1]
+ROOT = OUT.parents[3]
 sys.path.insert(0, str(ROOT / "models/lgbm"))
 
 import lightgbm as lgb

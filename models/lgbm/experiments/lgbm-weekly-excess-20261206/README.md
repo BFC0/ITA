@@ -106,6 +106,6 @@
 
 合成包与入用的七张表在标签生成前按原登记清单复核 SHA-256。训练前核对因子面板与历史样本哈希。报告复核五个运行的预测、输出和冻结产物哈希，独立从行情日期重算相邻两次调仓开盘，检查去均值标签、端点缺失和各折边界。训练时核对冻结树重读预测与内存预测一致。
 
-[模型说明](../../models/lgbm/README.md) · 输入清单 · [主运行清单](manifest.json) · 小树运行 · 验证窗前移 · 冻结版本
+[模型说明](../../README.md) · 输入清单 · [主运行清单](manifest.json) · 小树运行 · 验证窗前移 · 冻结版本
 
 [逐窗记录](folds.json) · [周度指标](weekly_metrics.csv) · [共同样本 Rank IC](common_rank_ic.csv) · [共同样本指标](common_metrics.csv) · [年度覆盖](sample_coverage.csv) · 端点缺口 · [逐周持有期](holding_length.csv) · [窗口明细](fold_boundaries.csv) · SFTP 月频时点

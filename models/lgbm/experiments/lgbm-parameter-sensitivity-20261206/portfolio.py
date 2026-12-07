@@ -4,11 +4,11 @@ import importlib.util
 import numpy as np
 import polars as pl
 
-from run import OUT, KEY, digest, read, save_json
+from run import OUT, ROOT, KEY, digest, read, save_json
 
 
 def main():
-    source = OUT.with_name('lgbm-stage3-20261206')
+    source = ROOT / 'outputs/lgbm-stage3-20261206'
     spec = importlib.util.spec_from_file_location('stage3', source / 'run.py')
     stage = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(stage)

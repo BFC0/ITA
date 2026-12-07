@@ -79,4 +79,4 @@ python -B models/ridge/review.py outputs/linear-base-20261207 \
   outputs/linear-shift-20261207 outputs/linear-report-check
 ```
 
-基准冻结推理已对三个模型的 2025 年样本逐行回算。复算命令和年度冻结版本的路径规则见模型说明。 [Ridge](../../../models/ridge/README.md) · [Lasso](../../../models/lasso/README.md) · [Elastic Net](../../../models/elastic_net/README.md) · [LightGBM 公开核验报告](../lgbm-depth1-leaf2-1500-20261206.md)
+基准冻结推理已对三个模型的 2025 年样本逐行回算。复算命令和年度冻结版本的路径规则见模型说明。 [Ridge](../../../models/ridge/README.md) · [Lasso](../../../models/lasso/README.md) · [Elastic Net](../../../models/elastic_net/README.md) · [LightGBM 公开核验报告](../../../models/lgbm/reports/lgbm-depth1-leaf2-1500-20261206.md)

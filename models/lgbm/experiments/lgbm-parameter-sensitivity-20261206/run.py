@@ -9,7 +9,7 @@ import pandas as pd
 import polars as pl
 
 OUT = Path(__file__).resolve().parent
-ROOT = OUT.parents[1]
+ROOT = OUT.parents[3]
 PRIOR = OUT.with_name('lgbm-phase2-20261206-5000-trees')
 FROZEN = ROOT / 'artifacts/models/lgbm/20261206-depth1-leaf2-parameter-review'
 sys.path.insert(0, str(ROOT / 'models/lgbm'))

@@ -1,10 +1,16 @@
 # LightGBM 中证 500 周频预测
 
+- [公开冻结权重](artifacts/) 存放已发布的模型、预处理对象和版本清单。
+- [实验归档](experiments/) 存放公开的实验脚本、配置和结果。
+- [公开报告](reports/) 汇总核验结论。
+
+授权输入、新运行产物和本地冻结权重沿用项目根目录的原路径。归档清单保留生成时的路径和哈希。按原清单逐项核验时，请在 [迁移前的提交](https://github.com/BFC0/ITA/tree/f1f004782415238639121d67b57a008611f8ab9a)对应的本地项目中配齐授权输入及原运行产物。
+
 ## 深度 1 / 最多 2 叶 / 1,500 棵
 
-[公开核验报告](../../docs/reports/lgbm-depth1-leaf2-1500-20261206.md) · [实验目录](../../outputs/lgbm-parameter-sensitivity-20261206/README.md) · [代表配置权重](../../artifacts/models/lgbm/20261206-depth1-leaf2-1500/manifest.json)
+[公开核验报告](reports/lgbm-depth1-leaf2-1500-20261206.md) · [实验目录](experiments/lgbm-parameter-sensitivity-20261206/README.md) · [代表配置权重](artifacts/20261206-depth1-leaf2-1500/manifest.json)
 
-推理入口为 [predict.py](predict.py)。复核本报告的周频样本外结果使用[归档验收脚本](../../outputs/lgbm-parameter-sensitivity-20261206/verify.py)及经授权的本地运行产物。
+推理入口为 [predict.py](predict.py)，可将 models/lgbm/artifacts/20261206-depth1-leaf2-1500 作为权重目录参数。复核本报告的周频样本外结果使用[归档验收脚本](experiments/lgbm-parameter-sensitivity-20261206/verify.py)及经授权的本地运行产物。
 
 ## 周度成分超额标签与树规模对照
 
@@ -27,7 +33,7 @@ python -B models/lgbm/predict.py "artifacts/models/lgbm/$version" 2025 $base "$r
 
 复算使用新的运行目录和模型版本。推理可直接复用基准运行的同键特征面板。
 
-[周频交付报告](../../outputs/lgbm-weekly-excess-20261206/README.md) · [扩大版冻结权重](../../artifacts/models/lgbm/20261206-depth9-leaf63-weekly-excess/manifest.json)
+[周频交付报告](experiments/lgbm-weekly-excess-20261206/README.md) · 扩大版冻结权重（本地归档）
 
 ## 固定 5 日标签参考运行
 
@@ -37,7 +43,7 @@ python -B models/lgbm/predict.py "artifacts/models/lgbm/$version" 2025 $base "$r
 
 使用 158 项日频 Alpha158、82 项日频 Alpha101、106 项 SFTP 本地重算低频因子及必选 VRB v1。与同样本 Ridge 和剔除 VRB 的 LightGBM 比较。[主配置](config.json)
 
-特征来自指定合成包。候选股票池采用信号日前最近一期已登记月末快照。中航成飞使用统一行情键连接，输出保留历史时点代码。月内调样、实际发布时刻与组合执行仍待核验。[月末成分与权重](../../docs/local/csi500-month-end-weights.md)
+特征来自指定合成包。候选股票池采用信号日前最近一期已登记月末快照。中航成飞使用统一行情键连接，输出保留历史时点代码。月内调样、实际发布时刻与组合执行仍待核验。月末成分与权重（本地归档）
 
 从项目根安装现有因子依赖及 `lightgbm`。使用本地目录运行，已有训练产物可直接用于推理。
 复算时使用新的运行目录，并为各训练命令指定同一个新的 `--version YYYYMMDD-说明`。
@@ -59,7 +65,7 @@ python -B models/lgbm/report.py $run $shift $adjusted
 python -B models/lgbm/predict.py artifacts/models/lgbm/20261206-depth7-leaf31-5d 2025 $run "$run/rescored-2025.parquet"
 ```
 
-[结果报告](../../outputs/lgbm-month-end-20261206/README.md) · [冻结版本](../../artifacts/models/lgbm/20261206-depth7-leaf31-5d/manifest.json)
+结果报告（本地归档） · 冻结版本（本地归档）
 
 ## 扩大单棵树
 
@@ -69,4 +75,4 @@ python -B models/lgbm/predict.py artifacts/models/lgbm/20261206-depth7-leaf31-5d
 python -B models/lgbm/train.py outputs/lgbm-month-end-20261206 outputs/lgbm-depth9-leaf63-20261206 base --version 20261206-depth9-leaf63-5d --tree-size 9 63
 ```
 
-[共同样本比较](../../outputs/lgbm-depth9-leaf63-20261206/README.md)
+共同样本比较（本地归档）

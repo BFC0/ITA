@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 
 OUT = Path(__file__).resolve().parent
-LOW = OUT.with_name("lgbm-phase2-20261206-rounds-sweep")
+LOW = OUT.parents[3] / "outputs/lgbm-phase2-20261206-rounds-sweep"
 sys.path.insert(0, str(OUT.with_name("lgbm-phase2-20261206-tree-sweep")))
 
 import lightgbm as lgb

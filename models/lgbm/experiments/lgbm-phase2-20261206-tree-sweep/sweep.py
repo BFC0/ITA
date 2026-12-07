@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 
 OUT = Path(__file__).resolve().parent
-CONTROL = OUT.with_name("lgbm-phase2-20261206-4x15")
+CONTROL = OUT.parents[3] / "outputs/lgbm-phase2-20261206-4x15"
 sys.path.insert(0, str(CONTROL))
 
 import lightgbm as lgb

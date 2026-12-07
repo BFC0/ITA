@@ -33,4 +33,4 @@
 
 [明细指标](metrics.csv) · [运行清单](manifest.json) · [运行前参数](config.json) · 逐周净值 · 订单 · 持仓
 
-从项目根目录执行 `python -B outputs/lgbm-stage3-20261206/run.py` 可重算本地结果。
+从项目根目录执行 `python -B models/lgbm/experiments/lgbm-stage3-20261206/run.py` 可重算本地结果。

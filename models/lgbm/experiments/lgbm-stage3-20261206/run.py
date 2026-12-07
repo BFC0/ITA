@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 MAIN = Path("outputs/lgbm-weekly-excess-20261206")
 SMALL = Path(str(MAIN) + "-small")
 BASE = Path("outputs/lgbm-month-end-20261206")
+OUT = Path("outputs") / HERE.name
 
 
 def read(path):
@@ -293,11 +294,12 @@ def main():
         .with_columns((pl.col("nav") / pl.col("nav").cum_max().over("model", "scenario").clip(lower_bound=1)
                        - 1).alias("drawdown")))
     result = metrics(compared)
-    result.write_csv(HERE / "metrics.csv")
-    compared.write_parquet(HERE / "weekly.parquet")
-    benchmark.write_csv(HERE / "passive_weekly.csv")
-    pl.DataFrame(orders).write_parquet(HERE / "orders.parquet")
-    pl.DataFrame(holdings).write_parquet(HERE / "holdings.parquet")
+    OUT.mkdir(parents=True, exist_ok=True)
+    result.write_csv(OUT / "metrics.csv")
+    compared.write_parquet(OUT / "weekly.parquet")
+    benchmark.write_csv(OUT / "passive_weekly.csv")
+    pl.DataFrame(orders).write_parquet(OUT / "orders.parquet")
+    pl.DataFrame(holdings).write_parquet(OUT / "holdings.parquet")
     full = result.filter(pl.col("year") == "all")
     base_ridge = full.filter((pl.col("model") == "ridge") & (pl.col("scenario") == "base")).row(0, named=True)
     gates = {}
@@ -319,9 +321,9 @@ def main():
                     eligible_security_weeks=panel["eligible"].sum(), source_market_rows=market_rows,
                     securities=len(codes), first_open=dates[0][1], final_open=dates[-1][2],
                     opening_limits_verified_orders=0, switches=gates)
-    manifest["outputs"] = {name: digest(HERE / name) for name in
+    manifest["outputs"] = {name: digest(OUT / name) for name in
                            ("metrics.csv", "weekly.parquet", "passive_weekly.csv", "orders.parquet", "holdings.parquet")}
-    (HERE / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(full.select("model", "scenario", "annual_relative_excess", "paired_ridge_gain", "ir", "te",
                       "annual_turnover", "unfilled_by_amount", "terminal_stale_weight"))
     print(gates)

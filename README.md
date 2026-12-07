@@ -18,7 +18,13 @@ ITA/
 ├── requirements-factors.txt               # 因子计算依赖
 ├── models/
 │   ├── README.md                          # 模型目录使用说明
-│   └── <模型名>/                          # 模型实现、配置和说明
+│   ├── lgbm/                              # LightGBM 实现、配置和说明
+│   │   ├── artifacts/                     # 公开冻结权重、预处理对象和版本清单
+│   │   ├── experiments/                   # 实验脚本、配置和公开结果
+│   │   └── reports/                       # LightGBM 核验报告
+│   ├── elastic_net/                       # Elastic Net
+│   ├── lasso/                             # Lasso
+│   └── ridge/                             # Ridge
 ├── outputs/
 │   ├── combined-data-20261205/             # 数据集文件结构、处理规则和验收说明
 │   └── <运行名>/                          # 本地训练和回测产物
@@ -67,6 +73,8 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 - **全市场历史实验。** 按原清单复现旧版输入、披露代理设定和既有基本面试算。SFTP 供应方原始序列留作历史对照，现行低频特征按因子目录本地重算。分钟验收、财报三表清单、披露粗对齐和基本面试算材料见本地 `outputs/`。[低频因子登记与复算](docs/factors/sftp-low-frequency.md)
 
 ## 模型与运行产物
+
+LightGBM 的代码、公开冻结权重、实验文件和报告集中在 [models/lgbm/](models/lgbm/README.md)。
 
 在 `models/<模型名>/` 存放模型实现、可复用配置和说明。每次训练或回测把运行清单、预测和指标写入 `outputs/<运行名>/`。冻结权重和预处理对象存入本地 `artifacts/models/<模型名>/<版本>/`，通过版本清单关联来源运行和权重对应的预测年度。[模型目录与版本清单](models/README.md) · [模型交付标准与存放位置](shared/model_training_requirements.md#四中证-500-指数增强项目交付标准)
 
