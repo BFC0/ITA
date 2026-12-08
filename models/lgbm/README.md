@@ -1,5 +1,7 @@
 # LightGBM 中证 500 周频预测
 
+**现行口径（2026-12-08）：禁用全部 Alpha158；直接使用 SFTP 已计算的全部 170 项低频因子值，不按公式本地重算；75 项高频仍禁用。Alpha101 保留 82 项，VRB v1 必选。历史模型和报告保留原运行事实，不能视为新口径结果。**
+
 - [公开冻结权重](artifacts/) 存放已发布的模型、预处理对象和版本清单。
 - [实验归档](experiments/) 存放公开的实验脚本、配置和结果。
 - [公开报告](reports/) 汇总核验结论。
@@ -41,7 +43,7 @@ python -B models/lgbm/predict.py "artifacts/models/lgbm/$version" 2025 $base "$r
 
 标签为信号后 d+1 开盘至 d+6 开盘的 5 个交易日个股总收益。固定最大深度 7、31 叶、MSE 损失。基准最少叶样本数为 100，调整版在 50、100、200 中按验证 MSE 选择。另将验证窗前移 13 周复测基准。
 
-使用 158 项日频 Alpha158、82 项日频 Alpha101、106 项 SFTP 本地重算低频因子及必选 VRB v1。与同样本 Ridge 和剔除 VRB 的 LightGBM 比较。[主配置](config.json)
+使用 82 项日频 Alpha101、170 项 SFTP 已计算低频因子值及必选 VRB v1。与同样本 Ridge 和剔除 VRB 的 LightGBM 比较。[主配置](config.json)
 
 特征来自指定合成包。候选股票池采用信号日前最近一期已登记月末快照。中航成飞使用统一行情键连接，输出保留历史时点代码。月内调样、实际发布时刻与组合执行仍待核验。月末成分与权重（本地归档）
 
@@ -54,10 +56,10 @@ $shift = "outputs/lgbm-month-end-20261206-shift"
 $adjusted = "outputs/lgbm-month-end-20261206-adjusted"
 python -B models/lgbm/prepare_inputs.py $run
 python -B models/lgbm/build_weekly.py $run samples
-python -B models/lgbm/build_weekly.py $run a158
+python -B models/lgbm/build_weekly.py $run vrb
 python -B models/lgbm/build_weekly.py $run a101
-python -B scripts/sftp_low_frequency_market.py $run "$run/factors" --values
-python -B scripts/sftp_low_frequency_financial.py $run "$run/factors" --values
+# 将已校验并按周信号对齐的 SFTP 因子值放入 $run/factors/sftp.parquet，见 SFTP 低频说明。
+# 将已校验并按周信号对齐的 SFTP 因子值放入 $run/factors/sftp.parquet，见 SFTP 低频说明。
 python -B models/lgbm/train.py $run $run base
 python -B models/lgbm/train.py $run $shift shift
 python -B models/lgbm/train.py $run $adjusted adjusted

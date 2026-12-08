@@ -1,5 +1,7 @@
 # LightGBM 深度 1 / 2 叶 / 1,500 棵
 
+**现行口径（2026-12-08）：禁用全部 Alpha158；直接使用 SFTP 已计算的全部 170 项低频因子值，不按公式本地重算；75 项高频仍禁用。Alpha101 保留 82 项，VRB v1 必选。历史模型和报告保留原运行事实，不能视为新口径结果。**
+
 [共同有效期绩效与 IC 更新](performance-delivery.md) · [逐周净值与费用](performance_weekly.csv) · [全期及逐年绩效](performance_summary.csv) · [IC 与 ICIR](ic_summary.csv) · [汇总生成脚本](performance.py)
 
 [参数敏感性与交付核验报告](../../reports/lgbm-depth1-leaf2-1500-20261206.md)

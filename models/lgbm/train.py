@@ -17,8 +17,8 @@ from build_weekly import KEY, ROOT, digest
 
 HERE = Path(__file__).resolve().parent
 PANEL_INPUTS = (
-    "samples.parquet", "a158.parquet", "a101.parquet",
-    "factors/market.parquet", "factors/financial.parquet",
+    "samples.parquet", "vrb.parquet", "a101.parquet",
+    "factors/sftp.parquet",
 )
 
 
@@ -28,25 +28,16 @@ def save_json(path, value):
 
 def panel(run, weekly_samples=None):
     catalog = json.loads((ROOT / "docs/factors/sftp-low-frequency.json").read_text(encoding="utf8"))
-    names = {frequency: {item["factor"]: item["feature"] for item in catalog["entries"]
-                         if item["status"] == "enabled" and item["frequency"] == frequency}
-             for frequency in ("day", "month")}
-    assert tuple(map(len, names.values())) == (40, 66)
+    names = [item["feature"] for item in catalog["entries"] if item["status"] == "enabled"]
+    assert len(names) == len(set(names)) == 170
     data = pl.read_parquet(weekly_samples or run / "samples.parquet")
-    for group in ("a158", "a101"):
+    for group in ("vrb", "a101"):
         data = data.join(pl.read_parquet(run / f"{group}.parquet"), on=KEY, validate="1:1")
-    day = pl.scan_parquet(run / "factors/market.parquet").select(*KEY, *names["day"]).rename(names["day"])
-    data = data.lazy().join(day, on=KEY, how="left", validate="1:1").collect()
-    monthly = (
-        pl.scan_parquet(run / "factors/financial.parquet").select("stock_code", "month_end", *names["month"])
-        .rename(names["month"]).sort("month_end").collect()
-    )
-    assert monthly.n_unique(["stock_code", "month_end"]) == monthly.height
-    data = data.sort("trade_date").join_asof(monthly, by="stock_code", left_on="trade_date",
-        right_on="month_end", allow_exact_matches=False, check_sortedness=False)
-    assert data.filter(pl.col("month_end") >= pl.col("trade_date")).is_empty()
-    features = [col for col in data.columns if col.startswith(("a158_", "a101_", "sftp__")) or col == "vrb_v1"]
-    assert len(features) == 347
+    # Prepared from supplied factor values, never from local formula substitutes.
+    supplied = pl.read_parquet(run / "factors/sftp.parquet").select(*KEY, *names)
+    data = data.join(supplied, on=KEY, how="left", validate="1:1")
+    features = [col for col in data.columns if col.startswith("a101_")] + names + ["vrb_v1"]
+    assert len(features) == 253
     return data.sort(KEY), features
 
 

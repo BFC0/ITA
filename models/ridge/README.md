@@ -1,5 +1,7 @@
 # ITA 中证 500 周频 Ridge
 
+**现行口径（2026-12-08）：禁用全部 Alpha158；直接使用 SFTP 已计算的全部 170 项低频因子值，不按公式本地重算；75 项高频仍禁用。Alpha101 保留 82 项，VRB v1 必选。历史模型和报告保留原运行事实，不能视为新口径结果。**
+
 [组合代理回测与费用报告](../../docs/reports/linear-portfolio-20261207/README.md)
 
 [公开核验报告与数据下载说明](../../docs/reports/linear-weekly-20261207/README.md)

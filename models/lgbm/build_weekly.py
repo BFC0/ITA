@@ -149,52 +149,22 @@ def dense(eod, dates, stocks):
     return data
 
 
-def alpha158(eod, dates, rows):
-    import re
-    import qlib.data.ops as ops
-
+def vrb(eod, dates, rows):
     stocks = pd.Index(rows["stock_code"].unique().sort().to_list())
     data = dense(eod.filter(pl.col("stock_code").is_in(stocks.tolist())), dates, stocks)
     start_idx = dates.get_indexer(rows["trade_date"].to_numpy())
     j_idx = stocks.get_indexer(rows["stock_code"].to_numpy())
-    formulas = json.loads((ROOT / "docs/factors/alpha158-daily.json").read_text(encoding="utf8"))
-    out = {f"a158_{name}": np.full(rows.height, np.nan, np.float32) for name in formulas}
-    out["vrb_v1"] = np.full(rows.height, np.nan, np.float32)
-    cache = {}
-
-    def load(self, instrument, start, end, *args):
-        return pd.Series(data[self._name][start:end + 1, instrument], index=pd.RangeIndex(start, end + 1))
-
-    def evaluate(self, instrument, start, end, *args):
-        key = str(self)
-        if key not in cache:
-            cache[key] = self._load_internal(instrument, start, end, *args)
-        return cache[key]
-
-    feature_load, expression_load = ops.Feature._load_internal, ops.Expression.load
-    ops.Feature._load_internal, ops.Expression.load = load, evaluate
-    try:
-        expressions = {name: eval(re.sub(r"\$(\w+)", r"Feature('\1')", formula), vars(ops))
-                       for name, formula in formulas.items()}
-        for j, _ in enumerate(stocks):
-            select = np.flatnonzero(j_idx == j)
-            times = start_idx[select]
-            last = times.max()
-            cache.clear()
-            for name, expression in expressions.items():
-                series = expression.load(j, 0, last, "day")
-                out[f"a158_{name}"][select] = series.reindex(times).to_numpy()
-            close = pd.Series(data["close"][:last + 1, j], dtype=float)
-            amount = pd.Series(data["amount"][:last + 1, j], dtype=float)
-            std = close.rolling(20).std(ddof=0)
-            vrb = -np.log(amount.rolling(5).median() / amount.rolling(60).median()).clip(lower=0)
-            vrb *= ((close - close.rolling(20).mean()) / (2 * std.where(std > 0))).clip(-2, 2)
-            out["vrb_v1"][select] = vrb.iloc[times].to_numpy()
-            if j % 100 == 0:
-                print(f"Alpha158/VRB {j}/{len(stocks)}", flush=True)
-    finally:
-        ops.Feature._load_internal, ops.Expression.load = feature_load, expression_load
-    return out
+    out = np.full(rows.height, np.nan, np.float32)
+    for j in range(len(stocks)):
+        select = np.flatnonzero(j_idx == j)
+        close = pd.Series(data["close"][:, j], dtype=float)
+        amount = pd.Series(data["amount"][:, j], dtype=float)
+        v5, v60 = amount.rolling(5).median(), amount.rolling(60).median()
+        std = close.rolling(20).std(ddof=0)
+        value = -np.log(v5.where(v5 > 0) / v60.where(v60 > 0)).clip(lower=0)
+        value *= ((close - close.rolling(20).mean()) / (2 * std.where(std > 0))).clip(-2, 2)
+        out[select] = value.iloc[start_idx[select]].to_numpy()
+    return {"vrb_v1": out}
 
 
 def alpha101(eod, dates, rows):
@@ -242,14 +212,14 @@ def main(run, group, weekly_output=None):
         return
     with warnings.catch_warnings(), np.errstate(all="ignore"):
         warnings.filterwarnings("ignore", category=RuntimeWarning)
-        features = {"a158": alpha158, "a101": alpha101}[group](eod, pd.Index(dates), rows)
+        features = {"vrb": vrb, "a101": alpha101}[group](eod, pd.Index(dates), rows)
     rows.select(KEY).hstack(pl.DataFrame(features)).write_parquet(run / f"{group}.parquet")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("run", type=Path)
-    parser.add_argument("group", choices=["samples", "a158", "a101"])
+    parser.add_argument("group", choices=["samples", "vrb", "a101"])
     parser.add_argument("--weekly-output", type=Path)
     args = parser.parse_args()
     main(**vars(args))

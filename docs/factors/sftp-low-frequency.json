@@ -1,1607 +1,1367 @@
 {
-  "id": "ita-sftp-low-frequency-v1",
-  "universe": "上市期间全市场证券",
-  "coverage_period": "2013–2026-09",
-  "origin": "ITA 本地目录式重算",
+  "id": "ita-sftp-precomputed-20261208",
+  "enabled_count": 170,
   "high_frequency_disabled_count": 75,
   "entries": [
-    {
-      "factor": "Amount_20D_Avg",
-      "feature": "sftp__Amount_20D_Avg",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9427306,
-      "input_groups": [
-        "amount"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Amount_240D_Avg",
-      "feature": "sftp__Amount_240D_Avg",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70150197,
-      "input_groups": [
-        "amount"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Asset_LR",
-      "feature": "sftp__Asset_LR",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99983949,
-      "input_groups": [
-        "total_assets"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Asset_LR_Gr",
-      "feature": "sftp__Asset_LR_Gr",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96416479,
-      "input_groups": [
-        "total_assets",
-        "total_assets_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Asset_LR_Ln",
-      "feature": "sftp__Asset_LR_Ln",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99983949,
-      "input_groups": [
-        "total_assets"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "BP_LR",
-      "feature": "sftp__BP_LR",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99881222,
-      "input_groups": [
-        "equity_parent",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "BP_LR_Tangible",
-      "status": "disabled",
-      "reason": "无形资产及商誉"
-    },
-    {
-      "factor": "Bias_20D",
-      "feature": "sftp__Bias_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9427306,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Bias_5D",
-      "feature": "sftp__Bias_5D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9663999,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Bias_60D",
-      "feature": "sftp__Bias_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8855995,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "BuyMinusSell_5D_Amount",
-      "status": "disabled",
-      "reason": "逐笔主动买卖方向与金额/数量"
-    },
-    {
-      "factor": "BuyMinusSell_5D_Vol",
-      "status": "disabled",
-      "reason": "逐笔主动买卖方向与金额/数量"
-    },
-    {
-      "factor": "CFROA_TTM",
-      "feature": "sftp__CFROA_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96374134,
-      "input_groups": [
-        "operating_cf_ttm",
-        "total_assets",
-        "total_assets_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "CFROE_TTM",
-      "feature": "sftp__CFROE_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96361293,
-      "input_groups": [
-        "operating_cf_ttm",
-        "equity_all",
-        "equity_all_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "CL",
-      "feature": "sftp__CL",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9663999,
-      "input_groups": [
-        "raw_close",
-        "low"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Capex2Revenue",
-      "feature": "sftp__Capex2Revenue",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.98724626,
-      "input_groups": [
-        "capex_ttm",
-        "revenue_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Close2MaxClose_240D",
-      "feature": "sftp__Close2MaxClose_240D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70150197,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "CloseTrend_240D_Reg",
-      "feature": "sftp__CloseTrend_240D_Reg",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70150197,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Close_Ln",
-      "feature": "sftp__Close_Ln",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.97296143,
-      "input_groups": [
-        "raw_close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "CurAsset_LR_Gr",
-      "status": "disabled",
-      "reason": "流动资产合计"
-    },
-    {
-      "factor": "CurDebt_LR_Gr",
-      "status": "disabled",
-      "reason": "流动负债合计"
-    },
-    {
-      "factor": "CurrentRatio_LR",
-      "status": "disabled",
-      "reason": "流动资产合计；流动负债合计"
-    },
     {
       "factor": "DP_LTM",
       "feature": "sftp__DP_LTM",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.67745708,
-      "input_groups": [
-        "cash_div",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "DayReturn_5D_Reg",
-      "feature": "sftp__DayReturn_5D_Reg",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.95835316,
-      "input_groups": [
-        "five_day_return"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "Debt_LR_Gr",
-      "feature": "sftp__Debt_LR_Gr",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96371994,
-      "input_groups": [
-        "total_liabilities",
-        "total_liabilities_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "EBIT2EV",
-      "status": "disabled",
-      "reason": "缺能核对供应方口径的完整带息债务构成。"
-    },
-    {
-      "factor": "EBITDA2EV",
-      "status": "disabled",
-      "reason": "缺能核对供应方口径的完整带息债务构成。"
-    },
-    {
-      "factor": "EPS_FY0_CV",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EPS_FY0_R1M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EPS_FY0_R3M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EPS_Fwd12M_R1M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EPS_Fwd12M_R3M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EP_FY0",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EP_FY1",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "EP_Fwd12M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/DP_LTM.parquet",
+      "description": "过去一年现金分红 / 总市值"
     },
     {
       "factor": "EP_LYR",
       "feature": "sftp__EP_LYR",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9989391,
-      "input_groups": [
-        "annual_net_profit",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "EP_LYR_Deducted",
-      "status": "disabled",
-      "reason": "扣非净利润"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_LYR.parquet",
+      "description": "净利润(不含少数股东损益)_最新年报 / 总市值"
     },
     {
       "factor": "EP_TTM",
       "feature": "sftp__EP_TTM",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99734928,
-      "input_groups": [
-        "net_profit_parent_ttm",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_TTM.parquet",
+      "description": "净利润(不含少数股东损益)_TTM / 总市值"
+    },
+    {
+      "factor": "EP_FY0",
+      "feature": "sftp__EP_FY0",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_FY0.parquet",
+      "description": "一致预期净利润_FY0 / 总市值"
+    },
+    {
+      "factor": "EP_FY1",
+      "feature": "sftp__EP_FY1",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_FY1.parquet",
+      "description": "一致预期净利润_FY1 / 总市值"
+    },
+    {
+      "factor": "EP_Fwd12M",
+      "feature": "sftp__EP_Fwd12M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_Fwd12M.parquet",
+      "description": "每股收益_未来12个月预测值 / 收盘价"
     },
     {
       "factor": "EP_TTM_Deducted",
-      "status": "disabled",
-      "reason": "扣非净利润"
-    },
-    {
-      "factor": "Equity_LR_Gr",
-      "feature": "sftp__Equity_LR_Gr",
+      "feature": "sftp__EP_TTM_Deducted",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96403638,
-      "input_groups": [
-        "equity_all",
-        "equity_all_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_TTM_Deducted.parquet",
+      "description": "扣除非经常性损益后净利润_TTM / 总市值"
     },
     {
-      "factor": "FCFP_LYR",
-      "feature": "sftp__FCFP_LYR",
+      "factor": "EP_LYR_Deducted",
+      "feature": "sftp__EP_LYR_Deducted",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95844448,
-      "input_groups": [
-        "annual_fcff",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "FCFP_TTM",
-      "feature": "sftp__FCFP_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.91404715,
-      "input_groups": [
-        "fcff_ttm",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "FixAsset_LR_Gr",
-      "status": "disabled",
-      "reason": "固定资产余额"
-    },
-    {
-      "factor": "FloatCap",
-      "feature": "sftp__FloatCap",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9989284,
-      "input_groups": [
-        "float_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "FloatCap_Ln",
-      "feature": "sftp__FloatCap_Ln",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9989284,
-      "input_groups": [
-        "float_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "FreeFloatCap_Ln",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
-    },
-    {
-      "factor": "Free_FloatCap",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
-    },
-    {
-      "factor": "GrossMargin_TTM",
-      "feature": "sftp__GrossMargin_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97795038,
-      "input_groups": [
-        "revenue_ttm",
-        "operating_cost_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "GrossMargin_TTM_CV",
-      "feature": "sftp__GrossMargin_TTM_CV",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.51921927,
-      "input_groups": [
-        "gross_margin_annual_window_count"
-      ],
-      "implementation": "sftp_low_frequency_financial.py",
-      "coverage_note": "按每年 12 月最后快照连续五年取样，2026-12-05 复算。"
-    },
-    {
-      "factor": "GrossMargin_TTM_YoY",
-      "feature": "sftp__GrossMargin_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.87385216,
-      "input_groups": [
-        "gross_margin",
-        "gross_margin_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "GrossProfit2SalesExpenses_TTM",
-      "feature": "sftp__GrossProfit2SalesExpenses_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95781314,
-      "input_groups": [
-        "revenue_ttm",
-        "operating_cost_ttm",
-        "selling_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "High2Low_20D",
-      "feature": "sftp__High2Low_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9427306,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "High2Low_5D",
-      "feature": "sftp__High2Low_5D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9663999,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "High2Low_60D",
-      "feature": "sftp__High2Low_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8855995,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "High2Low_Vol_20D_Corr",
-      "feature": "sftp__High2Low_Vol_20D_Corr",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.94270167,
-      "input_groups": [
-        "high_low",
-        "volume"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "High2Low_Vol_5D_Corr",
-      "feature": "sftp__High2Low_Vol_5D_Corr",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.96552453,
-      "input_groups": [
-        "high_low",
-        "volume"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "High2Low_Vol_60D_Corr",
-      "feature": "sftp__High2Low_Vol_60D_Corr",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8855995,
-      "input_groups": [
-        "high_low",
-        "volume"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "ILLIQ_20D",
-      "feature": "sftp__ILLIQ_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.94120085,
-      "input_groups": [
-        "returns",
-        "amount"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "ILLIQ_240D",
-      "feature": "sftp__ILLIQ_240D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70068824,
-      "input_groups": [
-        "returns",
-        "amount"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "IVFF_20D",
-      "status": "disabled",
-      "reason": "FF3、无风险收益与回归约定"
-    },
-    {
-      "factor": "IVR_20D",
-      "status": "disabled",
-      "reason": "FF3、无风险收益与回归约定"
-    },
-    {
-      "factor": "InventoryTurnover",
-      "status": "disabled",
-      "reason": "存货"
-    },
-    {
-      "factor": "LPNP",
-      "status": "disabled",
-      "reason": "营业外收入；支付给职工及为职工支付的现金"
-    },
-    {
-      "factor": "LTDebt2Equity_LR",
-      "status": "disabled",
-      "reason": "非流动负债合计"
-    },
-    {
-      "factor": "LTDebt2Equity_LR_YoY",
-      "status": "disabled",
-      "reason": "缺非流动负债合计及其历史同期值。"
-    },
-    {
-      "factor": "MarketCap",
-      "feature": "sftp__MarketCap",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9989391,
-      "input_groups": [
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "MaxReturn_20D",
-      "feature": "sftp__MaxReturn_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.94120085,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "MktCap_Ln",
-      "feature": "sftp__MktCap_Ln",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9989391,
-      "input_groups": [
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfitDeducted_SQ_QoQ",
-      "status": "disabled",
-      "reason": "两份登记数据包缺少可按历史时点取得的扣非净利润，无法计算单季变化。"
-    },
-    {
-      "factor": "NetProfitDeducted_SQ_YoY",
-      "status": "disabled",
-      "reason": "两份登记数据包缺少可按历史时点取得的扣非净利润，无法计算单季变化。"
-    },
-    {
-      "factor": "NetProfitDeducted_TTM_YoY",
-      "status": "disabled",
-      "reason": "扣非净利润"
-    },
-    {
-      "factor": "NetProfitMargin_TTM",
-      "feature": "sftp__NetProfitMargin_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99766418,
-      "input_groups": [
-        "net_profit_all_ttm",
-        "revenue_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_3Y_Gr",
-      "feature": "sftp__NetProfit_3Y_Gr",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99997554,
-      "input_groups": [
-        "profit_annual_0",
-        "profit_annual_1",
-        "profit_annual_2"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_5Y_Gr",
-      "feature": "sftp__NetProfit_5Y_Gr",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97346831,
-      "input_groups": [
-        "profit_annual_0",
-        "profit_annual_1",
-        "profit_annual_2",
-        "profit_annual_3",
-        "profit_annual_4"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_FY0_YoY",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "NetProfit_FY1_Gr",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "NetProfit_LYR_YoY",
-      "feature": "sftp__NetProfit_LYR_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99999541,
-      "input_groups": [
-        "profit_annual",
-        "profit_annual_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_SQ_Acc",
-      "feature": "sftp__NetProfit_SQ_Acc",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97933995,
-      "input_groups": [
-        "profit_quarter_0",
-        "profit_quarter_1",
-        "profit_quarter_4",
-        "profit_quarter_5"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_SQ_QoQ",
-      "feature": "sftp__NetProfit_SQ_QoQ",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.98152595,
-      "input_groups": [
-        "profit_quarter_0",
-        "profit_quarter_1"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_SQ_YoY",
-      "feature": "sftp__NetProfit_SQ_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99311637,
-      "input_groups": [
-        "net_profit_all_sq",
-        "net_profit_all_sq_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProfit_TTM_YoY",
-      "feature": "sftp__NetProfit_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95699835,
-      "input_groups": [
-        "net_profit_all_ttm",
-        "net_profit_all_ttm_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "NetProft_8Q_Acc",
-      "feature": "sftp__NetProft_8Q_Acc",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95168162,
-      "input_groups": [
-        "profit_quarter_0",
-        "profit_quarter_1",
-        "profit_quarter_2",
-        "profit_quarter_3",
-        "profit_quarter_4",
-        "profit_quarter_5",
-        "profit_quarter_6",
-        "profit_quarter_7"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Num_EPS_FY0",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "Num_Emp",
-      "status": "disabled",
-      "reason": "员工人数"
-    },
-    {
-      "factor": "OCF2CurDebt",
-      "status": "disabled",
-      "reason": "流动负债合计"
-    },
-    {
-      "factor": "OCF2OperProfit_TTM",
-      "feature": "sftp__OCF2OperProfit_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99822368,
-      "input_groups": [
-        "operating_cf_ttm",
-        "operating_profit_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OCFA_Para",
-      "status": "disabled",
-      "reason": "固定资产余额"
-    },
-    {
-      "factor": "OCFA_Resd",
-      "status": "disabled",
-      "reason": "固定资产余额"
-    },
-    {
-      "factor": "OCFP_LYR",
-      "feature": "sftp__OCFP_LYR",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9989391,
-      "input_groups": [
-        "annual_ocf",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EP_LYR_Deducted.parquet",
+      "description": "扣除非经常性损益后净利润_最新年报 / 总市值"
     },
     {
       "factor": "OCFP_TTM",
       "feature": "sftp__OCFP_TTM",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99722545,
-      "input_groups": [
-        "operating_cf_ttm",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCFP_TTM.parquet",
+      "description": "经营活动产生的现金流量净额_TTM / 总市值"
     },
     {
-      "factor": "OCF_3Y_Gr",
-      "feature": "sftp__OCF_3Y_Gr",
+      "factor": "OCFP_LYR",
+      "feature": "sftp__OCFP_LYR",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9999679,
-      "input_groups": [
-        "ocf_annual_0",
-        "ocf_annual_1",
-        "ocf_annual_2"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCFP_LYR.parquet",
+      "description": "经营活动产生的现金流量净额_最新年报 / 总市值"
     },
     {
-      "factor": "OCF_5Y_Gr",
-      "feature": "sftp__OCF_5Y_Gr",
+      "factor": "FCFP_TTM",
+      "feature": "sftp__FCFP_TTM",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97325888,
-      "input_groups": [
-        "ocf_annual_0",
-        "ocf_annual_1",
-        "ocf_annual_2",
-        "ocf_annual_3",
-        "ocf_annual_4"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/FCFP_TTM.parquet",
+      "description": "企业自由现金流量(FCFF)_TTM / 总市值"
     },
     {
-      "factor": "OCF_LYR_YoY",
-      "feature": "sftp__OCF_LYR_YoY",
+      "factor": "FCFP_LYR",
+      "feature": "sftp__FCFP_LYR",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99999541,
-      "input_groups": [
-        "ocf_annual",
-        "ocf_annual_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OCF_SQ_Acc",
-      "feature": "sftp__OCF_SQ_Acc",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97902657,
-      "input_groups": [
-        "ocf_quarter_0",
-        "ocf_quarter_1",
-        "ocf_quarter_4",
-        "ocf_quarter_5"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OCF_SQ_QoQ",
-      "feature": "sftp__OCF_SQ_QoQ",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9812936,
-      "input_groups": [
-        "ocf_quarter_0",
-        "ocf_quarter_1"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OCF_SQ_YoY",
-      "feature": "sftp__OCF_SQ_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99289166,
-      "input_groups": [
-        "operating_cf_sq",
-        "operating_cf_sq_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OCF_TTM_YoY",
-      "feature": "sftp__OCF_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95669109,
-      "input_groups": [
-        "operating_cf_ttm",
-        "operating_cf_ttm_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OperProfitMargin_TTM",
-      "feature": "sftp__OperProfitMargin_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99765807,
-      "input_groups": [
-        "operating_profit_ttm",
-        "revenue_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OperProfit_SQ_Acc",
-      "feature": "sftp__OperProfit_SQ_Acc",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97929103,
-      "input_groups": [
-        "operating_profit_quarter_0",
-        "operating_profit_quarter_1",
-        "operating_profit_quarter_4",
-        "operating_profit_quarter_5"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OperProfit_SQ_QoQ",
-      "feature": "sftp__OperProfit_SQ_QoQ",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.98147551,
-      "input_groups": [
-        "operating_profit_quarter_0",
-        "operating_profit_quarter_1"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OperProfit_SQ_YoY",
-      "feature": "sftp__OperProfit_SQ_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99307969,
-      "input_groups": [
-        "operating_profit_sq",
-        "operating_profit_sq_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "OperProfit_TTM_YoY",
-      "feature": "sftp__OperProfit_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95683173,
-      "input_groups": [
-        "operating_profit_ttm",
-        "operating_profit_ttm_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "PROC",
-      "feature": "sftp__PROC",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.92944397,
-      "input_groups": [
-        "revenue_quarter_0",
-        "revenue_quarter_1",
-        "revenue_quarter_2",
-        "revenue_quarter_3",
-        "revenue_quarter_4",
-        "revenue_quarter_5",
-        "revenue_quarter_6",
-        "revenue_quarter_7",
-        "cost_quarter_0",
-        "cost_quarter_1",
-        "cost_quarter_2",
-        "cost_quarter_3",
-        "cost_quarter_4",
-        "cost_quarter_5",
-        "cost_quarter_6",
-        "cost_quarter_7"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Piotroski_F_Score",
-      "status": "disabled",
-      "reason": "扣非净利润"
-    },
-    {
-      "factor": "QuickRatio_LR",
-      "status": "disabled",
-      "reason": "流动资产合计；流动负债合计；存货"
-    },
-    {
-      "factor": "ROA_TTM",
-      "feature": "sftp__ROA_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96374593,
-      "input_groups": [
-        "net_profit_all_ttm",
-        "total_assets",
-        "total_assets_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "ROA_TTM_CV",
-      "feature": "sftp__ROA_TTM_CV",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.50209505,
-      "input_groups": [
-        "ROA_ttm_annual_window_count"
-      ],
-      "implementation": "sftp_low_frequency_financial.py",
-      "coverage_note": "按每年 12 月最后快照连续五年取样，2026-12-05 复算。"
-    },
-    {
-      "factor": "ROA_TTM_YoY",
-      "feature": "sftp__ROA_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.8584003,
-      "input_groups": [
-        "ROA_ttm",
-        "ROA_ttm_last_year"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "ROE_FY0",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "ROE_FY0_R1M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "ROE_FY0_R3M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "ROE_Fwd12M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "ROE_Fwd12M_R1M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "ROE_Fwd12M_R3M",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS"
-    },
-    {
-      "factor": "ROE_TTM",
-      "feature": "sftp__ROE_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96361752,
-      "input_groups": [
-        "net_profit_all_ttm",
-        "equity_all",
-        "equity_all_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "ROE_TTM_CV",
-      "feature": "sftp__ROE_TTM_CV",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.50200639,
-      "input_groups": [
-        "ROE_ttm_annual_window_count"
-      ],
-      "implementation": "sftp_low_frequency_financial.py",
-      "coverage_note": "按每年 12 月最后快照连续五年取样，2026-12-05 复算。"
-    },
-    {
-      "factor": "ROE_TTM_YoY",
-      "feature": "sftp__ROE_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.85827036,
-      "input_groups": [
-        "ROE_ttm",
-        "ROE_ttm_last_year"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "ROIC_TTM",
-      "status": "disabled",
-      "reason": "无息流动/非流动负债"
-    },
-    {
-      "factor": "RSI_20D",
-      "feature": "sftp__RSI_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.94120085,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RSI_5D",
-      "feature": "sftp__RSI_5D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.96476836,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RSI_60D",
-      "feature": "sftp__RSI_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8842722,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_1200D",
-      "feature": "sftp__RTN_1200D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.48151365,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_120D",
-      "feature": "sftp__RTN_120D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.89935111,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_180D",
-      "feature": "sftp__RTN_180D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.87373452,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_1D",
-      "feature": "sftp__RTN_1D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.97131194,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_20D",
-      "feature": "sftp__RTN_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.95414707,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_240D",
-      "feature": "sftp__RTN_240D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.84875935,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_5D",
-      "feature": "sftp__RTN_5D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.96629985,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_60D",
-      "feature": "sftp__RTN_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.92893438,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RTN_720D",
-      "feature": "sftp__RTN_720D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.65724884,
-      "input_groups": [
-        "close"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RV",
-      "status": "disabled",
-      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
-    },
-    {
-      "factor": "Rating",
-      "status": "disabled",
-      "reason": "分析师评级序列"
-    },
-    {
-      "factor": "Rating_R1M",
-      "status": "disabled",
-      "reason": "分析师评级序列"
-    },
-    {
-      "factor": "Rating_R3M",
-      "status": "disabled",
-      "reason": "分析师评级序列"
-    },
-    {
-      "factor": "Rating_adj",
-      "status": "disabled",
-      "reason": "分析师评级序列"
-    },
-    {
-      "factor": "RealizedKurtosis_240D",
-      "feature": "sftp__RealizedKurtosis_240D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70068824,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RealizedKurtosis_60D",
-      "feature": "sftp__RealizedKurtosis_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8842722,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RealizedSkewness_240D",
-      "feature": "sftp__RealizedSkewness_240D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70068824,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RealizedSkewness_60D",
-      "feature": "sftp__RealizedSkewness_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8842722,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RealizedVolatility_20D",
-      "feature": "sftp__RealizedVolatility_20D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.94120085,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RealizedVolatility_240D",
-      "feature": "sftp__RealizedVolatility_240D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70068824,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "RealizedVolatility_60D",
-      "feature": "sftp__RealizedVolatility_60D",
-      "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.8842722,
-      "input_groups": [
-        "returns"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
-    },
-    {
-      "factor": "ReceivablesTurnover",
-      "status": "disabled",
-      "reason": "应收账款"
-    },
-    {
-      "factor": "Revenue2Asset",
-      "feature": "sftp__Revenue2Asset",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.96315433,
-      "input_groups": [
-        "revenue_ttm",
-        "total_assets",
-        "total_assets_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue2EV",
-      "status": "disabled",
-      "reason": "缺能核对供应方口径的完整带息债务构成。"
-    },
-    {
-      "factor": "Revenue_3Y_Gr",
-      "feature": "sftp__Revenue_3Y_Gr",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99938242,
-      "input_groups": [
-        "revenue_annual_0",
-        "revenue_annual_1",
-        "revenue_annual_2"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_5Y_Gr",
-      "feature": "sftp__Revenue_5Y_Gr",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97328181,
-      "input_groups": [
-        "revenue_annual_0",
-        "revenue_annual_1",
-        "revenue_annual_2",
-        "revenue_annual_3",
-        "revenue_annual_4"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_LYR_YoY",
-      "feature": "sftp__Revenue_LYR_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99945426,
-      "input_groups": [
-        "revenue_annual",
-        "revenue_annual_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_SQ_Acc",
-      "feature": "sftp__Revenue_SQ_Acc",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.97806809,
-      "input_groups": [
-        "revenue_quarter_0",
-        "revenue_quarter_1",
-        "revenue_quarter_4",
-        "revenue_quarter_5"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_SQ_QoQ",
-      "feature": "sftp__Revenue_SQ_QoQ",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.98075397,
-      "input_groups": [
-        "revenue_quarter_0",
-        "revenue_quarter_1"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_SQ_YoY",
-      "feature": "sftp__Revenue_SQ_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99214566,
-      "input_groups": [
-        "revenue_sq",
-        "revenue_sq_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_TTM",
-      "feature": "sftp__Revenue_TTM",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9977024,
-      "input_groups": [
-        "revenue_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_TTM_Ln",
-      "feature": "sftp__Revenue_TTM_Ln",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.9970359,
-      "input_groups": [
-        "revenue_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "Revenue_TTM_YoY",
-      "feature": "sftp__Revenue_TTM_YoY",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95629669,
-      "input_groups": [
-        "revenue_ttm",
-        "revenue_ttm_ly"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
-    },
-    {
-      "factor": "SP_LYR",
-      "feature": "sftp__SP_LYR",
-      "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99869145,
-      "input_groups": [
-        "annual_revenue",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/FCFP_LYR.parquet",
+      "description": "企业自由现金流量(FCFF_最新年报 / 总市值"
     },
     {
       "factor": "SP_TTM",
       "feature": "sftp__SP_TTM",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.99673781,
-      "input_groups": [
-        "revenue_ttm",
-        "total_mv"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/SP_TTM.parquet",
+      "description": "营业收入_TTM / 总市值"
     },
     {
-      "factor": "SUE0",
-      "status": "disabled",
-      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+      "factor": "SP_LYR",
+      "feature": "sftp__SP_LYR",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/SP_LYR.parquet",
+      "description": "营业收入_最新年报 / 总市值"
     },
     {
-      "factor": "SUE1",
-      "status": "disabled",
-      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+      "factor": "BP_LR",
+      "feature": "sftp__BP_LR",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/BP_LR.parquet",
+      "description": "股东权益合计(不含少数股东权益)_最新财报 / 总市值"
     },
     {
-      "factor": "SUR0",
-      "status": "disabled",
-      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+      "factor": "BP_LR_Tangible",
+      "feature": "sftp__BP_LR_Tangible",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/BP_LR_Tangible.parquet",
+      "description": "(股东权益合计(不含少数股东权益)_最新财报 - 无形资产_最新财报 - 商誉_最新财报) / 总市值"
     },
     {
-      "factor": "SUR1",
-      "status": "disabled",
-      "reason": "目录描述为空，缺公式、输入字典和供应方时点"
+      "factor": "Revenue2EV",
+      "feature": "sftp__Revenue2EV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue2EV.parquet",
+      "description": "营业收入_TTM / (总市值 + 带息债务_最新财报 - 货币资金_最新财报)"
     },
     {
-      "factor": "SmallTradeFlow_1D",
-      "status": "disabled",
-      "reason": "逐笔主动买卖方向与金额/数量"
+      "factor": "EBITDA2EV",
+      "feature": "sftp__EBITDA2EV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EBITDA2EV.parquet",
+      "description": "息税折旧摊销前利润_TTM / (总市值 + 带息债务_最新财报 - 货币资金_最新财报)"
     },
     {
-      "factor": "TargetReturn",
-      "status": "disabled",
-      "reason": "一致预期净利润/预测 EPS；一致预测目标价"
+      "factor": "EBIT2EV",
+      "feature": "sftp__EBIT2EV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EBIT2EV.parquet",
+      "description": "息税前利润_TTM / (总市值 + 带息债务_最新财报 - 货币资金_最新财报)"
+    },
+    {
+      "factor": "NetProfit_3Y_Gr",
+      "feature": "sftp__NetProfit_3Y_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_3Y_Gr.parquet",
+      "description": "过去3年年报净利润的历史增长率, 以回归方式计算"
+    },
+    {
+      "factor": "NetProfit_5Y_Gr",
+      "feature": "sftp__NetProfit_5Y_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_5Y_Gr.parquet",
+      "description": "过去5年年报净利润的历史增长率, 以回归方式计算"
+    },
+    {
+      "factor": "NetProfit_FY0_YoY",
+      "feature": "sftp__NetProfit_FY0_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_FY0_YoY.parquet",
+      "description": "(净利润_FY0 - 净利润_最新年报) / ABS(净利润_最新年报)"
+    },
+    {
+      "factor": "NetProfit_FY1_Gr",
+      "feature": "sftp__NetProfit_FY1_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_FY1_Gr.parquet",
+      "description": "SQRT((净利润_FY1 - 净利润_最新年报) / ABS(净利润_最新年报) + 1) - 1"
+    },
+    {
+      "factor": "NetProfit_LYR_YoY",
+      "feature": "sftp__NetProfit_LYR_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_LYR_YoY.parquet",
+      "description": "净利润_最新年报的同比增长率"
+    },
+    {
+      "factor": "NetProfit_SQ_Acc",
+      "feature": "sftp__NetProfit_SQ_Acc",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_SQ_Acc.parquet",
+      "description": "单季度净利润同比增长率 - 上一季度单季度净利润同比增长率"
+    },
+    {
+      "factor": "NetProfit_SQ_QoQ",
+      "feature": "sftp__NetProfit_SQ_QoQ",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_SQ_QoQ.parquet",
+      "description": "单季度净利润环比增长率"
+    },
+    {
+      "factor": "NetProfit_SQ_YoY",
+      "feature": "sftp__NetProfit_SQ_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_SQ_YoY.parquet",
+      "description": "单季度净利润同比增长率"
+    },
+    {
+      "factor": "NetProfit_TTM_YoY",
+      "feature": "sftp__NetProfit_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfit_TTM_YoY.parquet",
+      "description": "净利润_TTM/去年净利润_TTM-1"
+    },
+    {
+      "factor": "NetProfitDeducted_SQ_QoQ",
+      "feature": "sftp__NetProfitDeducted_SQ_QoQ",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfitDeducted_SQ_QoQ.parquet",
+      "description": "单季度扣非利润环比增长率"
+    },
+    {
+      "factor": "NetProfitDeducted_SQ_YoY",
+      "feature": "sftp__NetProfitDeducted_SQ_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfitDeducted_SQ_YoY.parquet",
+      "description": "单季度扣非利润同比增长率"
+    },
+    {
+      "factor": "NetProfitDeducted_TTM_YoY",
+      "feature": "sftp__NetProfitDeducted_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfitDeducted_TTM_YoY.parquet",
+      "description": "扣非利润_TTM/去年扣非利润_TTM-1"
+    },
+    {
+      "factor": "NetProft_8Q_Acc",
+      "feature": "sftp__NetProft_8Q_Acc",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProft_8Q_Acc.parquet",
+      "description": "过去8个季度季度净利润相对于时间序列（T,T^2)回归的T^2系数"
+    },
+    {
+      "factor": "OCF_3Y_Gr",
+      "feature": "sftp__OCF_3Y_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_3Y_Gr.parquet",
+      "description": "过去3年年报经营活动产生的现金流量净额的历史增长率, 以回归方式计算"
+    },
+    {
+      "factor": "OCF_5Y_Gr",
+      "feature": "sftp__OCF_5Y_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_5Y_Gr.parquet",
+      "description": "过去5年年报经营活动产生的现金流量净额的历史增长率, 以回归方式计算"
+    },
+    {
+      "factor": "OCF_LYR_YoY",
+      "feature": "sftp__OCF_LYR_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_LYR_YoY.parquet",
+      "description": "经营活动产生的现金流量净额_最新年报的同比增长率"
+    },
+    {
+      "factor": "OCF_SQ_Acc",
+      "feature": "sftp__OCF_SQ_Acc",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_SQ_Acc.parquet",
+      "description": "单季度经营活动产生的现金流量净额同比增长率 - 上一季度单季度经营活动产生的现金流量净额同比增长率"
+    },
+    {
+      "factor": "OCF_SQ_QoQ",
+      "feature": "sftp__OCF_SQ_QoQ",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_SQ_QoQ.parquet",
+      "description": "单季度经营活动现金流环比增长率"
+    },
+    {
+      "factor": "OCF_SQ_YoY",
+      "feature": "sftp__OCF_SQ_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_SQ_YoY.parquet",
+      "description": "单季度经营活动产生的现金流量净额同比增长率"
+    },
+    {
+      "factor": "OCF_TTM_YoY",
+      "feature": "sftp__OCF_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF_TTM_YoY.parquet",
+      "description": "经营活动现金流_TTM/去年经营活动现金流_TTM-1"
+    },
+    {
+      "factor": "OperProfit_SQ_Acc",
+      "feature": "sftp__OperProfit_SQ_Acc",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OperProfit_SQ_Acc.parquet",
+      "description": "单季度营业利润同比增长率 - 上一季度单季度营业利润同比增长率"
+    },
+    {
+      "factor": "OperProfit_SQ_QoQ",
+      "feature": "sftp__OperProfit_SQ_QoQ",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OperProfit_SQ_QoQ.parquet",
+      "description": "单季度营业利润环比增长率"
+    },
+    {
+      "factor": "OperProfit_SQ_YoY",
+      "feature": "sftp__OperProfit_SQ_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OperProfit_SQ_YoY.parquet",
+      "description": "单季度营业利润同比增长率"
+    },
+    {
+      "factor": "OperProfit_TTM_YoY",
+      "feature": "sftp__OperProfit_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OperProfit_TTM_YoY.parquet",
+      "description": "营业利润_TTM/去年营业利润_TTM-1"
+    },
+    {
+      "factor": "Revenue_3Y_Gr",
+      "feature": "sftp__Revenue_3Y_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_3Y_Gr.parquet",
+      "description": "过去3年年报营业收入的历史增长率, 以回归方式计算"
+    },
+    {
+      "factor": "Revenue_LYR_YoY",
+      "feature": "sftp__Revenue_LYR_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_LYR_YoY.parquet",
+      "description": "营业收入_最新年报的同比增长率"
+    },
+    {
+      "factor": "Revenue_SQ_Acc",
+      "feature": "sftp__Revenue_SQ_Acc",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_SQ_Acc.parquet",
+      "description": "单季度营业收入同比增长率 - 上一季度单季度营业收入同比增长率"
+    },
+    {
+      "factor": "Revenue_SQ_QoQ",
+      "feature": "sftp__Revenue_SQ_QoQ",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_SQ_QoQ.parquet",
+      "description": "单季度营业收入环比增长率"
+    },
+    {
+      "factor": "Revenue_SQ_YoY",
+      "feature": "sftp__Revenue_SQ_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_SQ_YoY.parquet",
+      "description": "单季度营业收入同比增长率"
+    },
+    {
+      "factor": "Revenue_TTM_YoY",
+      "feature": "sftp__Revenue_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_TTM_YoY.parquet",
+      "description": "营业收入_TTM/去年营业收入_TTM-1"
+    },
+    {
+      "factor": "Revenue_5Y_Gr",
+      "feature": "sftp__Revenue_5Y_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_5Y_Gr.parquet",
+      "description": "过去5年年报营业收入的历史增长率, 以回归方式计算"
+    },
+    {
+      "factor": "RTN_1D",
+      "feature": "sftp__RTN_1D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_1D.parquet",
+      "description": "复权收盘价 / 复权收盘价_1天前 - 1"
+    },
+    {
+      "factor": "RTN_5D",
+      "feature": "sftp__RTN_5D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_5D.parquet",
+      "description": "复权收盘价 / 复权收盘价_5天前 - 1"
+    },
+    {
+      "factor": "RTN_20D",
+      "feature": "sftp__RTN_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_20D.parquet",
+      "description": "复权收盘价 / 复权收盘价_20天前 - 1"
+    },
+    {
+      "factor": "RTN_60D",
+      "feature": "sftp__RTN_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_60D.parquet",
+      "description": "复权收盘价 / 复权收盘价_60天前 - 1"
+    },
+    {
+      "factor": "RTN_120D",
+      "feature": "sftp__RTN_120D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_120D.parquet",
+      "description": "复权收盘价 / 复权收盘价_120天前 - 1"
+    },
+    {
+      "factor": "RTN_180D",
+      "feature": "sftp__RTN_180D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_180D.parquet",
+      "description": "复权收盘价 / 复权收盘价_180天前 - 1"
+    },
+    {
+      "factor": "RTN_240D",
+      "feature": "sftp__RTN_240D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_240D.parquet",
+      "description": "复权收盘价 / 复权收盘价_240天前 - 1"
+    },
+    {
+      "factor": "RTN_720D",
+      "feature": "sftp__RTN_720D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_720D.parquet",
+      "description": "复权收盘价 / 复权收盘价_720天前 - 1"
+    },
+    {
+      "factor": "RTN_1200D",
+      "feature": "sftp__RTN_1200D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RTN_1200D.parquet",
+      "description": "复权收盘价 / 复权收盘价_1200天前 - 1"
+    },
+    {
+      "factor": "ROE_TTM",
+      "feature": "sftp__ROE_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_TTM.parquet",
+      "description": "2 * 净利润_TTM / (股东权益合计_最新财报 + 股东权益合计_去年同期)"
+    },
+    {
+      "factor": "ROE_Fwd12M",
+      "feature": "sftp__ROE_Fwd12M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_Fwd12M.parquet",
+      "description": "一致预期净利润_未来12个月预测值 / 股东权益合计_最新财报"
+    },
+    {
+      "factor": "ROE_FY0",
+      "feature": "sftp__ROE_FY0",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_FY0.parquet",
+      "description": "一致预期净利润_FY0 / 股东权益合计_最新财报"
+    },
+    {
+      "factor": "ROA_TTM",
+      "feature": "sftp__ROA_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROA_TTM.parquet",
+      "description": "2 * 净利润_TTM / (资产总计_最新财报 + 资产总计_去年同期)"
+    },
+    {
+      "factor": "ROIC_TTM",
+      "feature": "sftp__ROIC_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROIC_TTM.parquet",
+      "description": "净利润_TTM / (股东权益合计_最新财报 + 负债合计_最新财报 - 无息流动负债_最新财报 - 无息非流动负债_最新财报)"
+    },
+    {
+      "factor": "CFROE_TTM",
+      "feature": "sftp__CFROE_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CFROE_TTM.parquet",
+      "description": "2 * 经营活动产生的现金流量净额_TTM / (股东权益合计_最新财报 + 股东权益合计_去年同期)"
+    },
+    {
+      "factor": "CFROA_TTM",
+      "feature": "sftp__CFROA_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CFROA_TTM.parquet",
+      "description": "2 * 经营活动产生的现金流量净额_TTM / (资产总计_最新财报 + 资产总计_去年同期)"
+    },
+    {
+      "factor": "Revenue2Asset",
+      "feature": "sftp__Revenue2Asset",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue2Asset.parquet",
+      "description": "2 * 营业收入_TTM / (资产总计_最新财报 + 资产总计_去年同期)"
+    },
+    {
+      "factor": "GrossMargin_TTM",
+      "feature": "sftp__GrossMargin_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/GrossMargin_TTM.parquet",
+      "description": "(营业收入_TTM - 营业成本_TTM) / 营业收入_TTM"
+    },
+    {
+      "factor": "GrossProfit2SalesExpenses_TTM",
+      "feature": "sftp__GrossProfit2SalesExpenses_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/GrossProfit2SalesExpenses_TTM.parquet",
+      "description": "(营业收入_TTM - 营业成本_TTM) / 销售费用_TTM"
+    },
+    {
+      "factor": "OperProfitMargin_TTM",
+      "feature": "sftp__OperProfitMargin_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OperProfitMargin_TTM.parquet",
+      "description": "营业利润_TTM / 营业收入_TTM"
+    },
+    {
+      "factor": "NetProfitMargin_TTM",
+      "feature": "sftp__NetProfitMargin_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/NetProfitMargin_TTM.parquet",
+      "description": "净利润_TTM / 营业收入_TTM"
+    },
+    {
+      "factor": "OCF2OperProfit_TTM",
+      "feature": "sftp__OCF2OperProfit_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF2OperProfit_TTM.parquet",
+      "description": "经营活动产生的现金流量净额_TTM / 营业利润_TTM"
     },
     {
       "factor": "ThreeCosts2Revenue_TTM",
       "feature": "sftp__ThreeCosts2Revenue_TTM",
       "status": "enabled",
-      "frequency": "month",
-      "coverage": 0.95817696,
-      "input_groups": [
-        "selling_ttm",
-        "admin_ttm",
-        "financial_ttm",
-        "revenue_ttm"
-      ],
-      "implementation": "sftp_low_frequency_financial.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ThreeCosts2Revenue_TTM.parquet",
+      "description": "(销售费用_TTM + 管理费用_TTM + 财务费用_TTM) / 营业收入_TTM"
     },
     {
-      "factor": "Turnover_20D_Avg",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+      "factor": "ROE_TTM_CV",
+      "feature": "sftp__ROE_TTM_CV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_TTM_CV.parquet",
+      "description": "过去5年的 ROE_TTM 的标准差 / 过去5年的 ROE_TTM 的均值"
     },
     {
-      "factor": "Turnover_240D_Avg",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+      "factor": "ROE_TTM_YoY",
+      "feature": "sftp__ROE_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_TTM_YoY.parquet",
+      "description": "ROE_TTM / 去年同期的 ROE_TTM - 1"
     },
     {
-      "factor": "Turnover_Close_20D_Corr",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+      "factor": "ROA_TTM_CV",
+      "feature": "sftp__ROA_TTM_CV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROA_TTM_CV.parquet",
+      "description": "过去5年的 ROA_TTM 的标准差 / 过去5年的 ROA_TTM 的均值"
+    },
+    {
+      "factor": "ROA_TTM_YoY",
+      "feature": "sftp__ROA_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROA_TTM_YoY.parquet",
+      "description": "ROA_TTM / 去年同期的 ROA_TTM - 1"
+    },
+    {
+      "factor": "GrossMargin_TTM_CV",
+      "feature": "sftp__GrossMargin_TTM_CV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/GrossMargin_TTM_CV.parquet",
+      "description": "过去5年的 GrossMargin 的标准差 / 过去5年的 GrossMargin 的均值"
+    },
+    {
+      "factor": "GrossMargin_TTM_YoY",
+      "feature": "sftp__GrossMargin_TTM_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/GrossMargin_TTM_YoY.parquet",
+      "description": "GrossMargin / 去年同期的 GrossMargin - 1"
+    },
+    {
+      "factor": "CurrentRatio_LR",
+      "feature": "sftp__CurrentRatio_LR",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CurrentRatio_LR.parquet",
+      "description": "流动资产合计_最新财报 / 流动负债合计_最新财报"
+    },
+    {
+      "factor": "QuickRatio_LR",
+      "feature": "sftp__QuickRatio_LR",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/QuickRatio_LR.parquet",
+      "description": "(流动资产合计_最新财报 - 存货_最新财报) / 流动负债合计_最新财报"
+    },
+    {
+      "factor": "InventoryTurnover",
+      "feature": "sftp__InventoryTurnover",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/InventoryTurnover.parquet",
+      "description": "2 * 销售收入_TTM / (存货_最新财报 + 存货_去年同期)"
+    },
+    {
+      "factor": "ReceivablesTurnover",
+      "feature": "sftp__ReceivablesTurnover",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ReceivablesTurnover.parquet",
+      "description": "2 * 销售收入_TTM / (应收账款_最新财报 + 应收账款_去年同期)"
+    },
+    {
+      "factor": "LTDebt2Equity_LR",
+      "feature": "sftp__LTDebt2Equity_LR",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/LTDebt2Equity_LR.parquet",
+      "description": "非流动负债合计_最新财报 / 股东权益合计_最新财报"
+    },
+    {
+      "factor": "LTDebt2Equity_LR_YoY",
+      "feature": "sftp__LTDebt2Equity_LR_YoY",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/LTDebt2Equity_LR_YoY.parquet",
+      "description": "(LTDebt2Equity - LTDebt2Equity_去年同期) / ABS(LTDebt2Equity_去年同期)"
+    },
+    {
+      "factor": "OCF2CurDebt",
+      "feature": "sftp__OCF2CurDebt",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCF2CurDebt.parquet",
+      "description": "2 * 经营活动产生的现金流量净额_TTM / (流动负债合计_最新财报 + 流动负债合计_去年同期)"
+    },
+    {
+      "factor": "CurAsset_LR_Gr",
+      "feature": "sftp__CurAsset_LR_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CurAsset_LR_Gr.parquet",
+      "description": "(流动资产合计_最新财报 - 流动资产合计_去年同期) / ABS(流动资产合计_去年同期)"
+    },
+    {
+      "factor": "FixAsset_LR_Gr",
+      "feature": "sftp__FixAsset_LR_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/FixAsset_LR_Gr.parquet",
+      "description": "(固定资产_最新财报 - 固定资产_去年同期) / ABS(固定资产_去年同期)"
+    },
+    {
+      "factor": "CurDebt_LR_Gr",
+      "feature": "sftp__CurDebt_LR_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CurDebt_LR_Gr.parquet",
+      "description": "(流动负债合计_最新财报 - 流动负债合计_去年同期) / ABS(流动负债合计_去年同期)"
+    },
+    {
+      "factor": "Debt_LR_Gr",
+      "feature": "sftp__Debt_LR_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Debt_LR_Gr.parquet",
+      "description": "(负债合计_最新财报 - 负债合计_去年同期) / ABS(负债合计_去年同期)"
+    },
+    {
+      "factor": "Equity_LR_Gr",
+      "feature": "sftp__Equity_LR_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Equity_LR_Gr.parquet",
+      "description": "(股东权益合计_最新财报 - 股东权益合计_去年同期) / ABS(股东权益合计_去年同期)"
+    },
+    {
+      "factor": "Asset_LR_Gr",
+      "feature": "sftp__Asset_LR_Gr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Asset_LR_Gr.parquet",
+      "description": "(资产总计_最新财报 - 资产总计_去年同期) / ABS(资产总计_去年同期)"
+    },
+    {
+      "factor": "Piotroski_F_Score",
+      "feature": "sftp__Piotroski_F_Score",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Piotroski_F_Score.parquet",
+      "description": "(扣除非经常性损益后净利润_TTM > 0) + (经营活动产生的现金流量净额_TTM > 0) + (扣除非经常性损益后净利润_TTM > 扣除非经常性损益后净利润_TTM_去年同期) + (经营活动产生的现金流量净额_TTM > 扣除非经常性损益后净利润_TTM) + (LTDebt2Equity <= LTDebt2Equity_去年同期) + (CurrentRatio > CurrentRatio_去年同期) + (期末总股本 <= 期末总股本_去年同期) + (GrossMargin > GrossMargin_去年同期) + (Sale2Asset > Sale2Asset_去年同期)"
+    },
+    {
+      "factor": "Capex2Revenue",
+      "feature": "sftp__Capex2Revenue",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Capex2Revenue.parquet",
+      "description": "构建固定资产、无形资产和其他长期资产支付的现金 / 营业收入_TTM"
+    },
+    {
+      "factor": "PROC",
+      "feature": "sftp__PROC",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/PROC.parquet",
+      "description": "过去8个季度营业收入相对营业成本的线性回归的残差（取最新一期）"
+    },
+    {
+      "factor": "LPNP",
+      "feature": "sftp__LPNP",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/LPNP.parquet",
+      "description": "净利润相对于营业外收入 & 支付给职工以及为职工支付的现金的回归（过去8个季度）残差"
+    },
+    {
+      "factor": "OCFA_Para",
+      "feature": "sftp__OCFA_Para",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCFA_Para.parquet",
+      "description": "营业成本相对于固定资产的回归系数(过去8个季度）"
+    },
+    {
+      "factor": "OCFA_Resd",
+      "feature": "sftp__OCFA_Resd",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/OCFA_Resd.parquet",
+      "description": "营业成本相对于固定资产的回归残差(过去8个季度）"
+    },
+    {
+      "factor": "EPS_FY0_R1M",
+      "feature": "sftp__EPS_FY0_R1M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EPS_FY0_R1M.parquet",
+      "description": "一致预期 EPS_FY0 过去20天的变化率"
+    },
+    {
+      "factor": "EPS_FY0_R3M",
+      "feature": "sftp__EPS_FY0_R3M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EPS_FY0_R3M.parquet",
+      "description": "一致预期 EPS_FY0 过去60天的变化率"
+    },
+    {
+      "factor": "EPS_Fwd12M_R1M",
+      "feature": "sftp__EPS_Fwd12M_R1M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EPS_Fwd12M_R1M.parquet",
+      "description": "一致预期 EPS_未来12个月预测值过去20天的变化率"
+    },
+    {
+      "factor": "EPS_Fwd12M_R3M",
+      "feature": "sftp__EPS_Fwd12M_R3M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EPS_Fwd12M_R3M.parquet",
+      "description": "一致预期 EPS_未来12个月预测值过去60天的变化率"
+    },
+    {
+      "factor": "ROE_FY0_R1M",
+      "feature": "sftp__ROE_FY0_R1M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_FY0_R1M.parquet",
+      "description": "一致预期 ROE_FY0 过去20天的变化率"
+    },
+    {
+      "factor": "ROE_FY0_R3M",
+      "feature": "sftp__ROE_FY0_R3M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_FY0_R3M.parquet",
+      "description": "一致预期 ROE_FY0 过去60天的变化率"
+    },
+    {
+      "factor": "ROE_Fwd12M_R1M",
+      "feature": "sftp__ROE_Fwd12M_R1M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_Fwd12M_R1M.parquet",
+      "description": "一致预期 ROE_未来12个月预测值过去20天的变化率"
+    },
+    {
+      "factor": "ROE_Fwd12M_R3M",
+      "feature": "sftp__ROE_Fwd12M_R3M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ROE_Fwd12M_R3M.parquet",
+      "description": "一致预期 ROE_未来12个月预测值过去60天的变化率"
+    },
+    {
+      "factor": "Num_EPS_FY0",
+      "feature": "sftp__Num_EPS_FY0",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Num_EPS_FY0.parquet",
+      "description": "EPS 预测值的数量 "
+    },
+    {
+      "factor": "Rating_R1M",
+      "feature": "sftp__Rating_R1M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Rating_R1M.parquet",
+      "description": "分析师综合评级1个月的变化率"
+    },
+    {
+      "factor": "Rating_R3M",
+      "feature": "sftp__Rating_R3M",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Rating_R3M.parquet",
+      "description": "分析师综合评级3个月的变化率"
+    },
+    {
+      "factor": "Rating",
+      "feature": "sftp__Rating",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Rating.parquet",
+      "description": "分析师综合评级"
+    },
+    {
+      "factor": "TargetReturn",
+      "feature": "sftp__TargetReturn",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/TargetReturn.parquet",
+      "description": "一致预测目标价 / 收盘价 - 1"
+    },
+    {
+      "factor": "EPS_FY0_CV",
+      "feature": "sftp__EPS_FY0_CV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/EPS_FY0_CV.parquet",
+      "description": "一致预期 EPS_FY0 的标准差 / ABS(一致预期 EPS_FY0)"
+    },
+    {
+      "factor": "RealizedVolatility_240D",
+      "feature": "sftp__RealizedVolatility_240D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RealizedVolatility_240D.parquet",
+      "description": "过去240天日收益率数据计算的标准差"
+    },
+    {
+      "factor": "RealizedVolatility_60D",
+      "feature": "sftp__RealizedVolatility_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RealizedVolatility_60D.parquet",
+      "description": "过去60天日收益率数据计算的标准差"
+    },
+    {
+      "factor": "RealizedVolatility_20D",
+      "feature": "sftp__RealizedVolatility_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": null,
+      "description": "过去20天日收益率数据计算的标准差"
+    },
+    {
+      "factor": "RealizedSkewness_60D",
+      "feature": "sftp__RealizedSkewness_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RealizedSkewness_60D.parquet",
+      "description": "过去60天日收益率数据计算的偏度"
+    },
+    {
+      "factor": "RealizedSkewness_240D",
+      "feature": "sftp__RealizedSkewness_240D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RealizedSkewness_240D.parquet",
+      "description": "过去240天日收益率数据计算的偏度"
+    },
+    {
+      "factor": "RealizedKurtosis_60D",
+      "feature": "sftp__RealizedKurtosis_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RealizedKurtosis_60D.parquet",
+      "description": "过去60天日收益率数据计算的丰度"
+    },
+    {
+      "factor": "RealizedKurtosis_240D",
+      "feature": "sftp__RealizedKurtosis_240D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RealizedKurtosis_240D.parquet",
+      "description": "过去240天日收益率数据计算的丰度"
+    },
+    {
+      "factor": "IVR_20D",
+      "feature": "sftp__IVR_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/IVR_20D.parquet",
+      "description": "1 - Fama-French回归的调整r方"
+    },
+    {
+      "factor": "IVFF_20D",
+      "feature": "sftp__IVFF_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/IVFF_20D.parquet",
+      "description": "Fama-French回归残差项的年化波动率"
+    },
+    {
+      "factor": "Close_Ln",
+      "feature": "sftp__Close_Ln",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Close_Ln.parquet",
+      "description": "收盘价的自然对数"
+    },
+    {
+      "factor": "MaxReturn_20D",
+      "feature": "sftp__MaxReturn_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/MaxReturn_20D.parquet",
+      "description": "过去20天日收益率的最大值"
+    },
+    {
+      "factor": "MarketCap",
+      "feature": "sftp__MarketCap",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/MarketCap.parquet",
+      "description": "总市值"
+    },
+    {
+      "factor": "MktCap_Ln",
+      "feature": "sftp__MktCap_Ln",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/MktCap_Ln.parquet",
+      "description": "总市值的自然对数"
+    },
+    {
+      "factor": "FloatCap",
+      "feature": "sftp__FloatCap",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/FloatCap.parquet",
+      "description": "流通市值"
+    },
+    {
+      "factor": "FloatCap_Ln",
+      "feature": "sftp__FloatCap_Ln",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/FloatCap_Ln.parquet",
+      "description": "流通市值的自然对数"
+    },
+    {
+      "factor": "Asset_LR",
+      "feature": "sftp__Asset_LR",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Asset_LR.parquet",
+      "description": "总资产"
+    },
+    {
+      "factor": "Asset_LR_Ln",
+      "feature": "sftp__Asset_LR_Ln",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Asset_LR_Ln.parquet",
+      "description": "资产总计_最新财报的自然对数"
+    },
+    {
+      "factor": "Revenue_TTM",
+      "feature": "sftp__Revenue_TTM",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_TTM.parquet",
+      "description": "营业收入"
+    },
+    {
+      "factor": "Revenue_TTM_Ln",
+      "feature": "sftp__Revenue_TTM_Ln",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Revenue_TTM_Ln.parquet",
+      "description": "营业收入_TTM的自然对数"
+    },
+    {
+      "factor": "High2Low_5D",
+      "feature": "sftp__High2Low_5D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/High2Low_5D.parquet",
+      "description": "过去5天的复权最高收盘价/过去5天的复权最低收盘价"
+    },
+    {
+      "factor": "High2Low_20D",
+      "feature": "sftp__High2Low_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/High2Low_20D.parquet",
+      "description": "过去20天的复权最高收盘价/过去20天的复权最低收盘价"
+    },
+    {
+      "factor": "High2Low_60D",
+      "feature": "sftp__High2Low_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/High2Low_60D.parquet",
+      "description": "过去60天的复权最高收盘价/过去60天的复权最低收盘价"
+    },
+    {
+      "factor": "Close2MaxClose_240D",
+      "feature": "sftp__Close2MaxClose_240D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Close2MaxClose_240D.parquet",
+      "description": "复权收盘价 / 过去240天的复权收盘价最大值 - 1"
+    },
+    {
+      "factor": "CloseTrend_240D_Reg",
+      "feature": "sftp__CloseTrend_240D_Reg",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CloseTrend_240D_Reg.parquet",
+      "description": "过去240天的复权收盘价的变化率, 以回归方式计算"
+    },
+    {
+      "factor": "CL",
+      "feature": "sftp__CL",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/CL.parquet",
+      "description": "以 (收盘价 - 最低价) / 最低价 计算收益率, 返回过去5天收益率的和"
+    },
+    {
+      "factor": "DayReturn_5D_Reg",
+      "feature": "sftp__DayReturn_5D_Reg",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/DayReturn_5D_Reg.parquet",
+      "description": "过去5天5日收益率相对于[0,1,2,3,4]的回归系数"
+    },
+    {
+      "factor": "Bias_5D",
+      "feature": "sftp__Bias_5D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Bias_5D.parquet",
+      "description": "（当前复权收盘价-过去5天的复权收盘价均值）/过去5天的复权收盘价"
+    },
+    {
+      "factor": "Bias_20D",
+      "feature": "sftp__Bias_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Bias_20D.parquet",
+      "description": "（当前复权收盘价-过去20天的复权收盘价均值）/过去20天的复权收盘价"
+    },
+    {
+      "factor": "Bias_60D",
+      "feature": "sftp__Bias_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Bias_60D.parquet",
+      "description": "（当前复权收盘价-过去60天的复权收盘价均值）/过去60天的复权收盘价"
     },
     {
       "factor": "Turnover_Close_5D_Corr",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+      "feature": "sftp__Turnover_Close_5D_Corr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Turnover_Close_5D_Corr.parquet",
+      "description": "过去5天的复权收盘价与过去5天的换手率的秩相关系数"
+    },
+    {
+      "factor": "Turnover_Close_20D_Corr",
+      "feature": "sftp__Turnover_Close_20D_Corr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Turnover_Close_20D_Corr.parquet",
+      "description": "过去20天的复权收盘价与过去20天的换手率的秩相关系数"
     },
     {
       "factor": "Turnover_Close_60D_Corr",
-      "status": "disabled",
-      "reason": "缺可核验的历史股本公告时间，原股本表只记录变更生效日。"
+      "feature": "sftp__Turnover_Close_60D_Corr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Turnover_Close_60D_Corr.parquet",
+      "description": "过去60天的复权收盘价与过去60天的换手率的秩相关系数"
+    },
+    {
+      "factor": "High2Low_Vol_5D_Corr",
+      "feature": "sftp__High2Low_Vol_5D_Corr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/High2Low_Vol_5D_Corr.parquet",
+      "description": "过去5天每天（复权最高价/复权最低价）与成交量秩相关系数"
+    },
+    {
+      "factor": "High2Low_Vol_20D_Corr",
+      "feature": "sftp__High2Low_Vol_20D_Corr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/High2Low_Vol_20D_Corr.parquet",
+      "description": "过去20天每天（复权最高价/复权最低价）与成交量秩相关系数"
+    },
+    {
+      "factor": "High2Low_Vol_60D_Corr",
+      "feature": "sftp__High2Low_Vol_60D_Corr",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/High2Low_Vol_60D_Corr.parquet",
+      "description": "过去60天每天（复权最高价/复权最低价）与成交量秩相关系数"
+    },
+    {
+      "factor": "RSI_5D",
+      "feature": "sftp__RSI_5D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RSI_5D.parquet",
+      "description": "5日内收盘涨幅的移动平均值/(5日内收盘涨幅移动均值+5日内收盘跌幅移动均值) ×100"
+    },
+    {
+      "factor": "RSI_20D",
+      "feature": "sftp__RSI_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RSI_20D.parquet",
+      "description": "20日内收盘涨幅的移动平均值/(20日内收盘涨幅移动均值+20日内收盘跌幅移动均值) ×100"
+    },
+    {
+      "factor": "RSI_60D",
+      "feature": "sftp__RSI_60D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RSI_60D.parquet",
+      "description": "60日内收盘涨幅的移动平均值/(60日内收盘涨幅移动均值+60日内收盘跌幅移动均值) ×100"
+    },
+    {
+      "factor": "Amount_20D_Avg",
+      "feature": "sftp__Amount_20D_Avg",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Amount_20D_Avg.parquet",
+      "description": "过去20天日均成交额"
+    },
+    {
+      "factor": "Amount_240D_Avg",
+      "feature": "sftp__Amount_240D_Avg",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Amount_240D_Avg.parquet",
+      "description": "过去240天日均成交额"
+    },
+    {
+      "factor": "Turnover_20D_Avg",
+      "feature": "sftp__Turnover_20D_Avg",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Turnover_20D_Avg.parquet",
+      "description": "过去20天日均换手率"
+    },
+    {
+      "factor": "Turnover_240D_Avg",
+      "feature": "sftp__Turnover_240D_Avg",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Turnover_240D_Avg.parquet",
+      "description": "过去240天日均换手率"
+    },
+    {
+      "factor": "ILLIQ_20D",
+      "feature": "sftp__ILLIQ_20D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ILLIQ_20D.parquet",
+      "description": "过去20天 AVERAGE(日涨跌幅绝对值 / 日成交金额)"
+    },
+    {
+      "factor": "ILLIQ_240D",
+      "feature": "sftp__ILLIQ_240D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/ILLIQ_240D.parquet",
+      "description": "过去240天 AVERAGE(日涨跌幅绝对值 / 日成交金额)"
     },
     {
       "factor": "Vol_20D_240D_Avg",
       "feature": "sftp__Vol_20D_240D_Avg",
       "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.70150197,
-      "input_groups": [
-        "volume"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Vol_20D_240D_Avg.parquet",
+      "description": "过去20天日均成交量 / 过去240天日均成交量"
     },
     {
       "factor": "Vol_20D_CV",
       "feature": "sftp__Vol_20D_CV",
       "status": "enabled",
-      "frequency": "day",
-      "coverage": 0.9427306,
-      "input_groups": [
-        "volume"
-      ],
-      "implementation": "sftp_low_frequency_market.py"
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Vol_20D_CV.parquet",
+      "description": "过去20天日成交量的标准差 / 过去20天日均成交量"
+    },
+    {
+      "factor": "Free_FloatCap",
+      "feature": "sftp__Free_FloatCap",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": null,
+      "description": "自由流通市值"
+    },
+    {
+      "factor": "FreeFloatCap_Ln",
+      "feature": "sftp__FreeFloatCap_Ln",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": null,
+      "description": "自由流通市值对数"
+    },
+    {
+      "factor": "Num_Emp",
+      "feature": "sftp__Num_Emp",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Num_Emp.parquet",
+      "description": "员工人数"
+    },
+    {
+      "factor": "SmallTradeFlow_1D",
+      "feature": "sftp__SmallTradeFlow_1D",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": null,
+      "description": "散户量差(仅主动) / 成交量"
+    },
+    {
+      "factor": "BuyMinusSell_5D_Amount",
+      "feature": "sftp__BuyMinusSell_5D_Amount",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/BuyMinusSell_5D_Amount.parquet",
+      "description": "主买总额 - 主卖总额 过去5天的和"
+    },
+    {
+      "factor": "BuyMinusSell_5D_Vol",
+      "feature": "sftp__BuyMinusSell_5D_Vol",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/BuyMinusSell_5D_Vol.parquet",
+      "description": "主买总量 - 主卖总量 过去5天的和"
+    },
+    {
+      "factor": "RV",
+      "feature": "sftp__RV",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/RV.parquet",
+      "description": null
+    },
+    {
+      "factor": "Rating_adj",
+      "feature": "sftp__Rating_adj",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/Rating_adj.parquet",
+      "description": null
+    },
+    {
+      "factor": "SUR1",
+      "feature": "sftp__SUR1",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/SUR1.parquet",
+      "description": null
+    },
+    {
+      "factor": "SUR0",
+      "feature": "sftp__SUR0",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/SUR0.parquet",
+      "description": null
+    },
+    {
+      "factor": "SUE1",
+      "feature": "sftp__SUE1",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/SUE1.parquet",
+      "description": null
+    },
+    {
+      "factor": "SUE0",
+      "feature": "sftp__SUE0",
+      "status": "enabled",
+      "source": "SFTP precomputed values",
+      "remote_path": "/StockManagement/signal/存量/SUE0.parquet",
+      "description": null
     }
   ]
 }
