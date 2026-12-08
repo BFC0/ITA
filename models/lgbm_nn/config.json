@@ -1,0 +1,25 @@
+{
+  "model_id": "lgbm_nn",
+  "version": "20261206-tanh-stump",
+  "oos_years": [2023, 2024, 2025],
+  "training_years": 7,
+  "validation_weeks": 52,
+  "validation_shifts": [0, 13],
+  "minimum_feature_coverage": 0.6,
+  "maximum_optional_features": 80,
+  "max_depth": 1,
+  "num_leaves": 2,
+  "min_child_samples": 100,
+  "rounds": 1500,
+  "threads": 4,
+  "seed": 20261206,
+  "network": {
+    "widths": [8, 16, 32],
+    "epochs": 12,
+    "batch_size": 2048,
+    "learning_rate": 0.003,
+    "weight_decay": 0.01,
+    "seed": 20261206
+  },
+  "paired_bootstrap": {"weeks_per_block": 4, "replicates": 10000, "seed": 20261206}
+}

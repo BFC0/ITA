@@ -1,0 +1,17 @@
+{
+  "version": "20261206-weekly-excess",
+  "oos_years": [2023, 2024, 2025],
+  "training_years": 7,
+  "validation_weeks": 52,
+  "validation_shift_weeks": 13,
+  "minimum_feature_coverage": 0.6,
+  "maximum_optional_features": 80,
+  "depth_grid": [5, 8],
+  "n_estimators": 64,
+  "min_samples_leaf": 100,
+  "max_features": 0.25,
+  "max_samples": 0.4,
+  "ridge_alpha": 100.0,
+  "threads": 10,
+  "seed": 20261206
+}

@@ -17,7 +17,7 @@ from build_weekly import KEY, ROOT, digest
 
 HERE = Path(__file__).resolve().parent
 PANEL_INPUTS = (
-    "samples.parquet", "vrb.parquet", "a101.parquet",
+    "samples.parquet", "vrb.parquet", "a101.parquet", "a191.parquet",
     "factors/sftp.parquet",
 )
 
@@ -30,14 +30,20 @@ def panel(run, weekly_samples=None):
     catalog = json.loads((ROOT / "docs/factors/sftp-low-frequency.json").read_text(encoding="utf8"))
     names = [item["feature"] for item in catalog["entries"] if item["status"] == "enabled"]
     assert len(names) == len(set(names)) == 170
+    alpha191 = json.loads((ROOT / "docs/factors/alpha191-daily.json").read_text(encoding="utf8"))
+    a191_names = [item["feature"] for item in alpha191["entries"] if item["status"] == "enabled"]
+    assert len(a191_names) == len(set(a191_names)) == 186
     data = pl.read_parquet(weekly_samples or run / "samples.parquet")
     for group in ("vrb", "a101"):
         data = data.join(pl.read_parquet(run / f"{group}.parquet"), on=KEY, validate="1:1")
+    # Require accepted values; never silently omit the newly registered library.
+    a191 = pl.read_parquet(run / "a191.parquet").select(*KEY, *a191_names)
+    data = data.join(a191, on=KEY, how="left", validate="1:1")
     # Prepared from supplied factor values, never from local formula substitutes.
     supplied = pl.read_parquet(run / "factors/sftp.parquet").select(*KEY, *names)
     data = data.join(supplied, on=KEY, how="left", validate="1:1")
-    features = [col for col in data.columns if col.startswith("a101_")] + names + ["vrb_v1"]
-    assert len(features) == 253
+    features = [col for col in data.columns if col.startswith("a101_")] + a191_names + names + ["vrb_v1"]
+    assert len(features) == 439
     return data.sort(KEY), features
 
 
