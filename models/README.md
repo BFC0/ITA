@@ -20,6 +20,8 @@
 
 [LightGBM 代码、公开冻结权重、实验及报告](lgbm/README.md)
 
+[XGBoost：仅用 PDF 因子的历史基线](../docs/reports/xgb-pdf-baseline-20261209/README.md)
+
 ## 周频线性回归
 
 [Ridge（L2）](ridge/README.md) · [Lasso（L1）](lasso/README.md) · [Elastic Net（L1 + L2）](elastic_net/README.md)
