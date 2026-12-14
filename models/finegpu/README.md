@@ -1,5 +1,7 @@
 # finegpu · 20261214-gpu
 
+[模型公共规则与归档说明](../common/README.md)
+
 [交互报告](../../outputs/finegpu/report.html) · [五种组合](../../outputs/finegpu/weights.csv) · [平滑影响](../../outputs/finegpu/effects.csv) · [冻结清单](../../artifacts/models/finegpu/20261214-gpu/manifest.json)
 
 ## 比较设计

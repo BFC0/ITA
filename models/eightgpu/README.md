@@ -1,5 +1,7 @@
 # eightgpu · 20261214-gpu
 
+[模型公共规则与归档说明](../common/README.md)
+
 [研究报告](../../outputs/eightgpu/report.html) · [冻结清单](../../artifacts/models/eightgpu/20261214-gpu/manifest.json) · [逐折训练](../../outputs/eightgpu/fits.csv) · [配对比较](../../outputs/eightgpu/paired.csv)
 
 [行业偏离特别披露](../../outputs/eightgpu/disclosure.csv) · [关闭平滑的变化](../../outputs/eightgpu/smooth.csv)

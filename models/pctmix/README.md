@@ -1,5 +1,7 @@
 # pctmix · 20261214-gpu
 
+[模型公共规则与归档说明](../common/README.md)
+
 [交互报告](../../outputs/pctmix/report.html) · [权重矩阵](../../outputs/pctmix/weights.csv) · [验证选择](../../outputs/pctmix/chosen.csv) · [冻结清单](../../artifacts/models/pctmix/20261214-gpu/manifest.json)
 
 ## 研究设计

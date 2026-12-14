@@ -1,5 +1,7 @@
 # sixgpu · 20261214-gpu
 
+[模型公共规则与归档说明](../common/README.md)
+
 [研究报告](../../outputs/sixgpu/report.html) · [冻结清单](../../artifacts/models/sixgpu/20261214-gpu/manifest.json) · [逐折训练](../../outputs/sixgpu/fits.csv) · [配对比较](../../outputs/sixgpu/paired.csv)
 
 ## 数据与方法
