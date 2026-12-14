@@ -29,7 +29,7 @@ def save_json(path, value):
 def panel(run, weekly_samples=None):
     catalog = json.loads((ROOT / "docs/factors/sftp-low-frequency.json").read_text(encoding="utf8"))
     names = [item["feature"] for item in catalog["entries"] if item["status"] == "enabled"]
-    assert len(names) == len(set(names)) == 170
+    assert len(names) == len(set(names)) == catalog["enabled_count"]
     alpha191 = json.loads((ROOT / "docs/factors/alpha191-daily.json").read_text(encoding="utf8"))
     a191_names = [item["feature"] for item in alpha191["entries"] if item["status"] == "enabled"]
     assert len(a191_names) == len(set(a191_names)) == 186
@@ -43,7 +43,7 @@ def panel(run, weekly_samples=None):
     supplied = pl.read_parquet(run / "factors/sftp.parquet").select(*KEY, *names)
     data = data.join(supplied, on=KEY, how="left", validate="1:1")
     features = [col for col in data.columns if col.startswith("a101_")] + a191_names + names + ["vrb_v1"]
-    assert len(features) == 439
+    assert len(features) == 82 + len(a191_names) + len(names) + 1
     return data.sort(KEY), features
 
 

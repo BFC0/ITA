@@ -21,11 +21,14 @@ with tempfile.TemporaryDirectory(prefix='test-a191-') as d:
  frame(['target']).write_parquet(run/'samples.parquet')
  frame(['vrb_v1']).write_parquet(run/'vrb.parquet')
  frame([f'a101_{i:03d}' for i in range(82)]).write_parquet(run/'a101.parquet')
- frame(snames).write_parquet(run/'factors/sftp.parquet')
+ disabled=[e["feature"] for e in sftp["entries"] if e["status"]=="disabled"]
+ assert len(disabled)==9 and len(snames)==161
+ frame(snames+disabled).write_parquet(run/'factors/sftp.parquet')
  good=frame(a191+['a191_030'])
  good.write_parquet(run/'a191.parquet')
  data,names=ns['panel'](run)
- assert len(names)==439 and 'a191_030' not in names and 'a191_030' not in data.columns
+ assert set(disabled).isdisjoint(data.columns) and set(disabled).isdisjoint(names)
+ assert len(names)==430 and 'a191_030' not in names and 'a191_030' not in data.columns
  for invalid in [good.drop(a191[0]),pl.concat([good,good])]:
   invalid.write_parquet(run/'a191.parquet')
   try:ns['panel'](run)
@@ -35,4 +38,4 @@ with tempfile.TemporaryDirectory(prefix='test-a191-') as d:
  try:ns['panel'](run)
  except FileNotFoundError:pass
  else:raise AssertionError('missing values silently omitted')
-print('PASS: registry, 439 candidates, disabled exclusion, missing column/file and duplicate-key rejection')
+print('PASS: registry, 430 candidates, disabled exclusion, missing column/file and duplicate-key rejection')

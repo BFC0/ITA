@@ -1,6 +1,6 @@
 {
   "id": "ita-sftp-precomputed-20261208",
-  "enabled_count": 170,
+  "enabled_count": 161,
   "high_frequency_disabled_count": 75,
   "entries": [
     {
@@ -30,26 +30,29 @@
     {
       "factor": "EP_FY0",
       "feature": "sftp__EP_FY0",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/EP_FY0.parquet",
-      "description": "一致预期净利润_FY0 / 总市值"
+      "description": "一致预期净利润_FY0 / 总市值",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "EP_FY1",
       "feature": "sftp__EP_FY1",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/EP_FY1.parquet",
-      "description": "一致预期净利润_FY1 / 总市值"
+      "description": "一致预期净利润_FY1 / 总市值",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "EP_Fwd12M",
       "feature": "sftp__EP_Fwd12M",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/EP_Fwd12M.parquet",
-      "description": "每股收益_未来12个月预测值 / 收盘价"
+      "description": "每股收益_未来12个月预测值 / 收盘价",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "EP_TTM_Deducted",
@@ -790,18 +793,20 @@
     {
       "factor": "EPS_FY0_R1M",
       "feature": "sftp__EPS_FY0_R1M",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/EPS_FY0_R1M.parquet",
-      "description": "一致预期 EPS_FY0 过去20天的变化率"
+      "description": "一致预期 EPS_FY0 过去20天的变化率",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "EPS_FY0_R3M",
       "feature": "sftp__EPS_FY0_R3M",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/EPS_FY0_R3M.parquet",
-      "description": "一致预期 EPS_FY0 过去60天的变化率"
+      "description": "一致预期 EPS_FY0 过去60天的变化率",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "EPS_Fwd12M_R1M",
@@ -822,18 +827,20 @@
     {
       "factor": "ROE_FY0_R1M",
       "feature": "sftp__ROE_FY0_R1M",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/ROE_FY0_R1M.parquet",
-      "description": "一致预期 ROE_FY0 过去20天的变化率"
+      "description": "一致预期 ROE_FY0 过去20天的变化率",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "ROE_FY0_R3M",
       "feature": "sftp__ROE_FY0_R3M",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/ROE_FY0_R3M.parquet",
-      "description": "一致预期 ROE_FY0 过去60天的变化率"
+      "description": "一致预期 ROE_FY0 过去60天的变化率",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "ROE_Fwd12M_R1M",
@@ -886,18 +893,20 @@
     {
       "factor": "TargetReturn",
       "feature": "sftp__TargetReturn",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/TargetReturn.parquet",
-      "description": "一致预测目标价 / 收盘价 - 1"
+      "description": "一致预测目标价 / 收盘价 - 1",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "EPS_FY0_CV",
       "feature": "sftp__EPS_FY0_CV",
-      "status": "enabled",
+      "status": "disabled",
       "source": "SFTP precomputed values",
       "remote_path": "/StockManagement/signal/存量/EPS_FY0_CV.parquet",
-      "description": "一致预期 EPS_FY0 的标准差 / ABS(一致预期 EPS_FY0)"
+      "description": "一致预期 EPS_FY0 的标准差 / ABS(一致预期 EPS_FY0)",
+      "disabled_reason": "2026-12-13 低覆盖率因子固定禁用名单"
     },
     {
       "factor": "RealizedVolatility_240D",
@@ -1363,5 +1372,6 @@
       "remote_path": "/StockManagement/signal/存量/SUE0.parquet",
       "description": null
     }
-  ]
+  ],
+  "low_coverage_disabled_count": 9
 }
