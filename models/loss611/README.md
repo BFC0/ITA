@@ -2,13 +2,13 @@
 
 [模型公共规则与归档说明](../common/README.md)
 
-[实验报告](../../outputs/loss611/report.html) · [输入清单](../../outputs/loss611/inputs.json) · [冻结清单](../../artifacts/models/loss611/20261214-gpu/manifest.json)
+[简单涨跌停报告](../../outputs/loss611/simple_limits/report.html) · [历史实验报告](../../outputs/loss611/report.html) · [输入清单](../../outputs/loss611/inputs.json) · [冻结清单](../../artifacts/models/loss611/20261214-gpu/manifest.json)
 
 本地研究。依赖输出目录中已核验的 leaf611 六年窗 IC、因子库、周标签、统一研究的 cache、solver、batch 与 .deps。禁止外传原始数据及可还原数据的明细。
 
 ## 新撮合与历史复现
 
-默认运行下方 build 命令重建面板，新面板、组合账本和搜索结果位于 outputs/loss611/simple_limits/。旧报告与冻结结果保持历史口径。仅复现旧组合时设置环境变量 ITA_LEGACY_GAP=1 并跳过 build，使用已归档面板。历史报告脚本仍读取原目录。
+默认运行下方 build 命令重建面板，新面板、组合账本和搜索结果位于 outputs/loss611/simple_limits/。旧报告与冻结结果保持历史口径。仅复现旧组合时设置环境变量 ITA_LEGACY_GAP=1 并跳过 build，使用已归档面板。report.py 与 portfolio.py 共用 EXEC_OUT。报告和配套表写在所选 books 的上一级目录，缺少连续账户基准结果时报错，不回退到其他目录。报告只展示已有连续账户结果且三折模型已就绪的预测组合。
 
 ## 复现
 
@@ -58,4 +58,4 @@ python -B models/loss611/freeze.py
 
 详见输出目录中 prediction、performance、weekly、ic-tests、portfolio-tests 以及 books 和 search。各折键表和同名 NPY 行序一致。冻结 JSON 包含因子顺序、分区、校准、验证曲线与重要性。手工比较前请先检查报告完成度及风险约束。
 
-全部队列结束后执行 `python -B models/loss611/finish.py` 生成带摘要的最终报告、独立调参表和运行清单。
+默认执行 finish.py 仅刷新简单涨跌停报告，跳过历史固定摘要和冻结。仅在 ITA_LEGACY_GAP=1 且历史全部队列结束后执行 `python -B models/loss611/finish.py` 生成带摘要的最终报告、独立调参表和运行清单。

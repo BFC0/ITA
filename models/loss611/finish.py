@@ -2,6 +2,9 @@ from queue_runs import *
 os.chdir(OUT)
 from report import report
 report()
+if EXEC_OUT!=OUT:
+    print('简单涨跌停报告已生成，跳过历史固定摘要与冻结流程',EXEC_OUT/'report.html')
+    sys.exit(0)
 import audit
 d=pd.read_csv('performance.csv')
 choices=[]
