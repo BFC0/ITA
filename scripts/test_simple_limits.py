@@ -9,7 +9,7 @@ import pandas as pd
 import polars as pl
 from simple_limits import classify, ROOT
 
-sys.path.insert(0, str(ROOT / "models/loss611"))
+sys.path.insert(0, str(ROOT / "models/lgbm/loss611"))
 from portfolio import e
 
 

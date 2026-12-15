@@ -1,6 +1,19 @@
-# LightGBM 中证 500 周频预测
+# LightGBM 模型与实验
 
-[模型公共规则与归档说明](../common/README.md)
+[返回模型目录](../README.md) · [模型公共规则与归档说明](../common/README.md)
+
+| 子版本 | 内容 |
+| --- | --- |
+| [历史参数与树数实验](experiments/) | 周频基线、参数敏感性、树数与组合实验 |
+| [grid-20261212](grid-20261212/README.md) · [leaves-20261212](leaves-20261212/README.md) | 网格调参与最小叶样本实验 |
+| [lgbm_nn](lgbm_nn/README.md) | 单隐藏层神经网络特征 + LightGBM |
+| [loss611](loss611/README.md) | 6/1/1 窗口下的损失函数与组合比较 |
+| [sixgpu](sixgpu/README.md) · [eightgpu](eightgpu/README.md) | GPU 损失函数实验 |
+| [pctmix](pctmix/README.md) · [finegpu](finegpu/README.md) | 百分位 L1/L2 混合及细化实验 |
+
+基础训练和推理脚本留在本目录。子版本迁移只改变源代码路径；项目根目录下的 `outputs/<运行名>/`、`artifacts/models/<模型名>/<版本>/` 以及运行标识保持不变。按历史清单逐项核验时，请使用清单对应的原提交。新跑请使用各子目录说明中的命令。
+
+## 基础实现与历史报告
 
 [6/1/1 周频最小叶样本实验](../../outputs/leaf611/README.md)沿用周频 25 叶、深度 6 配置，逐折重筛因子，比较 2000、500、400、250、100、50。
 

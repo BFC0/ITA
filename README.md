@@ -33,15 +33,16 @@ ITA/
 ├── models/
 │   ├── README.md                          # 模型导航
 │   ├── common/                            # 公共规则与版本归档
-│   ├── lgbm/                              # LightGBM 实现、配置和说明
-│   │   ├── artifacts/                     # 公开冻结权重、预处理对象和版本清单
-│   │   ├── experiments/                   # 实验脚本、配置和公开结果
-│   │   └── reports/                       # LightGBM 核验报告
+│   ├── lgbm/                              # LightGBM 基础实现与子版本
+│   │   ├── artifacts/、experiments/、reports/  # 公开冻结权重、实验与报告
+│   │   ├── grid-20261212/、leaves-20261212/    # 网格与最小叶样本
+│   │   ├── lgbm_nn/                       # 神经网络特征 + LightGBM
+│   │   ├── loss611/、pctmix/              # 损失函数与组合实验
+│   │   └── sixgpu/、eightgpu/、finegpu/    # GPU 实验
+│   ├── xgboost/                           # XGBoost（仅历史研究报告）
 │   ├── elastic_net/                       # Elastic Net
 │   ├── lasso/                             # Lasso
-│   ├── eightgpu/、finegpu/、sixgpu/        # GPU 实验
-│   ├── loss611/、pctmix/                   # 损失函数与组合实验
-│   ├── lgbm_nn/、random_forest/            # 神经网络与随机森林
+│   ├── random_forest/                     # 随机森林
 │   └── ridge/                             # Ridge
 ├── outputs/
 │   ├── combined-data-20261205/             # 数据集文件结构、处理规则和验收说明
@@ -102,7 +103,7 @@ ITA 合成数据包含 15 张 Parquet 表，包括停牌修订后的日行情、
 
 ## 模型与运行产物
 
-LightGBM 的代码、公开冻结权重、实验文件和报告集中在 [models/lgbm/](models/lgbm/README.md)。
+LightGBM 的基础代码、子版本、公开冻结权重和报告见 [LightGBM 模型目录](models/lgbm/README.md)。[XGBoost 模型目录](models/xgboost/README.md)目前仅收录历史报告，未发布训练代码或权重。
 
 在 `models/<模型名>/` 存放模型实现、可复用配置和说明。每次训练或回测把运行清单、预测和指标写入 `outputs/<运行名>/`。冻结权重和预处理对象存入本地 `artifacts/models/<模型名>/<版本>/`，通过版本清单关联来源运行和权重对应的预测年度。[模型导航](models/README.md) · [版本清单](models/common/storage.md) · [模型交付标准与存放位置](shared/model_training_requirements.md#四中证-500-指数增强项目交付标准)
 
