@@ -4,7 +4,7 @@ tasks=['B0','rank','L01','L02','L04','L07','L09','L08','L03','L05','L06','L10','
 def ready(loss,s):
     return all((ART/f'{y}-{s}-{loss}.json').exists() for y in years)
 def call(script,*args):
-    subprocess.run([sys.executable,'-B','-u',str(ROOT/'models/loss611'/script),*args],cwd=OUT,check=True)
+    subprocess.run([sys.executable,'-B','-u',str(Path(__file__).resolve().with_name(script)),*args],cwd=OUT,check=True)
 if __name__=='__main__':
     mode=sys.argv[1]
     pending=list(tasks)
