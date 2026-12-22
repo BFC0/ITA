@@ -1,0 +1,248 @@
+{
+  "size": 0.02,
+  "industry": 0.014,
+  "fallback_industry_size": [
+    [
+      0.024,
+      0.032
+    ],
+    [
+      0.028,
+      0.044
+    ],
+    [
+      0.03,
+      0.05
+    ]
+  ],
+  "position_adv": 0.03,
+  "min_annual_budget": 104,
+  "projection_cost": [
+    1,
+    0.3,
+    -0.1
+  ],
+  "inputs": {
+    "version": "ITA 2026-12-05",
+    "sources": {
+      "combined.zip": "e4d8683fe1dd6b3777d354278b909af08d00bc8a8b755c913cdb8dbb3d6c3add",
+      "eod_prices.parquet": "e759727bac0347b318f52f8f8bafb93b940859974ff9b55f1c92117b985df939",
+      "market_cap.parquet": "0b63508677722999cad6a89f6761143d03c845fcb03aab9d283f35a95cb13edb",
+      "ref_data/AShareST.parquet": "bf0cbf2ac0936eeab45ed8655798608e4042d984da4a0d72483646f1ec3b7668",
+      "ref_data/AShareDescription.parquet": "9f879f4401480efe6bf38482bffe188adc3d77e4070eb1ec49046031f1931500"
+    },
+    "files": {
+      "outputs\\factor-library-20261212\\values\\a101.parquet": "cc5bbaa2517d92f8a4612d7a1a98346a1954695663e78a7c60d5e59eaecae1cd",
+      "outputs\\factor-library-20261212\\values\\a191.parquet": "d681dd6d870785bca6b365af42e3b91d237b505edcb5d4eb76034094e0bfbf51",
+      "outputs\\factor-library-20261212\\values\\rv20.parquet": "e48ede0f354f82057d27b2ff6bfb9b897455a36503120919d94acc96f5d8358c",
+      "outputs\\factor-library-20261212\\values\\sftp_partial.parquet": "65b1d9f6c4f9bc5d7f75f37c8632a2cae0b35f73e0dbc50c9a2f66be4b0ceaac",
+      "outputs\\factor-library-20261212\\values\\vrb.parquet": "aaf5f137a37fc3b3a5c84fe1edbe6fdea0ca15d2094f1d5cc67e24febca9e222",
+      "outputs\\factor-library-20261212\\aliases.csv": "a57702ea34075bbd91661ff93bf84d39efe91a58dd80561e7f0a7bfb7f101c4e",
+      "outputs\\factor-library-20261212\\all_tests.csv": "f3117c87956b332335ed0a24928fd75069361b3df7cea95a8d96b81cec93a25a",
+      "outputs\\factor-library-20261212\\catalog.csv": "9241f401be8abef55b6928e39e358607a4ecfb14983ea1923708681108185993",
+      "outputs\\factor-library-20261212\\default.csv": "ba09bb87a00705248ea1c149ce20a5d1377a08ede4a976f6f4b2fb63d157bf17",
+      "outputs\\factor-library-20261212\\missing.csv": "607305acc6fba2cc10da18db3099b4f5487aaba715903b11bb2650471e34b60e",
+      "outputs\\factor-library-20261212\\screened.csv": "c63d059331a57e80b219a4e23fb848fdd976bed87e599a19299b16f7f35ddd54",
+      "outputs\\factor-library-20261212\\source_dates.csv": "0835e3def6789cb747768ec21e4775652b5b1f5f6f8cc7e8fced3158c8b424c0",
+      "outputs\\factor-library-20261212\\align.py": "3eca94f265a956bcc9c8384f3bd7e288a585eb4e91bcdcea1615dcc2f2485803",
+      "outputs\\factor-library-20261212\\catalog.py": "f57be7e38e567e8aee8b087a244e54f87a1b8e8eb3105add5d3bb8b128f2020d",
+      "outputs\\factor-library-20261212\\sources.py": "1ba00ff65e44faf852ea8b1873e4561aaaf8deeec05a72b26088c222ea425856",
+      "outputs\\factor-library-20261212\\vrb_fill.py": "aec47ca7238dda65832f0239c3819c516aad960a3573ef29457a52fadbbe9eb6",
+      "outputs\\factor-library-20261212\\sources.json": "f490ae4cfaf6c4ebd9855f453e8a0805cfca1a1fcf42fa117c805a4c0882d61e",
+      "outputs\\factor-library-20261212\\vrb.json": "52db2f1bc3e699bf05b9a179bb475aa32450822410b3b64f65a63c71992ccbc9",
+      "data\\benchmarks\\csi500\\csi500_month_end_weights_201601_202512.parquet": "0cbe7e71f989a8e1ca941b2f55718bb4c9a357013a9dea00b4479bec97e6f742",
+      "data\\benchmarks\\csi500\\csi500_month_end_weights_20151231.parquet": "2b72f384a69557f2dd3fd359016dbe17bb3d1b759480c50665f5c25a9295fdbd",
+      "data\\benchmarks\\csi500\\ts_index_weight_000905_raw_201512_202512.csv": "d96c5e00906128aad7194ac79677ea03718c62364cf675b880c491b735416919",
+      "outputs\\lgbm-5d-20261212\\keys.parquet": "9ccc72b935009cbee10e9327090c906e95b81db703c5b14051d30e6b4fe183c3",
+      "outputs\\lgbm-5d-20261212\\status.parquet": "5b445d261a38a9335aa8b89923b22157e6594c10ad9d97dca9582975e046691d",
+      "outputs\\lgbm-5d-20261212\\risk-input.parquet": "9661e4cd6836bd8533af1ddbb84b3ddae2312cab5878452884a0bf22e269d983",
+      "outputs\\lgbm-5d-20261212\\H00905.csv": "c345a45d0a3ac6f4f734bbe347f7fe80738061e5589091dee56d2ef86f309505",
+      "outputs\\lgbm-5d-20261212\\delist.csv": "a477c785f7d304dafff4e11ed4a0c2572367b36ded060960218d279df23f3d23"
+    }
+  },
+  "benchmark": {
+    "H00905.csv": "bcee252596afa9d95439549977cf23d875705d40411f20c966d1ea0879c6770f",
+    "csi500_month_end_weights_201512_202609.parquet": "6c8d4f88b070e14e032ad9a5ee46fd1dc16f1c3c159fd1dd4995cc0824dd7fae"
+  },
+  "simple": "3777ef33dd3bd4e96f7ca7bff8c485dfff3fbb0e93c3cf3978325197831d5030",
+  "profiles": [
+    {
+      "tc": 42,
+      "mode": "m2",
+      "gamma": 0.028813,
+      "cap": 0.023,
+      "buf": 0.3,
+      "bonus": 30,
+      "hard": false,
+      "annual": 156,
+      "limit": 3,
+      "q": 0.025
+    },
+    {
+      "tc": 25,
+      "mode": "e30",
+      "gamma": 0.013098,
+      "cap": 0.02,
+      "buf": 0.35,
+      "bonus": 21,
+      "hard": false,
+      "annual": 25,
+      "limit": 3,
+      "q": 0.01
+    },
+    {
+      "tc": 80,
+      "mode": "raw",
+      "gamma": 0.05,
+      "cap": 0.015,
+      "buf": 0,
+      "bonus": 0,
+      "hard": false,
+      "annual": 156,
+      "limit": 3,
+      "q": 0
+    }
+  ],
+  "methods": [
+    "B",
+    "V"
+  ],
+  "cases": {
+    "main": [
+      0,
+      1,
+      10,
+      0
+    ],
+    "shift": [
+      4,
+      1,
+      10,
+      0
+    ],
+    "low": [
+      0,
+      0.5,
+      10,
+      0
+    ],
+    "high": [
+      0,
+      3,
+      10,
+      0
+    ],
+    "cap10": [
+      0,
+      1,
+      10,
+      0.001
+    ],
+    "cap50": [
+      0,
+      1,
+      50,
+      0.001
+    ],
+    "cap100": [
+      0,
+      1,
+      100,
+      0.001
+    ]
+  },
+  "capacity": "max participation <=.05, unfilled <=.05, positive annual fund excess, no unknown filled ADV",
+  "source": "90571aa48e8cf05301269262f2565fc51f646001f1e5c1b842d35b17692517d6",
+  "panel": "79d439fd3752f77f404d0eb8e42b146034ad8216b25bab958acffec28efb6b51",
+  "grid": [
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.012,
+      "gamma": 0.05,
+      "mode": "m2",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 14
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.012,
+      "gamma": 0.05,
+      "mode": "m2",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 32
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.02,
+      "gamma": 0.05,
+      "mode": "m2",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 14
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.02,
+      "gamma": 0.05,
+      "mode": "m2",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 32
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.012,
+      "gamma": 0.05,
+      "mode": "e30",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 14
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.012,
+      "gamma": 0.05,
+      "mode": "e30",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 32
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.02,
+      "gamma": 0.05,
+      "mode": "e30",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 14
+    },
+    {
+      "limit": 3,
+      "annual": 104,
+      "cap": 0.02,
+      "gamma": 0.05,
+      "mode": "e30",
+      "q": 0.025,
+      "buf": 0.3,
+      "bonus": 10,
+      "tc": 32
+    }
+  ],
+  "rule": "main val 100m annual active mean minus 0.5 TE among liquid candidates, same schedule on shift"
+}

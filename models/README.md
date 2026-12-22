@@ -9,6 +9,8 @@
 
 ## 公开报告
 
+[Graph-VA-Rank V3 第三轮报告（2023–2025）](../outputs/graphv3/report.md) · [代码与冻结模型](../models/graphva3/README.md)
+
 [线性模型周频对比](../docs/reports/linear-weekly-20261207/README.md) · [线性组合回测](../docs/reports/linear-portfolio-20261207/README.md)
 
 各目录中的 `outputs/` 和 `artifacts/models/` 链接指向本地运行产物，需要在授权环境中查看。

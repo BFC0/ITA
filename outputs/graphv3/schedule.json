@@ -1,0 +1,36 @@
+{
+  "2025": {
+    "tc": 80,
+    "mode": "raw",
+    "gamma": 0.05,
+    "cap": 0.015,
+    "buf": 0,
+    "bonus": 0,
+    "hard": false,
+    "annual": 156,
+    "limit": 3,
+    "q": 0
+  },
+  "2024": {
+    "limit": 3,
+    "annual": 104,
+    "cap": 0.02,
+    "gamma": 0.05,
+    "mode": "e30",
+    "q": 0.025,
+    "buf": 0.3,
+    "bonus": 10,
+    "tc": 14
+  },
+  "2023": {
+    "limit": 3,
+    "annual": 104,
+    "cap": 0.012,
+    "gamma": 0.05,
+    "mode": "e30",
+    "q": 0.025,
+    "buf": 0.3,
+    "bonus": 10,
+    "tc": 14
+  }
+}
