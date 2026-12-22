@@ -11,6 +11,8 @@
 
 [Graph-VA-Rank V3 第三轮报告（2023–2025）](../outputs/graphv3/report.md) · [代码与冻结模型](../models/graphva3/README.md)
 
+分版本报告　[LightGBM L2](lgbm/l2/README.md) · [LightGBM M1](lgbm/m1/README.md) · [VA-Rank](lgbm/va-rank/README.md) · [Graph-VA-Rank V3](graphva3/README.md) · [Graph-VA-Rank 3∶9∶4](lgbm/graph394/README.md)
+
 [线性模型周频对比](../docs/reports/linear-weekly-20261207/README.md) · [线性组合回测](../docs/reports/linear-portfolio-20261207/README.md)
 
 各目录中的 `outputs/` 和 `artifacts/models/` 链接指向本地运行产物，需要在授权环境中查看。

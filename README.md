@@ -2,6 +2,8 @@
 
 [Graph-VA-Rank V3 第三轮报告（2023–2025）](outputs/graphv3/report.md) · [代码与冻结模型](models/graphva3/README.md)
 
+分版本报告　[LightGBM L2](models/lgbm/l2/README.md) · [LightGBM M1](models/lgbm/m1/README.md) · [VA-Rank](models/lgbm/va-rank/README.md) · [Graph-VA-Rank V3](models/graphva3/README.md) · [Graph-VA-Rank 3∶9∶4](models/lgbm/graph394/README.md)
+
 **三轮年度滚动（2026-12-13）**　新实验采用 6/1/1。训练、验证、测试依次为 2016–2021 / 2022 / 2023、2017–2022 / 2023 / 2024、2018–2023 / 2024 / 2025。仅六年训练数据参与筛选和拟合，验证年用于选参和早停，测试年仅评估。下文旧版因子数量、模型配置及命令仅供历史复现。
 
 **低覆盖率因子规则（2026-12-13）**　新实验在筛选前按[固定名单](FACTORS.md#低覆盖率因子禁用名单)禁用 9 项 SFTP 因子。原 14 项中仅保留 `a191_140`、`a191_121`、`sftp__RV`、`a101_088`、`sftp__RTN_1200D` 的候选资格。
